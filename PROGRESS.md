@@ -12,7 +12,7 @@
 1. **No browser control:** this agent has no control of the Mac Chrome browser, so it cannot log in to Meshy or the marketplaces, generate models, or upload. Options: run me in an environment with browser/computer use, or provide a Meshy API key (Meshy has a REST API) so generation can be scripted.
 2. **Marketplace accounts:** each store needs your login, and some need seller/payout setup and captchas.
 3. **Reference images:** curation still to do (pick specific CC-licensed photos per view).
-4. **Price confirmation:** $3.99 vs market $4.99-$6.99.
+4. **Price confirmation:** see research/pricing.md (recommend $4.99 standard).
 
 ## Next
 - Batch 2: zeena, fanoos, arabesque, trays, islam.museum inventions (astrolabe, etc.), most-requested models.
