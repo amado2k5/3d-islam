@@ -14,8 +14,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with: { ref: main }
+      - run: git clone --no-checkout https://github.com/amado2k5/3d-islam.git . && git checkout --detach "$GITHUB_SHA"
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install playwright==1.49.1 && python -m playwright install --with-deps chromium
@@ -28,8 +27,7 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-        with: { ref: main }
+      - run: git clone --no-checkout https://github.com/amado2k5/3d-islam.git . && git checkout --detach "$GITHUB_SHA"
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with: { path: site }
