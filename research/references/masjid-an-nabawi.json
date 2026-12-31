@@ -1,0 +1,132 @@
+{
+ "id": "masjid-an-nabawi",
+ "verified": "2026-12-31",
+ "views_checked_visually": true,
+ "views": [
+  {
+   "role": "primary",
+   "description": "Elevated view from the south-east: Green Dome, silver dome, roof domes, 6 of 10 minarets, south facade",
+   "file": "Al-Masjid An-Nabawi (Bird's Eye View).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Masjid_An-Nabawi_(Bird%27s_Eye_View).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Al-Masjid_An-Nabawi_%28Bird%27s_Eye_View%29.jpg",
+   "size_px": [
+    5472,
+    3648
+   ],
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Konevi",
+   "date": "2018-04-22 06:14:21",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"Al-Masjid An-Nabawi (Bird's Eye View)\" by Konevi, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Al-Masjid_An-Nabawi_(Bird%27s_Eye_View).jpg)"
+  },
+  {
+   "role": "courtyard-facade",
+   "description": "Courtyard level: Green Dome and minarets behind arcade",
+   "file": "MasjidNabawi.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MasjidNabawi.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/MasjidNabawi.jpg",
+   "size_px": [
+    4320,
+    3240
+   ],
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Wurzelgnohm",
+   "date": "2010-11-09",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"MasjidNabawi\" by Wurzelgnohm, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:MasjidNabawi.jpg)"
+  },
+  {
+   "role": "roof",
+   "description": "Roof with sliding domes (shape/spacing)",
+   "file": "MasjidNabawiRoof.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:MasjidNabawiRoof.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/MasjidNabawiRoof.jpg",
+   "size_px": [
+    4320,
+    3240
+   ],
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Wurzelgnohm",
+   "date": "2010-11-08",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"MasjidNabawiRoof\" by Wurzelgnohm, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:MasjidNabawiRoof.jpg)"
+  },
+  {
+   "role": "elevated-plaza",
+   "description": "Elevated view over plaza and north facade (umbrellas closed)",
+   "file": "Masjid Nabawi - panoramio.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Masjid_Nabawi_-_panoramio.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Masjid_Nabawi_-_panoramio.jpg",
+   "size_px": [
+    4000,
+    3000
+   ],
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "aannaque",
+   "date": "Taken on 17 December 2008",
+   "rights": "commercial OK with attribution",
+   "attribution": "\"Masjid Nabawi - panoramio\" by aannaque, CC BY 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Masjid_Nabawi_-_panoramio.jpg)"
+  },
+  {
+   "role": "domes-detail",
+   "description": "Green Dome and silver dome detail with minaret",
+   "file": "Roza Rasool, Masjid e Nabvi, Medina Munawara - panoramio (2).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Roza_Rasool,_Masjid_e_Nabvi,_Medina_Munawara_-_panoramio_(2).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Roza_Rasool%2C_Masjid_e_Nabvi%2C_Medina_Munawara_-_panoramio_%282%29.jpg",
+   "size_px": [
+    4608,
+    3456
+   ],
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "author": "Najamuddin Shahwani",
+   "date": "Taken on 12 January 2012",
+   "rights": "commercial OK with attribution",
+   "attribution": "\"Roza Rasool, Masjid e Nabvi, Medina Munawara - panoramio (2)\" by Najamuddin Shahwani, CC BY 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Roza_Rasool,_Masjid_e_Nabvi,_Medina_Munawara_-_panoramio_(2).jpg)"
+  },
+  {
+   "role": "green-dome",
+   "description": "Green Dome close-up",
+   "file": "Green Dome at the Prophet's Mosque, Medina.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Green_Dome_at_the_Prophet%27s_Mosque,_Medina.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Green_Dome_at_the_Prophet%27s_Mosque%2C_Medina.jpg",
+   "size_px": [
+    2148,
+    1290
+   ],
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Haseeb Malik 07",
+   "date": "2016-09-12 07:13:49",
+   "rights": "commercial OK with attribution; share-alike: reference only, do not reuse the photo itself in listings",
+   "attribution": "\"Green Dome at the Prophet's Mosque, Medina\" by Haseeb Malik 07, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Green_Dome_at_the_Prophet%27s_Mosque,_Medina.jpg)"
+  },
+  {
+   "role": "minaret",
+   "description": "Minaret profile (2021)",
+   "file": "Prophet’s Mosque Minaret 2021.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Prophet%E2%80%99s_Mosque_Minaret_2021.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Prophet%E2%80%99s_Mosque_Minaret_2021.jpg",
+   "size_px": [
+    2779,
+    3706
+   ],
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Saleh Al Hussain",
+   "date": "2021-05-21 09:00:33",
+   "rights": "commercial OK with attribution",
+   "attribution": "\"Prophet’s Mosque Minaret 2021\" by Saleh Al Hussain, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Prophet%E2%80%99s_Mosque_Minaret_2021.jpg)"
+  }
+ ],
+ "current_architecture": "Current form after the 1994 King Fahd expansion: 10 minarets about 105 m tall (SPA June 2025, Feb 2026; Wikipedia infobox). Green Dome over the Prophet's chamber at the south-east corner, a smaller silver dome beside it, 27 sliding roof domes on a grid, a cream stone arcaded facade, and plaza umbrellas (model them closed or leave them out).",
+ "gaps": [
+  "No openly licensed aerial photo from after 2020. The 2018 CC0 elevated view is the best available.",
+  "The north and west facades are covered only by 2008 panoramio photos.",
+  "Umbrellas, if modelled, will be too thin; leave them out."
+ ]
+}

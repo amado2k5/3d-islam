@@ -10,6 +10,11 @@
 ## 2. Relay to Claude
 Put files in `incoming/<id>/` (git-ignored) in this repo/sandbox, or attach them in chat. Name them `<id>-meshy-v1.glb`, etc.
 
+## 2b. Private intake (no file picker needed)
+- **On your Mac:** `tools/local_repair.py` (see docs/LOCAL_REPAIR.md). It writes 170 and 210 mm STL+3MF to a private folder such as ~/3d-private and refuses to write inside a git repo.
+- **In the sandbox** (if a file reaches it): `python3 tools/private_pipeline.py <id> <file>` writes to /workspace/private-3d (outside git). The sale zip is built only on PASS, plus a low-detail public preview.
+- `tools/check_repo_rights.py` (pre-commit hook via `tools/install_hooks.sh`) blocks STL/3MF/OBJ/ZIP and high-poly GLBs from the public repo.
+
 ## 3. Validate (Claude runs)
 ```
 tools/intake.sh masjid-al-haram incoming/masjid-al-haram/masjid-al-haram-meshy-v1.glb

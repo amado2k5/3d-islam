@@ -51,8 +51,9 @@
   "meshy": {
    "mode": "image-to-3d (multi-image) + text guidance",
    "prompt": "Highly detailed architectural scale model of Al-Masjid an-Nabawi, accurate to its current appearance. Key features: Green Dome over the Prophet's chamber; white-and-cream courtyard with umbrella canopies (closed); 10 tall minarets with tiered balconies; rows of sliding domes on the roof. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
-   "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
-   "target_polycount": "high (300k+), then decimate to <150k for print"
+   "negative_prompt": "people, umbrellas open, cranes, hotels, skyscrapers, cars, trees, text, thin wires, floating parts",
+   "target_polycount": "high (300k+), then decimate to <150k for print",
+   "prompt_short": "Architectural scale model of Al-Masjid an-Nabawi, Medina, current form: long rectangular cream stone mosque with arched facades; green ribbed dome with gold crescent at the south-east corner beside a smaller silver dome; rows of small square-based roof domes on a flat roof; ten tall slender minarets with tiered balconies and gold crescent tips; flat base. Solid, watertight, thick walls, no floating parts, crisp edges, printable."
   },
   "reference_images": {
    "needed_views": [
@@ -79,6 +80,25 @@
    "printables": 5.0,
    "makerworld": "free",
    "thingiverse": "free-teaser"
+  },
+  "listing": {
+   "title": "Al-Masjid an-Nabawi – 3D Printable Architectural Model (single & 4-colour, fits A1 mini)",
+   "description": "Printable model of Al-Masjid an-Nabawi (Medina, Saudi Arabia). Prophet's Mosque; second holiest site. Main file fits 180 mm beds (Bambu A1 mini and larger); large version for 220 mm+ beds. 4-colour 3MF (base grey · walls cream · Green Dome green · crescents gold) plus single-colour STL. Supports-free where possible; 0.2 mm layers recommended.",
+   "tags": [
+    "mosque",
+    "islamic architecture",
+    "al-masjid an-nabawi",
+    "saudi arabia",
+    "landmark",
+    "multicolor",
+    "AMS",
+    "architecture model",
+    "Ramadan gift",
+    "Eid gift"
+   ],
+   "price": "$3.99 (Printables $5.00; MakerWorld free/members; Thingiverse free teaser)",
+   "photo_credits_line": "\"Al-Masjid An-Nabawi (Bird's Eye View)\" by Konevi, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Al-Masjid_An-Nabawi_(Bird%27s_Eye_View).jpg); \"MasjidNabawi\" by Wurzelgnohm, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:MasjidNabawi.jpg); \"MasjidNabawiRoof\" by Wurzelgnohm, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:MasjidNabawiRoof.jpg)",
+   "notes": ""
   }
  },
  {
@@ -92,8 +112,9 @@
   "meshy": {
    "mode": "image-to-3d (multi-image) + text guidance",
    "prompt": "Highly detailed architectural scale model of Al-Aqsa (Qibli) Mosque, accurate to its current appearance. Key features: Silver-grey lead dome; seven-arched facade portico; long basilican hall with gabled roof; stone masonry. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
-   "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
-   "target_polycount": "high (300k+), then decimate to <150k for print"
+   "negative_prompt": "people, flags, signs, trees, scaffolding, other buildings, text, thin wires, floating parts",
+   "target_polycount": "high (300k+), then decimate to <150k for print",
+   "prompt_short": "Architectural scale model of the Al-Aqsa (Qibli) Mosque, Jerusalem: long limestone hall with gabled roofs, large grey lead-covered ribbed dome near the south end, north facade with a seven-arch portico and a taller central arch bay, small arched windows; flat stone base. Solid, watertight, thick walls, no floating parts, crisp edges, printable."
   },
   "reference_images": {
    "needed_views": [
@@ -120,6 +141,25 @@
    "printables": 5.0,
    "makerworld": "free",
    "thingiverse": "free-teaser"
+  },
+  "listing": {
+   "title": "Al-Aqsa (Qibli) Mosque – 3D Printable Architectural Model (single & 4-colour, fits A1 mini)",
+   "description": "Printable model of Al-Aqsa (Qibli) Mosque (Jerusalem). Third holiest site; first qibla. Main file fits 180 mm beds (Bambu A1 mini and larger); large version for 220 mm+ beds. 4-colour 3MF (base grey · walls limestone beige · dome dark grey) plus single-colour STL. Supports-free where possible; 0.2 mm layers recommended.",
+   "tags": [
+    "mosque",
+    "islamic architecture",
+    "al-aqsa",
+    "jerusalem",
+    "landmark",
+    "multicolor",
+    "AMS",
+    "architecture model",
+    "Ramadan gift",
+    "Eid gift"
+   ],
+   "price": "$3.99 (Printables $5.00; MakerWorld free/members; Thingiverse free teaser)",
+   "photo_credits_line": "\"Jerusalem-2013-Temple Mount-Al-Aqsa Mosque (NE exposure)\" by Godot13, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Al-Aqsa_Mosque_(NE_exposure).jpg); \"Jerusalem Temple Mount Al-Aqsa Mosque (43195416601)\" by Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Al-Aqsa_Mosque_(43195416601).jpg); \"Jerusalem Temple Mount Al-Aqsa Mosque (29324502388)\" by Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Al-Aqsa_Mosque_(29324502388).jpg)",
+   "notes": "Sensitive site: listings must stay strictly architectural and heritage-focused, with no political imagery or text."
   }
  },
  {
@@ -133,8 +173,9 @@
   "meshy": {
    "mode": "image-to-3d (multi-image) + text guidance",
    "prompt": "Highly detailed architectural scale model of Dome of the Rock, accurate to its current appearance. Key features: Octagonal base with blue/turquoise Iznik-style tile panels and calligraphy band; gilded golden dome on high drum; four portals; raised stone platform. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
-   "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
-   "target_polycount": "high (300k+), then decimate to <150k for print"
+   "negative_prompt": "people, Dome of the Chain, trees, other buildings, posters, flags, text, thin wires, floating parts",
+   "target_polycount": "high (300k+), then decimate to <150k for print",
+   "prompt_short": "Architectural scale model of the Dome of the Rock, Jerusalem: octagonal building with blue and turquoise tiled walls and a calligraphy band, four arched portals with porches, tall cylindrical tiled drum with windows, large gold dome with a crescent finial; on a flat raised stone platform. Solid, watertight, thick walls, no floating parts, crisp edges, printable."
   },
   "reference_images": {
    "needed_views": [
@@ -161,6 +202,25 @@
    "printables": 5.0,
    "makerworld": "free",
    "thingiverse": "free-teaser"
+  },
+  "listing": {
+   "title": "Dome of the Rock – 3D Printable Architectural Model (single & 4-colour, fits A1 mini)",
+   "description": "Printable model of Dome of the Rock (Jerusalem). Oldest surviving major Islamic monument. Main file fits 180 mm beds (Bambu A1 mini and larger); large version for 220 mm+ beds. 4-colour 3MF (base stone · walls blue tile · drum turquoise · dome gold) plus single-colour STL. Supports-free where possible; 0.2 mm layers recommended.",
+   "tags": [
+    "mosque",
+    "islamic architecture",
+    "dome of the rock",
+    "jerusalem",
+    "landmark",
+    "multicolor",
+    "AMS",
+    "architecture model",
+    "Ramadan gift",
+    "Eid gift"
+   ],
+   "price": "$3.99 (Printables $5.00; MakerWorld free/members; Thingiverse free teaser)",
+   "photo_credits_line": "\"Jerusalem Temple Mount Dome of the Rock (43195420361)\" by Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Dome_of_the_Rock_(43195420361).jpg); \"Jerusalem Temple Mount Dome of the Rock (43195411971)\" by Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Dome_of_the_Rock_(43195411971).jpg); \"Jerusalem Temple Mount Dome of the Rock (42477091664)\" by Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Dome_of_the_Rock_(42477091664).jpg)",
+   "notes": "Sensitive site: listings must be architecture only, with no political imagery or text."
   }
  },
  {
@@ -174,8 +234,9 @@
   "meshy": {
    "mode": "image-to-3d (multi-image) + text guidance",
    "prompt": "Highly detailed architectural scale model of Quba Mosque, accurate to its current appearance. Key features: White modern facade (1986 Abdel-Wahed El-Wakil design); four slender minarets; one large central dome with smaller domes; arched courtyards. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
-   "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
-   "target_polycount": "high (300k+), then decimate to <150k for print"
+   "negative_prompt": "people, barriers, construction, cars, buses, palm trees, lamp posts, text, thin wires, floating parts",
+   "target_polycount": "high (300k+), then decimate to <150k for print",
+   "prompt_short": "Architectural scale model of Quba Mosque, Medina, current form: white rectangular mosque with crenellated parapet walls, a cluster of large white domes with small windows at their base, four tall white minarets with balconies and silver conical tops, arched entrances; flat base. Solid, watertight, thick walls, no floating parts, crisp edges, printable."
   },
   "reference_images": {
    "needed_views": [
@@ -202,6 +263,25 @@
    "printables": 5.0,
    "makerworld": "free",
    "thingiverse": "free-teaser"
+  },
+  "listing": {
+   "title": "Quba Mosque – 3D Printable Architectural Model (single & 4-colour, fits A1 mini)",
+   "description": "Printable model of Quba Mosque (Medina, Saudi Arabia). First mosque built in Islam. Main file fits 180 mm beds (Bambu A1 mini and larger); large version for 220 mm+ beds. 4-colour 3MF (base grey · walls white · domes white (or light grey) · minaret tips silver) plus single-colour STL. Supports-free where possible; 0.2 mm layers recommended.",
+   "tags": [
+    "mosque",
+    "islamic architecture",
+    "quba mosque",
+    "saudi arabia",
+    "landmark",
+    "multicolor",
+    "AMS",
+    "architecture model",
+    "Ramadan gift",
+    "Eid gift"
+   ],
+   "price": "$3.99 (Printables $5.00; MakerWorld free/members; Thingiverse free teaser)",
+   "photo_credits_line": "\"Quba Mosque Full Picture (2024)\" by Kaliper1, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Quba_Mosque_Full_Picture_(2024).jpg); \"Quba Mosque (2024)\" by Kaliper1, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Quba_Mosque_(2024).jpg); \"Quba Mosque from Afar (2024)\" by Kaliper1, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Quba_Mosque_from_Afar_(2024).jpg)",
+   "notes": ""
   }
  },
  {
@@ -215,8 +295,9 @@
   "meshy": {
    "mode": "image-to-3d (multi-image) + text guidance",
    "prompt": "Highly detailed architectural scale model of Great Mosque of Kairouan, accurate to its current appearance. Key features: Massive square three-tier stone minaret; fortress-like buttressed walls; ribbed dome over the mihrab bay; arcaded courtyard. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
-   "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
-   "target_polycount": "high (300k+), then decimate to <150k for print"
+   "negative_prompt": "people, cars, shops, signs, modern buildings, text, thin wires, floating parts",
+   "target_polycount": "high (300k+), then decimate to <150k for print",
+   "prompt_short": "Architectural scale model of the Great Mosque of Kairouan, Tunisia: rectangular fortress-like enclosure with massive sloping buttresses, a large open courtyard ringed by horseshoe-arch arcades, a massive square three-tier stone minaret at one end, a ribbed dome over the prayer hall; flat base. Solid, watertight, thick walls, no floating parts, crisp edges, printable."
   },
   "reference_images": {
    "needed_views": [
@@ -243,6 +324,25 @@
    "printables": 5.0,
    "makerworld": "free",
    "thingiverse": "free-teaser"
+  },
+  "listing": {
+   "title": "Great Mosque of Kairouan – 3D Printable Architectural Model (single & 4-colour, fits A1 mini)",
+   "description": "Printable model of Great Mosque of Kairouan (Kairouan, Tunisia). Model for mosques across the Maghreb. Main file fits 180 mm beds (Bambu A1 mini and larger); large version for 220 mm+ beds. 4-colour 3MF (base grey · walls sandstone · domes light tan · accents dark) plus single-colour STL. Supports-free where possible; 0.2 mm layers recommended.",
+   "tags": [
+    "mosque",
+    "islamic architecture",
+    "great mosque of kairouan",
+    "tunisia",
+    "landmark",
+    "multicolor",
+    "AMS",
+    "architecture model",
+    "Ramadan gift",
+    "Eid gift"
+   ],
+   "price": "$3.99 (Printables $5.00; MakerWorld free/members; Thingiverse free teaser)",
+   "photo_credits_line": "\"Ville de Kairouan, 31 janvier 2018 DSC 7541\" by Habib M'henni, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ville_de_Kairouan,_31_janvier_2018_DSC_7541.jpg); \"Ville de Kairouan, 31 janvier 2018 DSC 7548\" by Habib M'henni, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ville_de_Kairouan,_31_janvier_2018_DSC_7548.jpg); \"Ville de Kairouan, 31 janvier 2018 DSC 7509\" by Habib M'henni, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ville_de_Kairouan,_31_janvier_2018_DSC_7509.jpg)",
+   "notes": ""
   }
  },
  {
@@ -256,8 +356,9 @@
   "meshy": {
    "mode": "image-to-3d (multi-image) + text guidance",
    "prompt": "Highly detailed architectural scale model of Umayyad Mosque, accurate to its current appearance. Key features: Wide courtyard with marble paving; prayer hall with gabled transept and Dome of the Eagle; three minarets (Bride, Jesus, Qaitbay); Dome of the Treasury on columns. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
-   "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
-   "target_polycount": "high (300k+), then decimate to <150k for print"
+   "negative_prompt": "people, satellite dishes, surrounding houses, cars, text, thin wires, floating parts",
+   "target_polycount": "high (300k+), then decimate to <150k for print",
+   "prompt_short": "Architectural scale model of the Umayyad Mosque, Damascus: large rectangular courtyard surrounded by two-storey arched arcades, a long gabled prayer hall with a tall central transept facade, an octagonal-drum dome (Dome of the Eagle), three tall minarets of different styles, a small octagonal domed pavilion raised on columns in the courtyard; flat base. Solid, watertight, thick walls, no floating parts, printable."
   },
   "reference_images": {
    "needed_views": [
@@ -284,6 +385,25 @@
    "printables": 5.0,
    "makerworld": "free",
    "thingiverse": "free-teaser"
+  },
+  "listing": {
+   "title": "Umayyad Mosque – 3D Printable Architectural Model (single & 4-colour, fits A1 mini)",
+   "description": "Printable model of Umayyad Mosque (Damascus, Syria). One of the oldest and largest early mosques. Main file fits 180 mm beds (Bambu A1 mini and larger); large version for 220 mm+ beds. 4-colour 3MF (base grey · walls stone · roofs grey · mosaic facade gold) plus single-colour STL. Supports-free where possible; 0.2 mm layers recommended.",
+   "tags": [
+    "mosque",
+    "islamic architecture",
+    "umayyad mosque",
+    "syria",
+    "landmark",
+    "multicolor",
+    "AMS",
+    "architecture model",
+    "Ramadan gift",
+    "Eid gift"
+   ],
+   "price": "$3.99 (Printables $5.00; MakerWorld free/members; Thingiverse free teaser)",
+   "photo_credits_line": "\"CSC 0190 (5300274180)\" by Lazhar Neftien from Toulouse, France, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:CSC_0190_(5300274180).jpg); \"Damaskus, Blick über die Dächer der Altstadt zur Omayadenmoschee mit ihren drei Minaretten (38707059131)\" by Herbert Frank from Wien (Vienna), AT, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Damaskus,_Blick_%C3%BCber_die_D%C3%A4cher_der_Altstadt_zur_Omayadenmoschee_mit_ihren_drei_Minaretten_(38707059131).jpg); \"DSC 0066 (5300061706)\" by Lazhar Neftien from Toulouse, France, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:DSC_0066_(5300061706).jpg)",
+   "notes": ""
   }
  },
  {
@@ -297,8 +417,9 @@
   "meshy": {
    "mode": "image-to-3d (multi-image) + text guidance",
    "prompt": "Highly detailed architectural scale model of Mosque of Ibn Tulun, accurate to its current appearance. Key features: Huge square courtyard with pointed-arch arcades; central ablution dome pavilion; spiral-stair external minaret; crenellated parapet. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
-   "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
-   "target_polycount": "high (300k+), then decimate to <150k for print"
+   "negative_prompt": "people, city buildings, cars, text, thin wires, floating parts",
+   "target_polycount": "high (300k+), then decimate to <150k for print",
+   "prompt_short": "Architectural scale model of the Mosque of Ibn Tulun, Cairo: huge square courtyard enclosed by low arcades of pointed arches, a square domed ablution pavilion in the centre, a minaret with an external spiral stair on a square base, outer walls topped with openwork crenellations; flat base. Solid, watertight, thick walls, no floating parts, printable."
   },
   "reference_images": {
    "needed_views": [
@@ -325,6 +446,25 @@
    "printables": 5.0,
    "makerworld": "free",
    "thingiverse": "free-teaser"
+  },
+  "listing": {
+   "title": "Mosque of Ibn Tulun – 3D Printable Architectural Model (single & 4-colour, fits A1 mini)",
+   "description": "Printable model of Mosque of Ibn Tulun (Cairo, Egypt). Oldest intact mosque in Cairo. Main file fits 180 mm beds (Bambu A1 mini and larger); large version for 220 mm+ beds. 4-colour 3MF (base grey · walls ochre brick · dome stone · crenellations ochre) plus single-colour STL. Supports-free where possible; 0.2 mm layers recommended.",
+   "tags": [
+    "mosque",
+    "islamic architecture",
+    "mosque of ibn tulun",
+    "egypt",
+    "landmark",
+    "multicolor",
+    "AMS",
+    "architecture model",
+    "Ramadan gift",
+    "Eid gift"
+   ],
+   "price": "$3.99 (Printables $5.00; MakerWorld free/members; Thingiverse free teaser)",
+   "photo_credits_line": "\"Ibn Tulun Mosque, Cairo14\" by ولاء, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ibn_Tulun_Mosque,_Cairo14.jpg); \"Ibn Tulun Mosque, Cairo1\" by ولاء, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ibn_Tulun_Mosque,_Cairo1.jpg); \"Ibn Tulun Mosque, Cairo11\" by ولاء, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ibn_Tulun_Mosque,_Cairo11.jpg)",
+   "notes": ""
   }
  },
  {
@@ -338,8 +478,9 @@
   "meshy": {
    "mode": "image-to-3d (multi-image) + text guidance",
    "prompt": "Highly detailed architectural scale model of Great Mosque of Samarra (Malwiya), accurate to its current appearance. Key features: 52 m helical ramp minaret (Malwiya) on square base; ruined brick enclosure wall with semicircular towers. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
-   "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
-   "target_polycount": "high (300k+), then decimate to <150k for print"
+   "negative_prompt": "people, fences, lamp posts, signs, text, thin wires, floating parts",
+   "target_polycount": "high (300k+), then decimate to <150k for print",
+   "prompt_short": "Architectural scale model of the Malwiya spiral minaret and Great Mosque of Samarra, Iraq: tall cone-shaped brick minaret with a wide helical ramp winding up five turns to a small top pavilion, on a square base, beside a long section of brick enclosure wall with semicircular towers; flat desert base. Solid, watertight, thick ramp, no floating parts, printable."
   },
   "reference_images": {
    "needed_views": [
@@ -366,6 +507,25 @@
    "printables": 5.0,
    "makerworld": "free",
    "thingiverse": "free-teaser"
+  },
+  "listing": {
+   "title": "Great Mosque of Samarra (Malwiya) – 3D Printable Architectural Model (single & 4-colour, fits A1 mini)",
+   "description": "Printable model of Great Mosque of Samarra (Malwiya) (Samarra, Iraq). Iconic spiral minaret. Main file fits 180 mm beds (Bambu A1 mini and larger); large version for 220 mm+ beds. 4-colour 3MF (base sand · minaret brick tan · wall brick) plus single-colour STL. Supports-free where possible; 0.2 mm layers recommended.",
+   "tags": [
+    "mosque",
+    "islamic architecture",
+    "great mosque of samarra",
+    "iraq",
+    "landmark",
+    "multicolor",
+    "AMS",
+    "architecture model",
+    "Ramadan gift",
+    "Eid gift"
+   ],
+   "price": "$3.99 (Printables $5.00; MakerWorld free/members; Thingiverse free teaser)",
+   "photo_credits_line": "\"Samarra, Iraq (25270211056)\" by Chris Hoare, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Samarra,_Iraq_(25270211056).jpg); \"مأذنة سامراء (1)\" by Taisir Mahdi, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:%D9%85%D8%A3%D8%B0%D9%86%D8%A9_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1_(1).jpg); \"مأذنة الملوية في سامراء Malwiya Minaret Samarra\" by حكمت العياشي, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:%D9%85%D8%A3%D8%B0%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%8A%D8%A9_%D9%81%D9%8A_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1_Malwiya_Minaret_Samarra.jpg)",
+   "notes": ""
   }
  },
  {
@@ -379,8 +539,9 @@
   "meshy": {
    "mode": "image-to-3d (multi-image) + text guidance",
    "prompt": "Highly detailed architectural scale model of Mosque–Cathedral of Córdoba, accurate to its current appearance. Key features: Hypostyle hall with red-and-white double horseshoe arches (show as cutaway section); bell-tower minaret; courtyard of orange trees; crenellated walls. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
-   "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
-   "target_polycount": "high (300k+), then decimate to <150k for print"
+   "negative_prompt": "people, cars, river, bridge, city houses, text, thin wires, floating parts",
+   "target_polycount": "high (300k+), then decimate to <150k for print",
+   "prompt_short": "Architectural scale model of the Mosque–Cathedral of Córdoba, Spain: large rectangular complex with crenellated golden stone walls, many parallel low tiled roofs over the hypostyle hall, a taller cross-shaped Renaissance nave rising in the centre, a tall square bell tower at the courtyard corner, a courtyard with rows of trees as simple solids; flat base. Solid, watertight, thick walls, no floating parts, printable."
   },
   "reference_images": {
    "needed_views": [
@@ -407,6 +568,25 @@
    "printables": 5.0,
    "makerworld": "free",
    "thingiverse": "free-teaser"
+  },
+  "listing": {
+   "title": "Mosque–Cathedral of Córdoba – 3D Printable Architectural Model (single & 4-colour, fits A1 mini)",
+   "description": "Printable model of Mosque–Cathedral of Córdoba (Córdoba, Spain). Masterpiece of Umayyad al-Andalus. Main file fits 180 mm beds (Bambu A1 mini and larger); large version for 220 mm+ beds. 4-colour 3MF (base grey · walls golden stone · roofs terracotta · tower stone) plus single-colour STL. Supports-free where possible; 0.2 mm layers recommended.",
+   "tags": [
+    "mosque",
+    "islamic architecture",
+    "mosque–cathedral of córdoba",
+    "spain",
+    "landmark",
+    "multicolor",
+    "AMS",
+    "architecture model",
+    "Ramadan gift",
+    "Eid gift"
+   ],
+   "price": "$3.99 (Printables $5.00; MakerWorld free/members; Thingiverse free teaser)",
+   "photo_credits_line": "\"Córdoba Spain View-of-the-Mosque-of-Cordoba-01\" by CEphoto, Uwe Aranas, CC BY-SA 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:C%C3%B3rdoba_Spain_View-of-the-Mosque-of-Cordoba-01.jpg); \"View to the Great Mosque from the Lions Tower of the Alcázar de los Reyes Cristianos. Cordoba, Spain\" by Ввласенко, CC BY-SA 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:View_to_the_Great_Mosque_from_the_Lions_Tower_of_the_Alc%C3%A1zar_de_los_Reyes_Cristianos._Cordoba,_Spain.jpg); \"Mosque-Cathedral of Córdoba 2\" by kerberosmansour, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mosque-Cathedral_of_C%C3%B3rdoba_2.jpg)",
+   "notes": "Name it 'Mosque–Cathedral of Córdoba' (its official status) and describe its Umayyad history."
   }
  },
  {

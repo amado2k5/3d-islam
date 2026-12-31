@@ -1,0 +1,97 @@
+{
+ "id": "ibn-tulun",
+ "verified": "2026-12-31",
+ "views_checked_visually": true,
+ "views": [
+  {
+   "role": "primary",
+   "description": "Courtyard: arcades, ablution dome, spiral minaret behind",
+   "file": "Ibn Tulun Mosque, Cairo14.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibn_Tulun_Mosque,_Cairo14.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Ibn_Tulun_Mosque%2C_Cairo14.jpg",
+   "size_px": [
+    4284,
+    5712
+   ],
+   "license": "Public domain",
+   "license_url": "",
+   "author": "ولاء",
+   "date": "2026-04-07 14:07:37",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"Ibn Tulun Mosque, Cairo14\" by ولاء, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ibn_Tulun_Mosque,_Cairo14.jpg)"
+  },
+  {
+   "role": "courtyard-2",
+   "description": "Courtyard with dome and minaret",
+   "file": "Ibn Tulun Mosque, Cairo1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibn_Tulun_Mosque,_Cairo1.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Ibn_Tulun_Mosque%2C_Cairo1.jpg",
+   "size_px": [
+    4284,
+    5712
+   ],
+   "license": "Public domain",
+   "license_url": "",
+   "author": "ولاء",
+   "date": "2026-04-07 14:04:35",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"Ibn Tulun Mosque, Cairo1\" by ولاء, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ibn_Tulun_Mosque,_Cairo1.jpg)"
+  },
+  {
+   "role": "fountain",
+   "description": "Ablution dome (fawwara)",
+   "file": "Ibn Tulun Mosque, Cairo11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibn_Tulun_Mosque,_Cairo11.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ibn_Tulun_Mosque%2C_Cairo11.jpg",
+   "size_px": [
+    4284,
+    5712
+   ],
+   "license": "Public domain",
+   "license_url": "",
+   "author": "ولاء",
+   "date": "2026-04-07 14:07:17",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"Ibn Tulun Mosque, Cairo11\" by ولاء, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ibn_Tulun_Mosque,_Cairo11.jpg)"
+  },
+  {
+   "role": "minaret",
+   "description": "Spiral minaret",
+   "file": "Ibn Tulun Mosque, Cairo104.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ibn_Tulun_Mosque,_Cairo104.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Ibn_Tulun_Mosque%2C_Cairo104.jpg",
+   "size_px": [
+    4284,
+    5712
+   ],
+   "license": "Public domain",
+   "license_url": "",
+   "author": "ولاء",
+   "date": "2026-04-07 14:34:17",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"Ibn Tulun Mosque, Cairo104\" by ولاء, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ibn_Tulun_Mosque,_Cairo104.jpg)"
+  },
+  {
+   "role": "entrance",
+   "description": "Outer wall with crenellations and entrance",
+   "file": "Flickr - Gaspa - Cairo, Moschea di Ibn-Tulun.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Moschea_di_Ibn-Tulun.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Flickr_-_Gaspa_-_Cairo%2C_Moschea_di_Ibn-Tulun.jpg",
+   "size_px": [
+    2048,
+    1361
+   ],
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Francesco Gasparetti from Senigallia, Italy",
+   "date": "2006-12-26 15:36",
+   "rights": "commercial OK with attribution",
+   "attribution": "\"Flickr - Gaspa - Cairo, Moschea di Ibn-Tulun\" by Francesco Gasparetti from Senigallia, Italy, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Flickr_-_Gaspa_-_Cairo,_Moschea_di_Ibn-Tulun.jpg)"
+  }
+ ],
+ "current_architecture": "Built 879, the oldest intact mosque in Cairo: huge square courtyard with pointed-arch arcades, a domed ablution fountain in the centre, a spiral external-stair minaret and an openwork crenellated parapet.",
+ "gaps": [
+  "No aerial photo; use a satellite view for the layout.",
+  "The openwork crenellations need to be at least 1.2 mm in the main size, or made solid."
+ ]
+}

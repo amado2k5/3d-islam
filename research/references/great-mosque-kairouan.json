@@ -1,0 +1,113 @@
+{
+ "id": "great-mosque-kairouan",
+ "verified": "2026-12-31",
+ "views_checked_visually": true,
+ "views": [
+  {
+   "role": "primary",
+   "description": "Elevated view: courtyard arcades, three-tier minaret, buttressed walls",
+   "file": "Ville de Kairouan, 31 janvier 2018 DSC 7541.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ville_de_Kairouan,_31_janvier_2018_DSC_7541.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Ville_de_Kairouan%2C_31_janvier_2018_DSC_7541.jpg",
+   "size_px": [
+    4634,
+    3076
+   ],
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Habib M'henni",
+   "date": "2018-01-31 14:09:21",
+   "rights": "commercial OK with attribution",
+   "attribution": "\"Ville de Kairouan, 31 janvier 2018 DSC 7541\" by Habib M'henni, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ville_de_Kairouan,_31_janvier_2018_DSC_7541.jpg)"
+  },
+  {
+   "role": "elevated-2",
+   "description": "Elevated view, wider",
+   "file": "Ville de Kairouan, 31 janvier 2018 DSC 7548.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ville_de_Kairouan,_31_janvier_2018_DSC_7548.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Ville_de_Kairouan%2C_31_janvier_2018_DSC_7548.jpg",
+   "size_px": [
+    4634,
+    3076
+   ],
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Habib M'henni",
+   "date": "2018-01-31 14:11:34",
+   "rights": "commercial OK with attribution",
+   "attribution": "\"Ville de Kairouan, 31 janvier 2018 DSC 7548\" by Habib M'henni, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ville_de_Kairouan,_31_janvier_2018_DSC_7548.jpg)"
+  },
+  {
+   "role": "exterior-wall",
+   "description": "Buttressed exterior wall and mihrab dome",
+   "file": "Ville de Kairouan, 31 janvier 2018 DSC 7509.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ville_de_Kairouan,_31_janvier_2018_DSC_7509.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Ville_de_Kairouan%2C_31_janvier_2018_DSC_7509.jpg",
+   "size_px": [
+    4634,
+    3076
+   ],
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Habib M'henni",
+   "date": "2018-01-31 13:53:03",
+   "rights": "commercial OK with attribution",
+   "attribution": "\"Ville de Kairouan, 31 janvier 2018 DSC 7509\" by Habib M'henni, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ville_de_Kairouan,_31_janvier_2018_DSC_7509.jpg)"
+  },
+  {
+   "role": "mihrab-dome",
+   "description": "Ribbed mihrab dome",
+   "file": "Ville de Kairouan, 31 janvier 2018 DSC 7543.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Ville_de_Kairouan,_31_janvier_2018_DSC_7543.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Ville_de_Kairouan%2C_31_janvier_2018_DSC_7543.jpg",
+   "size_px": [
+    4634,
+    3076
+   ],
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Habib M'henni",
+   "date": "2018-01-31 14:10:03",
+   "rights": "commercial OK with attribution",
+   "attribution": "\"Ville de Kairouan, 31 janvier 2018 DSC 7543\" by Habib M'henni, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Ville_de_Kairouan,_31_janvier_2018_DSC_7543.jpg)"
+  },
+  {
+   "role": "courtyard",
+   "description": "Courtyard and minaret",
+   "file": "Cour et minaret de la Grande Mosquée de Kairouan.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Cour_et_minaret_de_la_Grande_Mosqu%C3%A9e_de_Kairouan.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cour_et_minaret_de_la_Grande_Mosqu%C3%A9e_de_Kairouan.jpg",
+   "size_px": [
+    4288,
+    2848
+   ],
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Mohamed Amine ABASSI",
+   "date": "2012-10-07 13:56:34",
+   "rights": "commercial OK with attribution",
+   "attribution": "\"Cour et minaret de la Grande Mosquée de Kairouan\" by Mohamed Amine ABASSI, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Cour_et_minaret_de_la_Grande_Mosqu%C3%A9e_de_Kairouan.jpg)"
+  },
+  {
+   "role": "3d-layout",
+   "description": "Public-domain 3D computer model (massing/layout)",
+   "file": "3D computer modeling of the Great mosquee of Kairouan-blank.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:3D_computer_modeling_of_the_Great_mosquee_of_Kairouan-blank.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/3D_computer_modeling_of_the_Great_mosquee_of_Kairouan-blank.jpg",
+   "size_px": [
+    5500,
+    2700
+   ],
+   "license": "Public domain",
+   "license_url": "",
+   "author": "Tachymètre (talk)",
+   "date": "2010-01-06",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"3D computer modeling of the Great mosquee of Kairouan-blank\" by Tachymètre (talk), Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:3D_computer_modeling_of_the_Great_mosquee_of_Kairouan-blank.jpg)"
+  }
+ ],
+ "current_architecture": "9th-century Aghlabid form: massive buttressed walls, a three-tier square minaret, a courtyard with horseshoe-arch arcades and a ribbed mihrab dome.",
+ "gaps": [
+  "Good coverage. A public-domain 3D massing render exists and helps with layout."
+ ]
+}

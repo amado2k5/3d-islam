@@ -1,0 +1,114 @@
+{
+ "id": "cordoba",
+ "verified": "2026-12-31",
+ "views_checked_visually": true,
+ "views": [
+  {
+   "role": "primary",
+   "description": "Exterior: Umayyad walls, cathedral crossing, bell tower",
+   "file": "Córdoba Spain View-of-the-Mosque-of-Cordoba-01.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%B3rdoba_Spain_View-of-the-Mosque-of-Cordoba-01.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/C%C3%B3rdoba_Spain_View-of-the-Mosque-of-Cordoba-01.jpg",
+   "size_px": [
+    3849,
+    2566
+   ],
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "CEphoto, Uwe Aranas",
+   "date": "2010-02-19",
+   "rights": "commercial OK with attribution; share-alike: reference only, do not reuse the photo itself in listings",
+   "attribution": "\"Córdoba Spain View-of-the-Mosque-of-Cordoba-01\" by CEphoto, Uwe Aranas, CC BY-SA 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:C%C3%B3rdoba_Spain_View-of-the-Mosque-of-Cordoba-01.jpg)"
+  },
+  {
+   "role": "from-alcazar",
+   "description": "Distant view from the Alcázar",
+   "file": "View to the Great Mosque from the Lions Tower of the Alcázar de los Reyes Cristianos. Cordoba, Spain.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:View_to_the_Great_Mosque_from_the_Lions_Tower_of_the_Alc%C3%A1zar_de_los_Reyes_Cristianos._Cordoba,_Spain.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/View_to_the_Great_Mosque_from_the_Lions_Tower_of_the_Alc%C3%A1zar_de_los_Reyes_Cristianos._Cordoba%2C_Spain.jpg",
+   "size_px": [
+    5597,
+    2629
+   ],
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "author": "Ввласенко",
+   "date": "2013-05-02 18:43:41",
+   "rights": "commercial OK with attribution; share-alike: reference only, do not reuse the photo itself in listings",
+   "attribution": "\"View to the Great Mosque from the Lions Tower of the Alcázar de los Reyes Cristianos. Cordoba, Spain\" by Ввласенко, CC BY-SA 3.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:View_to_the_Great_Mosque_from_the_Lions_Tower_of_the_Alc%C3%A1zar_de_los_Reyes_Cristianos._Cordoba,_Spain.jpg)"
+  },
+  {
+   "role": "exterior-wall-cc0",
+   "description": "Exterior wall and gate (CC0)",
+   "file": "Mosque-Cathedral of Córdoba 2.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mosque-Cathedral_of_C%C3%B3rdoba_2.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Mosque-Cathedral_of_C%C3%B3rdoba_2.jpg",
+   "size_px": [
+    3264,
+    2448
+   ],
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "kerberosmansour",
+   "date": "8 April 2015 (according to Exif data)",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"Mosque-Cathedral of Córdoba 2\" by kerberosmansour, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mosque-Cathedral_of_C%C3%B3rdoba_2.jpg)"
+  },
+  {
+   "role": "arches-cc0",
+   "description": "Double horseshoe arches (CC0)",
+   "file": "Mosque-Cathedral of Córdoba 3.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mosque-Cathedral_of_C%C3%B3rdoba_3.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Mosque-Cathedral_of_C%C3%B3rdoba_3.jpg",
+   "size_px": [
+    3264,
+    2448
+   ],
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "kerberosmansour",
+   "date": "8 April 2015 (according to Exif data)",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"Mosque-Cathedral of Córdoba 3\" by kerberosmansour, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mosque-Cathedral_of_C%C3%B3rdoba_3.jpg)"
+  },
+  {
+   "role": "tower",
+   "description": "Bell tower over the minaret",
+   "file": "Clocktower minaret cordoba.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Clocktower_minaret_cordoba.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Clocktower_minaret_cordoba.jpg",
+   "size_px": [
+    3032,
+    4456
+   ],
+   "license": "Public domain",
+   "license_url": "",
+   "author": "Jebulon",
+   "date": "2010-08-11",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"Clocktower minaret cordoba\" by Jebulon, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Clocktower_minaret_cordoba.jpg)"
+  },
+  {
+   "role": "mihrab",
+   "description": "Mihrab",
+   "file": "Mirhab mezquita cordoba.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Mirhab_mezquita_cordoba.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Mirhab_mezquita_cordoba.jpg",
+   "size_px": [
+    4328,
+    2972
+   ],
+   "license": "Public domain",
+   "license_url": "",
+   "author": "Jebulon",
+   "date": "2010-08-11 15:32:49",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"Mirhab mezquita cordoba\" by Jebulon, Public domain, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Mirhab_mezquita_cordoba.jpg)"
+  }
+ ],
+ "current_architecture": "Mosque–Cathedral: Umayyad hypostyle hall (785–987) with red-and-white double horseshoe arches, a 16th-century cathedral nave inserted in the centre, a bell tower encasing the old minaret and a crenellated enclosure.",
+ "gaps": [
+  "Exterior views are CC BY-SA; the CC0 photos are of the wall gate and interior.",
+  "No aerial photo is available."
+ ]
+}

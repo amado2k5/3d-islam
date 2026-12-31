@@ -1,0 +1,97 @@
+{
+ "id": "al-aqsa-qibli",
+ "verified": "2026-12-31",
+ "views_checked_visually": true,
+ "views": [
+  {
+   "role": "primary",
+   "description": "North-east 3/4 view: lead dome, seven-arch north portico, full hall",
+   "file": "Jerusalem-2013-Temple Mount-Al-Aqsa Mosque (NE exposure).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Al-Aqsa_Mosque_(NE_exposure).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Jerusalem-2013-Temple_Mount-Al-Aqsa_Mosque_%28NE_exposure%29.jpg",
+   "size_px": [
+    8000,
+    4299
+   ],
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Godot13",
+   "date": "2013-11-14 08:55:08",
+   "rights": "commercial OK with attribution; share-alike: reference only, do not reuse the photo itself in listings",
+   "attribution": "\"Jerusalem-2013-Temple Mount-Al-Aqsa Mosque (NE exposure)\" by Godot13, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Temple_Mount-Al-Aqsa_Mosque_(NE_exposure).jpg)"
+  },
+  {
+   "role": "north-portal-cc0",
+   "description": "North portico and dome (CC0)",
+   "file": "Jerusalem Temple Mount Al-Aqsa Mosque (43195416601).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Al-Aqsa_Mosque_(43195416601).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Jerusalem_Temple_Mount_Al-Aqsa_Mosque_%2843195416601%29.jpg",
+   "size_px": [
+    5184,
+    3456
+   ],
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Gary Todd from Xinzheng, China",
+   "date": "2018-07-04 19:12",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"Jerusalem Temple Mount Al-Aqsa Mosque (43195416601)\" by Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Al-Aqsa_Mosque_(43195416601).jpg)"
+  },
+  {
+   "role": "side-cc0",
+   "description": "Side with dome (CC0)",
+   "file": "Jerusalem Temple Mount Al-Aqsa Mosque (29324502388).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Al-Aqsa_Mosque_(29324502388).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Jerusalem_Temple_Mount_Al-Aqsa_Mosque_%2829324502388%29.jpg",
+   "size_px": [
+    5184,
+    3456
+   ],
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Gary Todd from Xinzheng, China",
+   "date": "2018-07-04 19:08",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"Jerusalem Temple Mount Al-Aqsa Mosque (29324502388)\" by Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Al-Aqsa_Mosque_(29324502388).jpg)"
+  },
+  {
+   "role": "east-facade",
+   "description": "East facade with dome",
+   "file": "Jerusalem-2013-Al-Aqsa Mosque 04.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Al-Aqsa_Mosque_04.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Jerusalem-2013-Al-Aqsa_Mosque_04.jpg",
+   "size_px": [
+    7592,
+    4833
+   ],
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Godot13",
+   "date": "2013-03-24",
+   "rights": "commercial OK with attribution; share-alike: reference only, do not reuse the photo itself in listings",
+   "attribution": "\"Jerusalem-2013-Al-Aqsa Mosque 04\" by Godot13, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jerusalem-2013-Al-Aqsa_Mosque_04.jpg)"
+  },
+  {
+   "role": "dome",
+   "description": "Dome detail",
+   "file": "Dome of the Al-Aqsa Mosque (20160).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Dome_of_the_Al-Aqsa_Mosque_(20160).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Dome_of_the_Al-Aqsa_Mosque_%2820160%29.jpg",
+   "size_px": [
+    4433,
+    2783
+   ],
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Rhododendrites",
+   "date": "2017-03-12 23:25:09",
+   "rights": "commercial OK with attribution; share-alike: reference only, do not reuse the photo itself in listings",
+   "attribution": "\"Dome of the Al-Aqsa Mosque (20160)\" by Rhododendrites, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Dome_of_the_Al-Aqsa_Mosque_(20160).jpg)"
+  }
+ ],
+ "current_architecture": "Qibli hall (rebuilt 1035, later restorations): basilican hall with gabled roofs, grey lead-covered dome over the qibla end, and a seven-arch north portico with a raised central bay.",
+ "gaps": [
+  "The best full view (2013) is CC BY-SA; the CC0 2018 views show part of the building.",
+  "No aerial photo is available."
+ ]
+}

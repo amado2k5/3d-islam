@@ -1,0 +1,79 @@
+{
+ "id": "great-mosque-samarra",
+ "verified": "2026-12-31",
+ "views_checked_visually": true,
+ "views": [
+  {
+   "role": "primary",
+   "description": "Malwiya minaret with enclosure wall (pre-2005 top)",
+   "file": "Samarra, Iraq (25270211056).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Samarra,_Iraq_(25270211056).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Samarra%2C_Iraq_%2825270211056%29.jpg",
+   "size_px": [
+    6176,
+    4048
+   ],
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Chris Hoare",
+   "date": "Late 70s 08:18",
+   "rights": "commercial OK with attribution",
+   "attribution": "\"Samarra, Iraq (25270211056)\" by Chris Hoare, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Samarra,_Iraq_(25270211056).jpg)"
+  },
+  {
+   "role": "2017",
+   "description": "Minaret with wall, after 2005 damage repaired",
+   "file": "مأذنة سامراء (1).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%A3%D8%B0%D9%86%D8%A9_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1_(1).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/%D9%85%D8%A3%D8%B0%D9%86%D8%A9_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1_%281%29.jpg",
+   "size_px": [
+    5796,
+    3870
+   ],
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Taisir Mahdi",
+   "date": "2017-01-13 09:46:45",
+   "rights": "commercial OK with attribution; share-alike: reference only, do not reuse the photo itself in listings",
+   "attribution": "\"مأذنة سامراء (1)\" by Taisir Mahdi, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:%D9%85%D8%A3%D8%B0%D9%86%D8%A9_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1_(1).jpg)"
+  },
+  {
+   "role": "minaret-hires",
+   "description": "High-resolution minaret",
+   "file": "مأذنة الملوية في سامراء Malwiya Minaret Samarra.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%A3%D8%B0%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%8A%D8%A9_%D9%81%D9%8A_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1_Malwiya_Minaret_Samarra.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/%D9%85%D8%A3%D8%B0%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%8A%D8%A9_%D9%81%D9%8A_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1_Malwiya_Minaret_Samarra.jpg",
+   "size_px": [
+    6016,
+    4016
+   ],
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "حكمت العياشي",
+   "date": "2022-06-17 10:06:49",
+   "rights": "commercial OK with attribution; share-alike: reference only, do not reuse the photo itself in listings",
+   "attribution": "\"مأذنة الملوية في سامراء Malwiya Minaret Samarra\" by حكمت العياشي, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:%D9%85%D8%A3%D8%B0%D9%86%D8%A9_%D8%A7%D9%84%D9%85%D9%84%D9%88%D9%8A%D8%A9_%D9%81%D9%8A_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1_Malwiya_Minaret_Samarra.jpg)"
+  },
+  {
+   "role": "wall",
+   "description": "Enclosure wall with semicircular towers",
+   "file": "Nation past.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Nation_past.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Nation_past.jpg",
+   "size_px": [
+    3888,
+    2592
+   ],
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "author": "Ikhlas2",
+   "date": "2012-03-21 11:46:16",
+   "rights": "commercial OK with attribution; share-alike: reference only, do not reuse the photo itself in listings",
+   "attribution": "\"Nation past\" by Ikhlas2, CC BY-SA 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Nation_past.jpg)"
+  }
+ ],
+ "current_architecture": "851. The 52 m spiral Malwiya minaret stands on a square base inside a vast brick enclosure with semicircular towers; the interior is a ruin. The top was damaged in 2005 and repaired.",
+ "gaps": [
+  "The best clean full view is from the late 1970s (CC BY 2.0), before the 2005 damage. Use the 2017 and 2022 photos for the current top."
+ ]
+}

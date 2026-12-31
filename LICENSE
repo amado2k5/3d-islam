@@ -1,4 +1,42 @@
-MIT License
+3d-islam: licensing overview
+===========================
+
+This repository contains material under DIFFERENT terms. Read this whole file.
+
+1. SOFTWARE (MIT License)
+   The MIT License below applies ONLY to software source code:
+     - site/*.html, site/*.css, site/app.js
+     - tools/*.py and tools/*.sh, EXCEPT anything listed in section 2
+     - tests/**
+     - .github/** and docs/deploy/**
+   site/vendor/model-viewer.min.js is third-party software (Google LLC, BSD-3-Clause)
+   and keeps its own license.
+
+2. EXCLUDED: 3D MODELS AND MODEL CONTENT (all rights reserved)
+   The MIT License does NOT apply to, and no license is granted for, any of the following,
+   wherever they appear (in this repository, its history, the website, or elsewhere):
+     - 3D model data in any format, including site/models/**/preview.glb and any GLB,
+       glTF, STL, 3MF, OBJ, FBX, PLY or STEP file;
+     - model generator scripts or parametric definitions that produce a specific model
+       (for example any tools/fallback_*.py present in this repository's history);
+     - renders, posters and screenshots of models (site/models/**/poster.*);
+     - catalogue text and listing copy (site/data/models.json "summary", "preview_note",
+       research/**/listing text);
+     - the names, prompts and designs of islam.museum models.
+   Copyright (c) 2026 Ahmed Abdel Aal / islam.museum. All rights reserved.
+   See MODELS-LICENSE.md for the preview terms.
+
+3. THIRD-PARTY PHOTOGRAPHS AND REFERENCES
+   research/** lists photographs by third parties with their authors, licenses and links.
+   Those works are NOT part of this repository's licenses. Each stays under its own
+   license (CC0, CC BY, CC BY-SA, GFDL, public domain, etc.) and belongs to its author.
+
+4. COMMUNITY SUBMISSIONS
+   Models submitted by community members remain the property of their creators under
+   the license they state in their submission.
+
+-------------------------------------------------------------------------------
+MIT License (applies only to the software listed in section 1)
 
 Copyright (c) 2026 Ahmed Abdel Aal
 

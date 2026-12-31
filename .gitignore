@@ -1,7 +1,17 @@
-# Printable files are not published until verified and approved by the owner
-models/**/*.stl
-models/**/*.3mf
+# Printable / sale-grade files never go in this public repo (see LICENSE section 2, tools/check_repo_rights.py)
+*.stl
+*.3mf
+*.obj
+*.fbx
+*.ply
+*.zip
+*.blend
+*.step
+*.stp
+private/
+sale/
 incoming/
 build/
+models/
 node_modules/
 __pycache__/

@@ -1,0 +1,114 @@
+{
+ "id": "dome-of-the-rock",
+ "verified": "2026-12-31",
+ "views_checked_visually": true,
+ "views": [
+  {
+   "role": "primary",
+   "description": "Frontal elevation of one octagon face: gold dome, drum, tile panels, portal",
+   "file": "Jerusalem Temple Mount Dome of the Rock (43195420361).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Dome_of_the_Rock_(43195420361).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Jerusalem_Temple_Mount_Dome_of_the_Rock_%2843195420361%29.jpg",
+   "size_px": [
+    5184,
+    3456
+   ],
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Gary Todd from Xinzheng, China",
+   "date": "2018-07-04 19:12",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"Jerusalem Temple Mount Dome of the Rock (43195420361)\" by Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Dome_of_the_Rock_(43195420361).jpg)"
+  },
+  {
+   "role": "face-2",
+   "description": "Adjacent face with portal",
+   "file": "Jerusalem Temple Mount Dome of the Rock (43195411971).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Dome_of_the_Rock_(43195411971).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Jerusalem_Temple_Mount_Dome_of_the_Rock_%2843195411971%29.jpg",
+   "size_px": [
+    5184,
+    3456
+   ],
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Gary Todd from Xinzheng, China",
+   "date": "2018-07-04 19:12",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"Jerusalem Temple Mount Dome of the Rock (43195411971)\" by Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Dome_of_the_Rock_(43195411971).jpg)"
+  },
+  {
+   "role": "three-quarter",
+   "description": "3/4 view",
+   "file": "Jerusalem Temple Mount Dome of the Rock (42477091664).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Dome_of_the_Rock_(42477091664).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Jerusalem_Temple_Mount_Dome_of_the_Rock_%2842477091664%29.jpg",
+   "size_px": [
+    5184,
+    3456
+   ],
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Gary Todd from Xinzheng, China",
+   "date": "2018-07-04 19:13",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"Jerusalem Temple Mount Dome of the Rock (42477091664)\" by Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Dome_of_the_Rock_(42477091664).jpg)"
+  },
+  {
+   "role": "far",
+   "description": "Wider view with platform",
+   "file": "Jerusalem Temple Mount Dome of the Rock (41384969600).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Dome_of_the_Rock_(41384969600).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Jerusalem_Temple_Mount_Dome_of_the_Rock_%2841384969600%29.jpg",
+   "size_px": [
+    5184,
+    3456
+   ],
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Gary Todd from Xinzheng, China",
+   "date": "2018-07-04 19:14",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"Jerusalem Temple Mount Dome of the Rock (41384969600)\" by Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Dome_of_the_Rock_(41384969600).jpg)"
+  },
+  {
+   "role": "tiles",
+   "description": "Tile and calligraphy band detail",
+   "file": "Jerusalem Temple Mount Dome of the Rock (43145675282).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Dome_of_the_Rock_(43145675282).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Jerusalem_Temple_Mount_Dome_of_the_Rock_%2843145675282%29.jpg",
+   "size_px": [
+    5184,
+    3456
+   ],
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "author": "Gary Todd from Xinzheng, China",
+   "date": "2018-07-04 19:21",
+   "rights": "commercial OK; no attribution legally required (credit anyway)",
+   "attribution": "\"Jerusalem Temple Mount Dome of the Rock (43145675282)\" by Gary Todd from Xinzheng, China, CC0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jerusalem_Temple_Mount_Dome_of_the_Rock_(43145675282).jpg)"
+  },
+  {
+   "role": "2024",
+   "description": "2024 view along path",
+   "file": "Jerusalem-temple-mount-V4-054.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Jerusalem-temple-mount-V4-054.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Jerusalem-temple-mount-V4-054.jpg",
+   "size_px": [
+    5472,
+    3648
+   ],
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "author": "Bukvoed",
+   "date": "2024-10-03 08:25:40",
+   "rights": "commercial OK with attribution",
+   "attribution": "\"Jerusalem-temple-mount-V4-054\" by Bukvoed, CC BY 4.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Jerusalem-temple-mount-V4-054.jpg)"
+  }
+ ],
+ "current_architecture": "Octagonal shrine (691), with the gilded dome re-covered in 1993. A blue and turquoise tile band and calligraphy frieze run around the drum and walls, with four portals. It is a shrine, not a congregational mosque; listing text should say so.",
+ "gaps": [
+  "Commons search results for this building include political posters (khamenei.ir); these are excluded. Use only the listed Gary Todd CC0 series.",
+  "No aerial photo is available."
+ ]
+}

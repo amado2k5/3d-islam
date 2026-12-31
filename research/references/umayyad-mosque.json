@@ -1,0 +1,80 @@
+{
+ "id": "umayyad-mosque",
+ "verified": "2026-12-31",
+ "views_checked_visually": true,
+ "views": [
+  {
+   "role": "primary",
+   "description": "Courtyard: transept facade with mosaics, Dome of the Eagle, arcades, treasury",
+   "file": "CSC 0190 (5300274180).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:CSC_0190_(5300274180).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/CSC_0190_%285300274180%29.jpg",
+   "size_px": [
+    4288,
+    2848
+   ],
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Lazhar Neftien from Toulouse, France",
+   "date": "2009-09-20 12:24",
+   "rights": "commercial OK with attribution",
+   "attribution": "\"CSC 0190 (5300274180)\" by Lazhar Neftien from Toulouse, France, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:CSC_0190_(5300274180).jpg)"
+  },
+  {
+   "role": "rooftop",
+   "description": "Exterior over rooftops: dome, gabled hall, minarets",
+   "file": "Damaskus, Blick über die Dächer der Altstadt zur Omayadenmoschee mit ihren drei Minaretten (38707059131).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Damaskus,_Blick_%C3%BCber_die_D%C3%A4cher_der_Altstadt_zur_Omayadenmoschee_mit_ihren_drei_Minaretten_(38707059131).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Damaskus%2C_Blick_%C3%BCber_die_D%C3%A4cher_der_Altstadt_zur_Omayadenmoschee_mit_ihren_drei_Minaretten_%2838707059131%29.jpg",
+   "size_px": [
+    4132,
+    1046
+   ],
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Herbert Frank from Wien (Vienna), AT",
+   "date": "2006-05-15 14:41",
+   "rights": "commercial OK with attribution",
+   "attribution": "\"Damaskus, Blick über die Dächer der Altstadt zur Omayadenmoschee mit ihren drei Minaretten (38707059131)\" by Herbert Frank from Wien (Vienna), AT, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:Damaskus,_Blick_%C3%BCber_die_D%C3%A4cher_der_Altstadt_zur_Omayadenmoschee_mit_ihren_drei_Minaretten_(38707059131).jpg)"
+  },
+  {
+   "role": "arcade",
+   "description": "Courtyard arcade",
+   "file": "DSC 0066 (5300061706).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DSC_0066_(5300061706).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/58/DSC_0066_%285300061706%29.jpg",
+   "size_px": [
+    4288,
+    2848
+   ],
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Lazhar Neftien from Toulouse, France",
+   "date": "2009-09-19 14:29",
+   "rights": "commercial OK with attribution",
+   "attribution": "\"DSC 0066 (5300061706)\" by Lazhar Neftien from Toulouse, France, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:DSC_0066_(5300061706).jpg)"
+  },
+  {
+   "role": "minaret-exterior",
+   "description": "Exterior wall and minaret",
+   "file": "DSC 0056 (5299447293).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:DSC_0056_(5299447293).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/DSC_0056_%285299447293%29.jpg",
+   "size_px": [
+    2848,
+    4288
+   ],
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "author": "Lazhar Neftien from Toulouse, France",
+   "date": "2009-09-19 14:11",
+   "rights": "commercial OK with attribution",
+   "attribution": "\"DSC 0056 (5299447293)\" by Lazhar Neftien from Toulouse, France, CC BY 2.0, via Wikimedia Commons (https://commons.wikimedia.org/wiki/File:DSC_0056_(5299447293).jpg)"
+  }
+ ],
+ "current_architecture": "Rebuilt after the 1893 fire. Gabled prayer hall with a transept facade (gold mosaics), the Dome of the Eagle, 3 minarets (Bride, Jesus, Qaitbay), a courtyard with arcades and the Dome of the Treasury on columns.",
+ "gaps": [
+  "Newest openly licensed photos are from 2009. No verified post-2011 photo; the mosque is standing.",
+  "The Treasury columns are too thin for print; thicken them."
+ ]
+}
