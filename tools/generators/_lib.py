@@ -131,7 +131,7 @@ def finish(name, groups, colors, order, out, facts):
     scene.export(os.path.join(out, f"{name}.3mf"))
     rep = dict(facts, extents_mm=[round(float(v), 2) for v in whole.extents], watertight=bool(whole.is_watertight),
                bodies=len(whole.split(only_watertight=False)), triangles=int(len(whole.faces)),
-               volume_cm3=round(float(whole.volume) / 1000, 1))
+               volume_cm3=round(float(whole.volume) / 1000, 1), colors={k: colors[k] for k in final})
     json.dump(rep, open(os.path.join(out, "generator-report.json"), "w"), indent=1)
     print(json.dumps(rep, indent=1))
     assert rep["watertight"] and rep["bodies"] == 1, "generator output must be one watertight body"
@@ -162,3 +162,28 @@ def face_arches(apothem, n, z0, w, h, pier, depth, count):
             c = at(c, rz=math.degrees(a) - 90)
             cuts.append(at(c, apothem * math.cos(a), apothem * math.sin(a), z0))
     return cuts
+
+def helix_ramp(r_bottom, r_top, z0, height, turns, width, thick, x=0.0, y=0.0, seg_per_turn=48, ccw=True):
+    """Helical ramp of box segments wound round a tapering core (Malwiya-style). Segments overlap
+    so the union is one solid; 'width' sticks out from the core surface, 'thick' is vertical."""
+    n = int(turns * seg_per_turn); out = []
+    for i in range(n):
+        t = (i + 0.5) / n
+        a = (1 if ccw else -1) * 2 * math.pi * turns * t
+        r = r_bottom + (r_top - r_bottom) * t
+        seg_len = 2 * math.pi * (r + width / 2) / seg_per_turn * 1.35
+        b = blk(width + 1.0, seg_len, thick, 0, 0, 0)       # +1.0 mm sunk into the core
+        b = at(b, rz=math.degrees(a))
+        out.append(at(b, x + (r + width / 2 - 0.5) * math.cos(a), y + (r + width / 2 - 0.5) * math.sin(a), z0 + height * t - thick / 2))
+    return out
+
+def frustum(r0, r1, h, x=0.0, y=0.0, z0=0.0, sections=48):
+    return at(revolve(np.array([(0, 0), (r0, 0), (r1, h), (0, h)]), sections=sections), x, y, z0)
+
+def merlons(x0, x1, y, z0, size=1.6, along="x"):
+    """Row of square merlons (size^3) every 2*size along a wall top."""
+    out, n = [], int((x1 - x0) // (2 * size))
+    for i in range(n):
+        c = x0 + size + i * 2 * size
+        out.append(blk(size, size, size, c, y, z0) if along == "x" else blk(size, size, size, y, c, z0))
+    return out

@@ -54,7 +54,8 @@ with socketserver.TCPServer(("127.0.0.1", 0), functools.partial(Q, directory=SIT
         check(pg.locator("dialog[open]").count() == 0, "Escape closes dialog")
         check(pg.evaluate("document.activeElement.classList.contains('card')"), "focus returns to card")
         check(pg.evaluate("location.hash") == "", "hash cleared on close")
-        pg.goto(base + "#dome-of-the-rock"); pg.wait_for_selector("dialog[open]")
+        nopreview = next(m["id"] for m in data if not m.get("preview"))
+        pg.goto(base + "#" + nopreview); pg.wait_for_selector("dialog[open]")
         check(pg.locator("#no-model").is_visible(), "deep link to model without preview shows placeholder")
         pg.keyboard.press("Escape")
         if os.path.exists(AXE):

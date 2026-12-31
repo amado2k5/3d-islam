@@ -21,11 +21,21 @@
 - **Photo harvest for all 60 items:** `tools/harvest_commons.py` writes `research/references/auto/*.json` and `research/references/SUMMARY.md`.
 - **Deploy prep:** `docs/DEPLOY.md`, `site/CNAME`, `docs/deploy/pages.yml`.
 
+## Batch 4 (2026-12-31): parametric print packages and preview assets
+- **Generators** (`tools/generators/`, shared `_lib.py`; they refuse to write inside git, so sale files stay in `~/private-3d`):
+  - masjid_al_haram: colour edition, 13 minarets.
+  - masjid_an_nabawi: 10 minarets, 27 sliding domes, Green Dome.
+  - quba_mosque: 4 minarets, 56 domes.
+  - dome_of_the_rock, al_aqsa_qibli, great_mosque_kairouan, umayyad_mosque, ibn_tulun.
+  - great_mosque_samarra: 44 towers, Malwiya with 5 ramp turns.
+- **Validation:** every model above passes `tools/local_repair.py` at 170 mm and 210 mm. Each is one watertight body, at most 0.01 % of the surface is under 0.8 mm, and fixes are logged in each listing note.
+- **Masjid al-Haram package complete** (owner): detailed edition at 170/210 mm and colour edition at 165/198 mm.
+- **Listing notes:** `research/listings/*.md` for all 9 models. Drafts only, nothing published.
+- **Preview-only assets:** `tools/make_preview.py` makes coloured GLBs of 12k faces or fewer, and `tools/render_posters.py` makes the posters. 9 models now show a 3D preview on the site.
+- **Listing links:** `tools/add_listing.py` covers the 7 supported stores, with domain and page-pattern checks and an optional live check, tested in `tests/test_add_listing.py`. No links have been added yet.
+- **Tests:** test_site 0 failures, test_repo 0 failures, test_add_listing 0 failures.
+
 ## Blockers (concrete)
-1. **Workflow push refused.** My token lacks the `workflow` scope. Copy `docs/deploy/pages.yml` to `.github/workflows/pages.yml` yourself.
-2. **GitHub Pages not enabled.** Settings → Pages → Source: GitHub Actions, custom domain `3d.islam.museum`. DNS already reaches GitHub through Cloudflare (currently a GitHub 404).
-3. **Meshy generation** needs you in Chrome (docs/MESHY_RUNBOOK.md). Then relay files to `incoming/<id>/` or attach them in chat.
-4. **Licensing decisions:**
-   - The repo is MIT-licensed and public. Anything committed (generator code, the preview GLB) is effectively free to reuse. Consider a separate license for models.
-   - The best Haram aerial photo is CC BY-SA 4.0 (share-alike).
-5. **Marketplace accounts, payouts, captchas and listing:** owner only, after confirmation.
+1. **Marketplace sign-in, payouts and publishing:** owner only (in progress). Add each live URL with `tools/add_listing.py <id> <store> <url> --check`.
+2. **Test prints** of the parametric models before listing.
+3. **Photo gaps:** Hassan II and Sheikh Zayed (no usable Commons photos found by the auto harvest). Al-Nuri (Mosul): the harvest returned the Homs mosque, so it needs a targeted search.

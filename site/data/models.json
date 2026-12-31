@@ -47,13 +47,15 @@
   "location": "Medina, Saudi Arabia",
   "date": "622; current form 1994 + later",
   "summary": "Prophet's Mosque; second holiest site",
-  "poster": null,
+  "poster": "models/masjid-an-nabawi/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/masjid-an-nabawi/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Main file 114 × 170 × 47.5 mm fits 180 mm beds (Bambu A1 mini and up). Large file 140.8 × 210 × 58.7 mm fits 220 mm+ beds."
  },
  {
   "id": "al-aqsa-qibli",
@@ -62,13 +64,15 @@
   "location": "Jerusalem",
   "date": "705; rebuilt 1035",
   "summary": "Third holiest site; first qibla",
-  "poster": null,
+  "poster": "models/al-aqsa-qibli/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/al-aqsa-qibli/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Main file 123.5 × 170 × 61.5 mm fits 180 mm beds (Bambu A1 mini and up). Large file 152.6 × 210 × 76.0 mm fits 220 mm+ beds."
  },
  {
   "id": "dome-of-the-rock",
@@ -77,13 +81,15 @@
   "location": "Jerusalem",
   "date": "691",
   "summary": "Oldest surviving major Islamic monument",
-  "poster": null,
+  "poster": "models/dome-of-the-rock/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/dome-of-the-rock/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Main file 170 × 170 × 117.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 144.8 mm fits 220 mm+ beds."
  },
  {
   "id": "quba-mosque",
@@ -92,13 +98,15 @@
   "location": "Medina, Saudi Arabia",
   "date": "622",
   "summary": "First mosque built in Islam",
-  "poster": null,
+  "poster": "models/quba-mosque/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/quba-mosque/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Main file 110 × 170 × 63.4 mm fits 180 mm beds (Bambu A1 mini and up). Large file 135.9 × 210 × 78.3 mm fits 220 mm+ beds."
  },
  {
   "id": "great-mosque-kairouan",
@@ -107,13 +115,15 @@
   "location": "Kairouan, Tunisia",
   "date": "670; current 9th c.",
   "summary": "Model for mosques across the Maghreb",
-  "poster": null,
+  "poster": "models/great-mosque-kairouan/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/great-mosque-kairouan/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Main file 107.5 × 170 × 43.1 mm fits 180 mm beds (Bambu A1 mini and up). Large file 132.8 × 210 × 53.2 mm fits 220 mm+ beds."
  },
  {
   "id": "umayyad-mosque",
@@ -122,13 +132,15 @@
   "location": "Damascus, Syria",
   "date": "715",
   "summary": "One of the oldest and largest early mosques",
-  "poster": null,
+  "poster": "models/umayyad-mosque/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/umayyad-mosque/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Main file 170 × 109.3 × 81.4 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 135.1 × 100.6 mm fits 220 mm+ beds."
  },
  {
   "id": "ibn-tulun",
@@ -137,13 +149,15 @@
   "location": "Cairo, Egypt",
   "date": "879",
   "summary": "Oldest intact mosque in Cairo",
-  "poster": null,
+  "poster": "models/ibn-tulun/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/ibn-tulun/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Main file 170 × 170 × 42.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 52.1 mm fits 220 mm+ beds."
  },
  {
   "id": "great-mosque-samarra",
@@ -152,13 +166,15 @@
   "location": "Samarra, Iraq",
   "date": "851",
   "summary": "Iconic spiral minaret",
-  "poster": null,
+  "poster": "models/great-mosque-samarra/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/great-mosque-samarra/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Main file 95.4 × 170 × 44.8 mm fits 180 mm beds (Bambu A1 mini and up). Large file 117.8 × 210 × 55.4 mm fits 220 mm+ beds."
  },
  {
   "id": "cordoba",
