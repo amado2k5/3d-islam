@@ -136,3 +136,29 @@ def finish(name, groups, colors, order, out, facts):
     print(json.dumps(rep, indent=1))
     assert rep["watertight"] and rep["bodies"] == 1, "generator output must be one watertight body"
     return rep
+
+def gable(sx, sy, h, x=0.0, y=0.0, z0=0.0):
+    """Gabled roof prism, ridge along y from y to y+sy, base width sx, ridge height h above z0."""
+    from shapely.geometry import Polygon
+    tri = trimesh.creation.extrude_polygon(Polygon([(-sx / 2, 0), (sx / 2, 0), (0, h)]), sy)
+    tri.apply_transform(trimesh.transformations.rotation_matrix(math.pi / 2, [1, 0, 0]))
+    return at(tri, x, y + sy, z0)
+
+def ngon(apothem, h, n, x=0.0, y=0.0, z0=0.0):
+    """Regular n-gon prism with flat faces normal to the axes (for n = 8: faces at 0, 45, 90 ... deg)."""
+    r = apothem / math.cos(math.pi / n)
+    m = cylinder(radius=r, height=h, sections=n)
+    return at(m, x, y, z0 + h / 2, rz=180.0 / n)
+
+def face_arches(apothem, n, z0, w, h, pier, depth, count):
+    """Blind arch cutters on every face of a regular n-gon prism (centered at origin)."""
+    cuts = []
+    for k in range(n):
+        a = 2 * math.pi * k / n
+        step = w + pier
+        for i in range(count):
+            off = (i - (count - 1) / 2) * step
+            c = at(arch_cutter(w, h, depth * 2, "y"), off, 0, 0)
+            c = at(c, rz=math.degrees(a) - 90)
+            cuts.append(at(c, apothem * math.cos(a), apothem * math.sin(a), z0))
+    return cuts
