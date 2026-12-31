@@ -1,0 +1,138 @@
+"""Shared helpers for islam.museum parametric mosque generators (reproducible, printable).
+
+Every generator builds colour groups from primitives, unions them with manifold3d into
+disjoint, watertight bodies and exports a merged STL, per-colour STLs and a 3MF to a private
+directory outside any git repo. Then run tools/local_repair.py on the merged STL to make and
+validate the 170 mm and 210 mm print files.
+"""
+import argparse, json, math, os, subprocess, sys
+import numpy as np, trimesh
+import manifold3d as mf
+from trimesh.creation import box, cylinder, cone, revolve
+
+def at(m, x=0.0, y=0.0, z=0.0, rz=0.0):
+    if rz:
+        m.apply_transform(trimesh.transformations.rotation_matrix(math.radians(rz), [0, 0, 1]))
+    m.apply_translation([x, y, z])
+    return m
+
+def blk(sx, sy, sz, x=0.0, y=0.0, z0=0.0):
+    """Box sitting on z0."""
+    return at(box([sx, sy, sz]), x, y, z0 + sz / 2)
+
+def cyl(r, h, x=0.0, y=0.0, z0=0.0, sections=32):
+    return at(cylinder(radius=r, height=h, sections=sections), x, y, z0 + h / 2)
+
+def dome(r, x=0.0, y=0.0, z0=0.0, rise=1.0, drum=0.0, sections=32, pointed=0.0):
+    """Dome on an optional drum, made by revolving a profile; pointed>0 adds an ogee-like tip."""
+    n = 14
+    pts = [(0.0, 0.0), (r, 0.0), (r, drum)]
+    for i in range(1, n):
+        t = (math.pi / 2) * i / n
+        pts.append((r * math.cos(t), drum + r * rise * math.sin(t) + pointed * r * (i / n) ** 4))
+    pts.append((0.0, drum + r * rise + pointed * r))
+    return at(revolve(np.array(pts), sections=sections), x, y, z0)
+
+def arch_cutter(w, h, depth, along="y"):
+    """Prism for a round-headed blind arch; opening width w, total height h, cut depth."""
+    r = w / 2
+    body = blk(w, depth, h - r, 0, 0, 0)
+    head = at(cylinder(radius=r, height=depth, sections=20), 0, 0, 0)
+    head.apply_transform(trimesh.transformations.rotation_matrix(math.pi / 2, [1, 0, 0]))
+    head.apply_translation([0, 0, h - r])
+    m = union([body, head])
+    if along == "x":
+        m = at(m, rz=90)
+    return m
+
+def arcade(x0, x1, y_face, z0, w, h, pier, depth, outward, along="y"):
+    """Row of blind arches cut into a wall face. along='y': face normal is +/-y at y=y_face."""
+    cuts, step = [], w + pier
+    n = int((x1 - x0 + pier) // step)
+    start = (x0 + x1) / 2 - (n * step - pier) / 2 + w / 2
+    for i in range(n):
+        c = start + i * step
+        if along == "y":
+            cuts.append(at(arch_cutter(w, h, depth * 2, "y"), c, y_face, z0))
+        else:
+            cuts.append(at(arch_cutter(w, h, depth * 2, "x"), y_face, c, z0))
+    return cuts
+
+def minaret(x, y, z0, tiers, base_w, shaft_r, height, finial_r=0.9, sections=8):
+    """Square base, octagonal shaft, balconies at the given fractions of height, cap cone, finial.
+    Returns (body_meshes, tip_meshes). All features >= 1.2 mm at the 170 mm size."""
+    body, tip = [], []
+    base_h = height * 0.16
+    body.append(blk(base_w, base_w, base_h, x, y, z0))
+    shaft_top = height * 0.86
+    body.append(cyl(shaft_r, shaft_top - base_h + 0.4, x, y, z0 + base_h - 0.4, sections))
+    for f in tiers:
+        hz = z0 + height * f
+        body.append(cyl(shaft_r + 0.8, 1.2, x, y, hz, 16))                        # balcony slab, 0.8 mm overhang
+        body.append(cyl(shaft_r + 0.4, 0.8, x, y, hz - 0.8, 16))                  # corbel step under it
+    upper_r = max(shaft_r * 0.78, 1.5)
+    body.append(cyl(upper_r, height * 0.06 + 0.4, x, y, z0 + shaft_top - 0.4, sections))
+    cap_z = z0 + height * 0.92
+    body.append(cyl(upper_r + 0.6, 1.2, x, y, cap_z - 1.0, 16))                    # collar: 1.2 mm thick, no thin lip
+    tip.append(at(cone(radius=upper_r, height=height * 0.06, sections=16), x, y, cap_z + 0.1))
+    tip.append(cyl(finial_r, height * 0.04 + 0.6, x, y, cap_z + height * 0.05 - 0.6, 12))
+    tip.append(at(trimesh.creation.icosphere(subdivisions=2, radius=finial_r * 1.5), x, y, cap_z + height * 0.07))
+    return body, tip
+
+def to_man(m):
+    m = m.copy(); m.merge_vertices()
+    if m.volume < 0:
+        m.invert()
+    return mf.Manifold(mf.Mesh(vert_properties=np.asarray(m.vertices, dtype=np.float32),
+                               tri_verts=np.asarray(m.faces, dtype=np.uint32)))
+
+def from_man(x):
+    o = x.to_mesh()
+    return trimesh.Trimesh(vertices=o.vert_properties[:, :3], faces=o.tri_verts, process=True)
+
+def union(meshes):
+    return from_man(mf.Manifold.batch_boolean([to_man(m) for m in meshes], mf.OpType.Add))
+
+def subtract(mesh, cutters):
+    if not cutters:
+        return mesh
+    return from_man(to_man(mesh) - mf.Manifold.batch_boolean([to_man(c) for c in cutters], mf.OpType.Add))
+
+def private_out(default):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", default=os.path.expanduser(default),
+                    help="output dir; must be OUTSIDE any git repo (sale files stay private)")
+    out = os.path.abspath(ap.parse_args().out)
+    p = out
+    while not os.path.exists(p):
+        p = os.path.dirname(p)
+    if subprocess.run(["git", "-C", p, "rev-parse"], capture_output=True).returncode == 0:
+        sys.exit(f"refusing to write sale files inside a git repo: {out}")
+    os.makedirs(out, exist_ok=True)
+    return out
+
+def finish(name, groups, colors, order, out, facts):
+    """groups: {colour: [meshes]} (cutters already applied). order: priority for disjoint colours."""
+    merged = {k: union(v) for k, v in groups.items() if v}
+    taken, final = None, {}
+    for k in order:
+        m = to_man(merged[k])
+        if taken is not None:
+            m = m - taken
+        final[k] = from_man(m)
+        taken = to_man(merged[k]) if taken is None else taken + to_man(merged[k])
+    whole = from_man(taken)
+    whole.export(os.path.join(out, f"{name}.stl"))
+    scene = trimesh.Scene()
+    for k, m in final.items():
+        m.visual = trimesh.visual.ColorVisuals(m, face_colors=colors[k])
+        m.export(os.path.join(out, f"{name}-{k}.stl"))
+        scene.add_geometry(m, node_name=k, geom_name=k)
+    scene.export(os.path.join(out, f"{name}.3mf"))
+    rep = dict(facts, extents_mm=[round(float(v), 2) for v in whole.extents], watertight=bool(whole.is_watertight),
+               bodies=len(whole.split(only_watertight=False)), triangles=int(len(whole.faces)),
+               volume_cm3=round(float(whole.volume) / 1000, 1))
+    json.dump(rep, open(os.path.join(out, "generator-report.json"), "w"), indent=1)
+    print(json.dumps(rep, indent=1))
+    assert rep["watertight"] and rep["bodies"] == 1, "generator output must be one watertight body"
+    return rep

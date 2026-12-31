@@ -54,7 +54,7 @@ Personal printing only. No redistribution or resale of the files. Selling printe
 - Cults3D $3.99, net about 80 % excl. VAT
 - Thangs $3.99 (30 % fee under $5)
 - MyMiniFactory $3.99 (15 % + 3.49 % + $0.49)
-- Printables: $5 minimum, so list at $4.99
+- Printables: $5.00 (store minimum)
 - MakerWorld: memberships only (offer free/exclusive or skip)
 - Thingiverse: free only (post a free single-colour teaser or skip)
 - Creality Cloud: fees unpublished; check when the owner logs in
