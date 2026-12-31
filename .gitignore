@@ -1,0 +1,7 @@
+# Printable files are not published until verified and approved by the owner
+models/**/*.stl
+models/**/*.3mf
+incoming/
+build/
+node_modules/
+__pycache__/

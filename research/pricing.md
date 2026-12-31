@@ -1,31 +1,24 @@
-# Pricing research (comparable models, Dec 2026)
+# Pricing (verified 2026-12-31)
 
-## Observed prices
-| Platform | Comparable listings | Price |
-|---|---|---|
-| Cults3D | Minimalist Süleymaniye / Blue Mosque (kerkaporta) | $1.16+ |
-| Cults3D | Blue Mosque | $1.71-$2.35 |
-| Cults3D | Masjid an-Nabawi | $2.85-$4.55 |
-| Cults3D | Dome of the Rock | $6.00 |
-| Cults3D | Selimiye Mosque (detailed) | $15.68 |
-| Cults3D | Hagia Sophia Grand Mosque | $17.05 |
-| Cults3D | Makkah city | $32.51+ |
-| Cults3D | Ramadan lanterns (fanoos) | $2.00-$5.35 (many free) |
-| Cults3D | Decorative astrolabes | $5.92-$7.32 |
-| Cults3D | Arabesque serving tray / shelves | $2.67-$5.87 |
-| MyMiniFactory | MiniWorld3D Blue Mosque, Ubudiah Mosque | $5.00 |
-| MyMiniFactory | Tabletop mosque buildings | $8.99 |
-| Thangs | Masjid al-Haram | $9 |
-| Thangs | Badshahi Mosque | $15 |
-| Printables | MiniWorld3D / ArchiTech mosques | Club access only, $5-$6/month; **Store minimum price is $5** |
-| MakerWorld | Mosques (Blue Mosque, Sheikh Zayed, Dome of the Rock) | almost all **free**; income from points, exclusives and memberships ($3-$300/month) |
-| Creality Cloud | Mosques (e.g. Sheikh Zayed) | mostly free; creators can set paid prices |
-| Thingiverse | — | **free only** |
-| Etsy (reference) | Mosque STLs | $3.52-$10.25, typically $4.49-$4.99 |
+**Rule (owner's instruction):** list at **US$3.99** wherever the platform allows it, unless strong comparable evidence supports a different price.
 
-## Recommendation
-- **Single mosque (main + large file + 4-color 3MF): $4.99.** That's the middle of the market ($2-$6 for typical models, $5 at MyMiniFactory, $5 minimum on Printables). Use $3.99 only on Cults3D/Creality as a launch price if you want to undercut.
-- **Hero landmarks (Masjid al-Haram, Nabawi, Hagia Sophia, Selimiye-level detail): $7.99-$9.99.** Comparables are $9-$17.
-- **Fanoos, zeena, small ornaments: $2.99** (many competitors are free).
-- **Astrolabe / inventions: $5.99.** **Arabesque trays: $3.99.**
-- **Printables:** $5 (platform minimum). **MakerWorld:** publish free (earns points) or members-only. **Thingiverse:** free sample or teaser version only, with a link to the paid versions.
+| Platform | Paid single-model sales? | Minimum / fees | Our price | Sources |
+|---|---|---|---|---|
+| Cults3D | Yes | min €0.50; 20% commission | **$3.99** | cults3d.com/en/upload; note.com/otaka44 (May 2025) |
+| MyMiniFactory | Yes | 15% commission (Upcoming tier) + 3.49% + fixed processing fee (raised to $0.49 in 2026) | **$3.99** | creator.myminifactory.com/store-manager-fees; resources.minarium.com (Sep 2026) |
+| Thangs | Yes | **$3 minimum**; fee 30% under $5, 20% from $5 to $10 | **$3.99** | thangs.com help center "What fees does Thangs charge?"; blog.thangs.com (Dec 2024) |
+| Creality Cloud | Yes (creator sets price) | minimum not published; check at upload | **$3.99** (confirm at upload) | Creality Cloud app listing ("Set your own prices for paid models") |
+| Printables | Store only | **$5 minimum** (unchanged since launch, Dec 2023) | **$5.00**, not $4.99 (below the minimum) | blog.prusa3d.com/printables-store_87810; All3DP |
+| MakerWorld | **No** per-model sales | creator memberships $3-$300/month; points for free models | **Free** (points) or members-only. $3.99 is not possible. | printport3d.com (Nov 2026); Bambu forum threads requesting paid models (May and Oct 2026) |
+| Thingiverse | **No** paid sales yet | acquired by MyMiniFactory Feb 2026; monetisation announced but not launched | **Free teaser** (e.g. a small or simplified version) linking to paid listings, or skip | Tom's Hardware (12 Feb 2026); TechRadar (16 Feb 2026) |
+
+## Correction to the earlier recommendation
+- The earlier "$4.99 standard" is withdrawn. It would be **rejected by Printables** ($5 minimum), and on every other platform the owner prefers $3.99.
+- Earlier tiered prices ($2.99 ornaments, $5.99 inventions) are replaced by $3.99 everywhere, with Printables at $5.00.
+
+## Comparable evidence (does it justify a different price?)
+- Mosques: Cults3D $1.16-$6 for typical models, $15.68-$17.05 for very detailed Selimiye/Hagia Sophia. MyMiniFactory $5 (MiniWorld3D). Thangs $9 (al-Haram) and $15 (Badshahi). Etsy $4.49-$4.99.
+- **Recommendation:** $3.99 for everything, including the stylised Masjid al-Haram fallback. Only a *verified, highly detailed* hero model (Meshy output that passes checks plus a test print) would justify $7.99-$9.99, based on the Thangs/Cults comparables. That needs your decision per model.
+- Fanoos/zeena: $2-$5.35 and many free, so $3.99 is fine.
+- Astrolabe/inventions: two Cults3D datapoints at $5.92-$7.32. That's weak evidence; keep $3.99.
+- Fee note: on Thangs, $3.99 nets about $2.79 (30% fee) while $5 nets $4.00 (20%). That's a margin consideration, not market evidence. Left at $3.99.

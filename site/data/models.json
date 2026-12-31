@@ -1,722 +1,928 @@
 [
-  {
-    "id": "masjid-al-haram",
-    "name": "Masjid al-Haram",
-    "category": "Mosques",
-    "location": "Mecca, Saudi Arabia",
-    "date": "c. 7th c. (Kaaba ancient); current form 1955–2024 expansions",
-    "summary": "Holiest site in Islam; qibla of all Muslims",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "masjid-an-nabawi",
-    "name": "Al-Masjid an-Nabawi",
-    "category": "Mosques",
-    "location": "Medina, Saudi Arabia",
-    "date": "622; current form 1994 + later",
-    "summary": "Prophet's Mosque; second holiest site",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "al-aqsa-qibli",
-    "name": "Al-Aqsa (Qibli) Mosque",
-    "category": "Mosques",
-    "location": "Jerusalem",
-    "date": "705; rebuilt 1035",
-    "summary": "Third holiest site; first qibla",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "dome-of-the-rock",
-    "name": "Dome of the Rock",
-    "category": "Mosques",
-    "location": "Jerusalem",
-    "date": "691",
-    "summary": "Oldest surviving major Islamic monument",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "quba-mosque",
-    "name": "Quba Mosque",
-    "category": "Mosques",
-    "location": "Medina, Saudi Arabia",
-    "date": "622",
-    "summary": "First mosque built in Islam",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "great-mosque-kairouan",
-    "name": "Great Mosque of Kairouan",
-    "category": "Mosques",
-    "location": "Kairouan, Tunisia",
-    "date": "670; current 9th c.",
-    "summary": "Model for mosques across the Maghreb",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "umayyad-mosque",
-    "name": "Umayyad Mosque",
-    "category": "Mosques",
-    "location": "Damascus, Syria",
-    "date": "715",
-    "summary": "One of the oldest and largest early mosques",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "ibn-tulun",
-    "name": "Mosque of Ibn Tulun",
-    "category": "Mosques",
-    "location": "Cairo, Egypt",
-    "date": "879",
-    "summary": "Oldest intact mosque in Cairo",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "great-mosque-samarra",
-    "name": "Great Mosque of Samarra (Malwiya)",
-    "category": "Mosques",
-    "location": "Samarra, Iraq",
-    "date": "851",
-    "summary": "Iconic spiral minaret",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "cordoba",
-    "name": "Mosque–Cathedral of Córdoba",
-    "category": "Mosques",
-    "location": "Córdoba, Spain",
-    "date": "785",
-    "summary": "Masterpiece of Umayyad al-Andalus",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "al-azhar",
-    "name": "Al-Azhar Mosque",
-    "category": "Mosques",
-    "location": "Cairo, Egypt",
-    "date": "970",
-    "summary": "Seat of the oldest continuously operating university",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "al-qarawiyyin",
-    "name": "Al-Qarawiyyin Mosque",
-    "category": "Mosques",
-    "location": "Fez, Morocco",
-    "date": "859",
-    "summary": "Founded by Fatima al-Fihri; oldest existing university",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "hagia-sophia",
-    "name": "Hagia Sophia Grand Mosque",
-    "category": "Mosques",
-    "location": "Istanbul, Türkiye",
-    "date": "537; mosque 1453/2020",
-    "summary": "Byzantine–Ottoman icon",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "suleymaniye",
-    "name": "Süleymaniye Mosque",
-    "category": "Mosques",
-    "location": "Istanbul, Türkiye",
-    "date": "1557",
-    "summary": "Mimar Sinan's imperial masterpiece",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "blue-mosque",
-    "name": "Sultan Ahmed (Blue) Mosque",
-    "category": "Mosques",
-    "location": "Istanbul, Türkiye",
-    "date": "1616",
-    "summary": "Six-minaret Ottoman landmark",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "selimiye",
-    "name": "Selimiye Mosque",
-    "category": "Mosques",
-    "location": "Edirne, Türkiye",
-    "date": "1575",
-    "summary": "Sinan's self-described masterwork",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "imam-mosque-isfahan",
-    "name": "Shah (Imam) Mosque",
-    "category": "Mosques",
-    "location": "Isfahan, Iran",
-    "date": "1629",
-    "summary": "Safavid pinnacle on Naqsh-e Jahan Square",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "sheikh-lotfollah",
-    "name": "Sheikh Lotfollah Mosque",
-    "category": "Mosques",
-    "location": "Isfahan, Iran",
-    "date": "1619",
-    "summary": "Unique cream-tinted tile dome",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "djenne",
-    "name": "Great Mosque of Djenné",
-    "category": "Mosques",
-    "location": "Djenné, Mali",
-    "date": "1907 (orig. 13th c.)",
-    "summary": "Largest mud-brick building in the world",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "badshahi",
-    "name": "Badshahi Mosque",
-    "category": "Mosques",
-    "location": "Lahore, Pakistan",
-    "date": "1673",
-    "summary": "Mughal grandeur",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "jama-masjid-delhi",
-    "name": "Jama Masjid",
-    "category": "Mosques",
-    "location": "Delhi, India",
-    "date": "1656",
-    "summary": "Largest Mughal congregational mosque",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "bibi-khanym",
-    "name": "Bibi-Khanym Mosque",
-    "category": "Mosques",
-    "location": "Samarkand, Uzbekistan",
-    "date": "1404",
-    "summary": "Timurid imperial scale",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "xian-great-mosque",
-    "name": "Great Mosque of Xi'an",
-    "category": "Mosques",
-    "location": "Xi'an, China",
-    "date": "742; current Ming",
-    "summary": "Chinese-style Islamic architecture",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "muhammad-ali",
-    "name": "Mosque of Muhammad Ali",
-    "category": "Mosques",
-    "location": "Cairo, Egypt",
-    "date": "1848",
-    "summary": "Alabaster Mosque crowning the Citadel",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "sultan-hassan",
-    "name": "Mosque-Madrasa of Sultan Hassan",
-    "category": "Mosques",
-    "location": "Cairo, Egypt",
-    "date": "1363",
-    "summary": "Mamluk monumental",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "hassan-ii",
-    "name": "Hassan II Mosque",
-    "category": "Mosques",
-    "location": "Casablanca, Morocco",
-    "date": "1993",
-    "summary": "Tallest minaret on a mosque in Africa",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "sheikh-zayed",
-    "name": "Sheikh Zayed Grand Mosque",
-    "category": "Mosques",
-    "location": "Abu Dhabi, UAE",
-    "date": "2007",
-    "summary": "Modern white marble landmark",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "faisal-mosque",
-    "name": "Faisal Mosque",
-    "category": "Mosques",
-    "location": "Islamabad, Pakistan",
-    "date": "1986",
-    "summary": "Bedouin-tent modernist mosque",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "istiqlal",
-    "name": "Istiqlal Mosque",
-    "category": "Mosques",
-    "location": "Jakarta, Indonesia",
-    "date": "1978",
-    "summary": "Largest mosque in Southeast Asia",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "al-nuri-mosul",
-    "name": "Great Mosque of al-Nuri",
-    "category": "Mosques",
-    "location": "Mosul, Iraq",
-    "date": "1172; destroyed 2017; rebuilt 2025",
-    "summary": "Leaning al-Hadba minaret",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "fanoos-classic",
-    "name": "Classic Egyptian Fanoos",
-    "category": "Fanoos",
-    "location": null,
-    "date": null,
-    "summary": "Traditional Cairene Ramadan lantern",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "fanoos-moroccan",
-    "name": "Moroccan Pierced Lantern",
-    "category": "Fanoos",
-    "location": null,
-    "date": null,
-    "summary": "Moroccan brass lantern with star-pattern piercing",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "fanoos-mini-set",
-    "name": "Mini Fanoos Ornament Set (x4)",
-    "category": "Fanoos",
-    "location": null,
-    "date": null,
-    "summary": "Four small hanging lanterns for strings and trees",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "zeena-crescent-star",
-    "name": "Ramadan Kareem Crescent & Star",
-    "category": "Ramadan & Eid",
-    "location": null,
-    "date": null,
-    "summary": "Table centerpiece crescent with hanging star",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "zeena-eid-sign",
-    "name": "Eid Mubarak Calligraphy Sign",
-    "category": "Ramadan & Eid",
-    "location": null,
-    "date": null,
-    "summary": "Free-standing bilingual sign",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "zeena-bunting",
-    "name": "Ramadan & Eid Bunting Pennants",
-    "category": "Ramadan & Eid",
-    "location": null,
-    "date": null,
-    "summary": "Hanging garland pennants",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "zeena-countdown",
-    "name": "Ramadan Countdown Mosque Calendar",
-    "category": "Ramadan & Eid",
-    "location": null,
-    "date": null,
-    "summary": "30-day advent-style calendar",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "arabesque-girih-tile",
-    "name": "Girih Star Tile Set",
-    "category": "Arabesque",
-    "location": null,
-    "date": null,
-    "summary": "Interlocking girih tiles (5 shapes)",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "arabesque-alhambra-panel",
-    "name": "Alhambra Arabesque Panel",
-    "category": "Arabesque",
-    "location": null,
-    "date": null,
-    "summary": "Relief panel after Alhambra stucco",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "arabesque-rosette-lamp",
-    "name": "8-Point Star Rosette Lamp Shade",
-    "category": "Arabesque",
-    "location": null,
-    "date": null,
-    "summary": "Shadow-casting lamp shade",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "arabesque-mashrabiya",
-    "name": "Mashrabiya Screen Panel",
-    "category": "Arabesque",
-    "location": null,
-    "date": null,
-    "summary": "Miniature mashrabiya lattice screen",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "tray-dates",
-    "name": "Ramadan Dates Tray",
-    "category": "Trays",
-    "location": null,
-    "date": null,
-    "summary": "Serving tray for dates and iftar",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "tray-moroccan",
-    "name": "Moroccan Engraved Round Tray",
-    "category": "Trays",
-    "location": null,
-    "date": null,
-    "summary": "Brass-style tea tray",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "tray-crescent",
-    "name": "Crescent Moon Serving Tray",
-    "category": "Trays",
-    "location": null,
-    "date": null,
-    "summary": "Crescent-shaped iftar tray",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "inv-astrolabe",
-    "name": "Planispheric Astrolabe (working)",
-    "category": "Inventions",
-    "location": null,
-    "date": null,
-    "summary": "Working astrolabe after 10th-13th c. Islamic examples",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "inv-jazari-elephant",
-    "name": "Al-Jazari Elephant Clock",
-    "category": "Inventions",
-    "location": null,
-    "date": null,
-    "summary": "Al-Jazari's 1206 water clock",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "inv-armillary",
-    "name": "Armillary Sphere",
-    "category": "Inventions",
-    "location": null,
-    "date": null,
-    "summary": "Islamic observatory armillary sphere",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "inv-celestial-globe",
-    "name": "Celestial Globe",
-    "category": "Inventions",
-    "location": null,
-    "date": null,
-    "summary": "Islamic brass celestial globe",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "inv-qibla-compass",
-    "name": "Qibla Indicator / Sundial",
-    "category": "Inventions",
-    "location": null,
-    "date": null,
-    "summary": "Qibla finder with horizontal sundial",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "inv-jazari-pump",
-    "name": "Al-Jazari Crank Pump (moving model)",
-    "category": "Inventions",
-    "location": null,
-    "date": null,
-    "summary": "Twin-cylinder water-raising machine",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "inv-ibn-firnas",
-    "name": "Abbas ibn Firnas Glider",
-    "category": "Inventions",
-    "location": null,
-    "date": null,
-    "summary": "9th-c. flight attempt figure",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "req-kaaba",
-    "name": "Kaaba with Kiswah",
-    "category": "Most requested",
-    "location": null,
-    "date": null,
-    "summary": "Most-searched Islamic model on every marketplace",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "req-green-dome",
-    "name": "Green Dome of Masjid an-Nabawi",
-    "category": "Most requested",
-    "location": null,
-    "date": null,
-    "summary": "Popular decor piece",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "req-ayat-kursi",
-    "name": "Ayat al-Kursi Calligraphy Wall Art",
-    "category": "Most requested",
-    "location": null,
-    "date": null,
-    "summary": "Best-selling calligraphy decor",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "req-allah-muhammad",
-    "name": "Allah & Muhammad Calligraphy Pair",
-    "category": "Most requested",
-    "location": null,
-    "date": null,
-    "summary": "Classic mosque roundel pair",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "req-4-quls",
-    "name": "4 Quls Wall Art Set",
-    "category": "Most requested",
-    "location": null,
-    "date": null,
-    "summary": "Etsy best-seller",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "req-quran-stand",
-    "name": "Rehal Quran Stand",
-    "category": "Most requested",
-    "location": null,
-    "date": null,
-    "summary": "Folding X-shaped Quran rest",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "req-tasbih",
-    "name": "Tasbih Counter / Bead Organizer",
-    "category": "Most requested",
-    "location": null,
-    "date": null,
-    "summary": "Prayer bead holder",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "req-mosque-shadow",
-    "name": "Mosque Shadow-Light Lamp",
-    "category": "Most requested",
-    "location": null,
-    "date": null,
-    "summary": "Shadow art showing mosque silhouette",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
-  },
-  {
-    "id": "req-prayer-mat-keychain",
-    "name": "Islamic Keychains Pack",
-    "category": "Most requested",
-    "location": null,
-    "date": null,
-    "summary": "Small fast prints",
-    "model": null,
-    "poster": null,
-    "status": "in-production",
-    "listings": {}
+ {
+  "id": "masjid-al-haram",
+  "name": "Masjid al-Haram",
+  "category": "Mosques",
+  "location": "Mecca, Saudi Arabia",
+  "date": "Kaaba ancient; mosque from 7th c.; third Saudi expansion completed 2025",
+  "summary": "Holiest site in Islam; qibla of all Muslims",
+  "poster": "models/masjid-al-haram/poster.webp",
+  "listings": {},
+  "preview": "models/masjid-al-haram/preview.glb",
+  "name_ar": "المسجد الحرام",
+  "preview_note": "Stylised printable fallback model (4 colours: plinth, buildings, Kaaba, gold). Not for sale yet: it still needs a test print and your approval. A detailed Meshy version is in progress.",
+  "fit": "Main file 165 × 165 × 45 mm fits 180 mm beds (Bambu A1 mini and up). Large file 198 mm fits 220 mm+ beds.",
+  "credits": [
+   {
+    "title": "Edited Great Mosque of Mecca1 5-2019-ccsa4.0 (cropped).jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_(cropped).jpg",
+    "author": "Saudipics.com",
+    "license": "CC BY-SA 4.0",
+    "date": "7 May 2019"
+   },
+   {
+    "title": "마스지드 알하람(2019 02) (1353).jpeg",
+    "url": "https://commons.wikimedia.org/wiki/File:%EB%A7%88%EC%8A%A4%EC%A7%80%EB%93%9C_%EC%95%8C%ED%95%98%EB%9E%8C(2019_02)_(1353).jpeg",
+    "author": "Korea Aerospace Research Institute",
+    "license": "KOGL Type 1",
+    "date": "Taken on 1"
+   },
+   {
+    "title": "Kible-ne-tarafta.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Kible-ne-tarafta.jpg",
+    "author": "Qibla-direction",
+    "license": "CC0",
+    "date": "2024-01-25"
+   }
+  ],
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
   }
+ },
+ {
+  "id": "masjid-an-nabawi",
+  "name": "Al-Masjid an-Nabawi",
+  "category": "Mosques",
+  "location": "Medina, Saudi Arabia",
+  "date": "622; current form 1994 + later",
+  "summary": "Prophet's Mosque; second holiest site",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "al-aqsa-qibli",
+  "name": "Al-Aqsa (Qibli) Mosque",
+  "category": "Mosques",
+  "location": "Jerusalem",
+  "date": "705; rebuilt 1035",
+  "summary": "Third holiest site; first qibla",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "dome-of-the-rock",
+  "name": "Dome of the Rock",
+  "category": "Mosques",
+  "location": "Jerusalem",
+  "date": "691",
+  "summary": "Oldest surviving major Islamic monument",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "quba-mosque",
+  "name": "Quba Mosque",
+  "category": "Mosques",
+  "location": "Medina, Saudi Arabia",
+  "date": "622",
+  "summary": "First mosque built in Islam",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "great-mosque-kairouan",
+  "name": "Great Mosque of Kairouan",
+  "category": "Mosques",
+  "location": "Kairouan, Tunisia",
+  "date": "670; current 9th c.",
+  "summary": "Model for mosques across the Maghreb",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "umayyad-mosque",
+  "name": "Umayyad Mosque",
+  "category": "Mosques",
+  "location": "Damascus, Syria",
+  "date": "715",
+  "summary": "One of the oldest and largest early mosques",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "ibn-tulun",
+  "name": "Mosque of Ibn Tulun",
+  "category": "Mosques",
+  "location": "Cairo, Egypt",
+  "date": "879",
+  "summary": "Oldest intact mosque in Cairo",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "great-mosque-samarra",
+  "name": "Great Mosque of Samarra (Malwiya)",
+  "category": "Mosques",
+  "location": "Samarra, Iraq",
+  "date": "851",
+  "summary": "Iconic spiral minaret",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "cordoba",
+  "name": "Mosque–Cathedral of Córdoba",
+  "category": "Mosques",
+  "location": "Córdoba, Spain",
+  "date": "785",
+  "summary": "Masterpiece of Umayyad al-Andalus",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "al-azhar",
+  "name": "Al-Azhar Mosque",
+  "category": "Mosques",
+  "location": "Cairo, Egypt",
+  "date": "970",
+  "summary": "Seat of the oldest continuously operating university",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "al-qarawiyyin",
+  "name": "Al-Qarawiyyin Mosque",
+  "category": "Mosques",
+  "location": "Fez, Morocco",
+  "date": "859",
+  "summary": "Founded by Fatima al-Fihri; oldest existing university",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "hagia-sophia",
+  "name": "Hagia Sophia Grand Mosque",
+  "category": "Mosques",
+  "location": "Istanbul, Türkiye",
+  "date": "537; mosque 1453/2020",
+  "summary": "Byzantine–Ottoman icon",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "suleymaniye",
+  "name": "Süleymaniye Mosque",
+  "category": "Mosques",
+  "location": "Istanbul, Türkiye",
+  "date": "1557",
+  "summary": "Mimar Sinan's imperial masterpiece",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "blue-mosque",
+  "name": "Sultan Ahmed (Blue) Mosque",
+  "category": "Mosques",
+  "location": "Istanbul, Türkiye",
+  "date": "1616",
+  "summary": "Six-minaret Ottoman landmark",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "selimiye",
+  "name": "Selimiye Mosque",
+  "category": "Mosques",
+  "location": "Edirne, Türkiye",
+  "date": "1575",
+  "summary": "Sinan's self-described masterwork",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "imam-mosque-isfahan",
+  "name": "Shah (Imam) Mosque",
+  "category": "Mosques",
+  "location": "Isfahan, Iran",
+  "date": "1629",
+  "summary": "Safavid pinnacle on Naqsh-e Jahan Square",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "sheikh-lotfollah",
+  "name": "Sheikh Lotfollah Mosque",
+  "category": "Mosques",
+  "location": "Isfahan, Iran",
+  "date": "1619",
+  "summary": "Unique cream-tinted tile dome",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "djenne",
+  "name": "Great Mosque of Djenné",
+  "category": "Mosques",
+  "location": "Djenné, Mali",
+  "date": "1907 (orig. 13th c.)",
+  "summary": "Largest mud-brick building in the world",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "badshahi",
+  "name": "Badshahi Mosque",
+  "category": "Mosques",
+  "location": "Lahore, Pakistan",
+  "date": "1673",
+  "summary": "Mughal grandeur",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "jama-masjid-delhi",
+  "name": "Jama Masjid",
+  "category": "Mosques",
+  "location": "Delhi, India",
+  "date": "1656",
+  "summary": "Largest Mughal congregational mosque",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "bibi-khanym",
+  "name": "Bibi-Khanym Mosque",
+  "category": "Mosques",
+  "location": "Samarkand, Uzbekistan",
+  "date": "1404",
+  "summary": "Timurid imperial scale",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "xian-great-mosque",
+  "name": "Great Mosque of Xi'an",
+  "category": "Mosques",
+  "location": "Xi'an, China",
+  "date": "742; current Ming",
+  "summary": "Chinese-style Islamic architecture",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "muhammad-ali",
+  "name": "Mosque of Muhammad Ali",
+  "category": "Mosques",
+  "location": "Cairo, Egypt",
+  "date": "1848",
+  "summary": "Alabaster Mosque crowning the Citadel",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "sultan-hassan",
+  "name": "Mosque-Madrasa of Sultan Hassan",
+  "category": "Mosques",
+  "location": "Cairo, Egypt",
+  "date": "1363",
+  "summary": "Mamluk monumental",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "hassan-ii",
+  "name": "Hassan II Mosque",
+  "category": "Mosques",
+  "location": "Casablanca, Morocco",
+  "date": "1993",
+  "summary": "Tallest minaret on a mosque in Africa",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "sheikh-zayed",
+  "name": "Sheikh Zayed Grand Mosque",
+  "category": "Mosques",
+  "location": "Abu Dhabi, UAE",
+  "date": "2007",
+  "summary": "Modern white marble landmark",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "faisal-mosque",
+  "name": "Faisal Mosque",
+  "category": "Mosques",
+  "location": "Islamabad, Pakistan",
+  "date": "1986",
+  "summary": "Bedouin-tent modernist mosque",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "istiqlal",
+  "name": "Istiqlal Mosque",
+  "category": "Mosques",
+  "location": "Jakarta, Indonesia",
+  "date": "1978",
+  "summary": "Largest mosque in Southeast Asia",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "al-nuri-mosul",
+  "name": "Great Mosque of al-Nuri",
+  "category": "Mosques",
+  "location": "Mosul, Iraq",
+  "date": "1172; destroyed 2017; rebuilt 2025",
+  "summary": "Leaning al-Hadba minaret",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "fanoos-classic",
+  "name": "Classic Egyptian Fanoos",
+  "category": "Fanoos",
+  "location": null,
+  "date": null,
+  "summary": "Traditional Cairene Ramadan lantern",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "fanoos-moroccan",
+  "name": "Moroccan Pierced Lantern",
+  "category": "Fanoos",
+  "location": null,
+  "date": null,
+  "summary": "Moroccan brass lantern with star-pattern piercing",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "fanoos-mini-set",
+  "name": "Mini Fanoos Ornament Set (x4)",
+  "category": "Fanoos",
+  "location": null,
+  "date": null,
+  "summary": "Four small hanging lanterns for strings and trees",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "zeena-crescent-star",
+  "name": "Ramadan Kareem Crescent & Star",
+  "category": "Ramadan & Eid",
+  "location": null,
+  "date": null,
+  "summary": "Table centerpiece crescent with hanging star",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "zeena-eid-sign",
+  "name": "Eid Mubarak Calligraphy Sign",
+  "category": "Ramadan & Eid",
+  "location": null,
+  "date": null,
+  "summary": "Free-standing bilingual sign",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "zeena-bunting",
+  "name": "Ramadan & Eid Bunting Pennants",
+  "category": "Ramadan & Eid",
+  "location": null,
+  "date": null,
+  "summary": "Hanging garland pennants",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "zeena-countdown",
+  "name": "Ramadan Countdown Mosque Calendar",
+  "category": "Ramadan & Eid",
+  "location": null,
+  "date": null,
+  "summary": "30-day advent-style calendar",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "arabesque-girih-tile",
+  "name": "Girih Star Tile Set",
+  "category": "Arabesque",
+  "location": null,
+  "date": null,
+  "summary": "Interlocking girih tiles (5 shapes)",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "arabesque-alhambra-panel",
+  "name": "Alhambra Arabesque Panel",
+  "category": "Arabesque",
+  "location": null,
+  "date": null,
+  "summary": "Relief panel after Alhambra stucco",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "arabesque-rosette-lamp",
+  "name": "8-Point Star Rosette Lamp Shade",
+  "category": "Arabesque",
+  "location": null,
+  "date": null,
+  "summary": "Shadow-casting lamp shade",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "arabesque-mashrabiya",
+  "name": "Mashrabiya Screen Panel",
+  "category": "Arabesque",
+  "location": null,
+  "date": null,
+  "summary": "Miniature mashrabiya lattice screen",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "tray-dates",
+  "name": "Ramadan Dates Tray",
+  "category": "Trays",
+  "location": null,
+  "date": null,
+  "summary": "Serving tray for dates and iftar",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "tray-moroccan",
+  "name": "Moroccan Engraved Round Tray",
+  "category": "Trays",
+  "location": null,
+  "date": null,
+  "summary": "Brass-style tea tray",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "tray-crescent",
+  "name": "Crescent Moon Serving Tray",
+  "category": "Trays",
+  "location": null,
+  "date": null,
+  "summary": "Crescent-shaped iftar tray",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "inv-astrolabe",
+  "name": "Planispheric Astrolabe (working)",
+  "category": "Inventions",
+  "location": null,
+  "date": null,
+  "summary": "Working astrolabe after 10th-13th c. Islamic examples",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "inv-jazari-elephant",
+  "name": "Al-Jazari Elephant Clock",
+  "category": "Inventions",
+  "location": null,
+  "date": null,
+  "summary": "Al-Jazari's 1206 water clock",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "inv-armillary",
+  "name": "Armillary Sphere",
+  "category": "Inventions",
+  "location": null,
+  "date": null,
+  "summary": "Islamic observatory armillary sphere",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "inv-celestial-globe",
+  "name": "Celestial Globe",
+  "category": "Inventions",
+  "location": null,
+  "date": null,
+  "summary": "Islamic brass celestial globe",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "inv-qibla-compass",
+  "name": "Qibla Indicator / Sundial",
+  "category": "Inventions",
+  "location": null,
+  "date": null,
+  "summary": "Qibla finder with horizontal sundial",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "inv-jazari-pump",
+  "name": "Al-Jazari Crank Pump (moving model)",
+  "category": "Inventions",
+  "location": null,
+  "date": null,
+  "summary": "Twin-cylinder water-raising machine",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "inv-ibn-firnas",
+  "name": "Abbas ibn Firnas Glider",
+  "category": "Inventions",
+  "location": null,
+  "date": null,
+  "summary": "9th-c. flight attempt figure",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "req-kaaba",
+  "name": "Kaaba with Kiswah",
+  "category": "Most requested",
+  "location": null,
+  "date": null,
+  "summary": "Most-searched Islamic model on every marketplace",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "req-green-dome",
+  "name": "Green Dome of Masjid an-Nabawi",
+  "category": "Most requested",
+  "location": null,
+  "date": null,
+  "summary": "Popular decor piece",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "req-ayat-kursi",
+  "name": "Ayat al-Kursi Calligraphy Wall Art",
+  "category": "Most requested",
+  "location": null,
+  "date": null,
+  "summary": "Best-selling calligraphy decor",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "req-allah-muhammad",
+  "name": "Allah & Muhammad Calligraphy Pair",
+  "category": "Most requested",
+  "location": null,
+  "date": null,
+  "summary": "Classic mosque roundel pair",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "req-4-quls",
+  "name": "4 Quls Wall Art Set",
+  "category": "Most requested",
+  "location": null,
+  "date": null,
+  "summary": "Etsy best-seller",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "req-quran-stand",
+  "name": "Rehal Quran Stand",
+  "category": "Most requested",
+  "location": null,
+  "date": null,
+  "summary": "Folding X-shaped Quran rest",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "req-tasbih",
+  "name": "Tasbih Counter / Bead Organizer",
+  "category": "Most requested",
+  "location": null,
+  "date": null,
+  "summary": "Prayer bead holder",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "req-mosque-shadow",
+  "name": "Mosque Shadow-Light Lamp",
+  "category": "Most requested",
+  "location": null,
+  "date": null,
+  "summary": "Shadow art showing mosque silhouette",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ },
+ {
+  "id": "req-prayer-mat-keychain",
+  "name": "Islamic Keychains Pack",
+  "category": "Most requested",
+  "location": null,
+  "date": null,
+  "summary": "Small fast prints",
+  "poster": null,
+  "listings": {},
+  "preview": null,
+  "price": 3.99,
+  "prices": {
+   "printables": 5.0
+  }
+ }
 ]

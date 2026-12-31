@@ -1,36 +1,65 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b0d12">
-<title>3d.islam.museum · Printable Islamic Heritage</title>
-<meta name="description" content="3D-printable models of mosques, Ramadan and Eid zeena, fanoos, arabesques and inventions from islam.museum and the community.">
+<title>3d.islam.museum · The Printable Museum of Islamic Heritage</title>
+<meta name="description" content="3D-printable models of mosques, Ramadan and Eid decorations, lanterns, arabesques and inventions from islam.museum and the community.">
+<link rel="canonical" href="https://3d.islam.museum/">
+<meta property="og:site_name" content="3d.islam.museum">
+<meta property="og:title" content="3d.islam.museum · The Printable Museum of Islamic Heritage">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://3d.islam.museum/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/json" href="data/models.json" title="Catalogue">
 <link rel="stylesheet" href="style.css">
-<script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+<script type="module" src="vendor/model-viewer.min.js"></script>
 </head>
 <body>
+<a class="skip" href="#grid">Skip to the collection</a>
 <header class="top">
   <a class="brand" href="./">3d<span>.islam.museum</span></a>
-  <nav><a href="#grid">Collection</a><a href="submit.html">Submit a model</a><a href="https://islam.museum">islam.museum</a></nav>
+  <nav aria-label="Main"><a href="#grid">Collection</a><a href="submit.html">Submit a model</a><a href="https://islam.museum">islam.museum</a></nav>
 </header>
+<main>
 <section class="hero">
   <h1>The Printable Museum of Islamic Heritage</h1>
-  <p class="lead">Mosques, Ramadan and Eid zeena, fanoos, arabesques and the inventions of islam.museum, made to print on the printers people actually own.</p>
+  <p class="lead">Mosques, Ramadan and Eid decorations, lanterns, arabesques and the inventions of islam.museum, designed to print on the printers people actually own.</p>
 </section>
-<section class="filters" id="filters"></section>
-<main id="grid" class="grid"></main>
-<dialog id="viewer">
-  <button class="close" aria-label="Close">×</button>
+<section class="controls" aria-label="Find a model">
+  <label class="search"><span class="sr">Search models</span>
+    <input id="q" type="search" placeholder="Search mosques, lanterns, astrolabe…" autocomplete="off"></label>
+  <div id="filters" class="filters" role="group" aria-label="Category"></div>
+  <div class="avail" role="group" aria-label="Availability">
+    <label><input type="checkbox" id="only-preview"> Only models with a 3D preview</label>
+  </div>
+  <p id="count" class="count" role="status" aria-live="polite"></p>
+</section>
+<section id="grid" class="grid" aria-label="Models"></section>
+</main>
+<dialog id="viewer" aria-labelledby="v-name">
+  <button class="close" type="button" aria-label="Close">×</button>
   <div class="viewer-body">
-    <model-viewer id="mv" camera-controls auto-rotate shadow-intensity="1" exposure="1.1"></model-viewer>
-    <aside>
-      <h2 id="v-name"></h2><p class="meta" id="v-meta"></p><p id="v-summary"></p>
+    <div class="stage">
+      <model-viewer id="mv" camera-controls touch-action="pan-y" shadow-intensity="1" exposure="1.05" interaction-prompt="none"></model-viewer>
+      <div id="no-model" class="no-model" hidden><p>No 3D preview yet.<br>This model is still being researched or generated.</p></div>
+    </div>
+    <div class="side">
+      <p class="eyebrow" id="v-cat"></p>
+      <h2 id="v-name"></h2>
+      <p class="meta" id="v-meta"></p>
+      <p id="v-summary"></p>
+      <p class="status" id="v-status"></p>
       <p class="fit" id="v-fit"></p>
-      <h3>Print it from</h3><div id="v-buy" class="buy"></div>
-      <p class="note">Purchase, slicing, printing and shipping happen on each marketplace, not here.</p>
-    </aside>
+      <h3>Print it</h3>
+      <div id="v-buy" class="buy"></div>
+      <p class="note">Purchases, downloads and print-and-ship orders happen on each marketplace. 3d.islam.museum does not take payment.</p>
+      <details id="v-credits-wrap" hidden><summary>Reference image credits</summary><ul id="v-credits"></ul></details>
+    </div>
   </div>
 </dialog>
-<footer><p>Part of <a href="https://islam.museum">islam.museum</a> · Community models welcome</p></footer>
+<footer><p>Part of <a href="https://islam.museum">islam.museum</a> · <a href="submit.html">Community models welcome</a> · <a href="data/models.json">Catalogue (JSON)</a></p></footer>
 <script src="app.js"></script>
-</body></html>
+</body>
+</html>

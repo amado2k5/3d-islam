@@ -1,0 +1,247 @@
+{
+ "id": "masjid-al-haram",
+ "verified": "2026-12-31",
+ "current_architecture": {
+  "summary": "Kaaba in an open circular mataf. Restored Ottoman/Abbasid arcade ring with small domes, surrounded by multi-level mataf expansion bridges. King Fahd (west) and first Saudi expansion halls around those. Mas'a (Safa-Marwa) gallery on the east. Large King Abdullah (third Saudi) expansion fanning north, with its own gate and rooftop domes. 13 minarets, about 139 m tall. Site area about 356,000 m2.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Masjid_al-Haram (infobox: 13 minarets, 139 m, 356,000 m2; mataf extension lighting completed 2025)",
+   "https://alharamain.gov.sa/public/?page=haram-architecture-en (third Saudi expansion: five major projects inaugurated)",
+   "https://www.spa.gov.sa/en/N2123422 (SPA, June 2024: third expansion capacity)",
+   "https://theislamicinformation.com/news/masjid-al-haram-expansion-project-completed/ (Mar 2025: expansion completed after about 15 years)"
+  ],
+  "exclude_from_model": "Abraj al-Bayt clock tower and surrounding hotels (not part of the mosque; trademark and scale problems)"
+ },
+ "views": [
+  {
+   "role": "primary",
+   "description": "Oblique aerial, south-west to north: Kaaba, mataf, Ottoman arcade, King Fahd wing, King Abdullah expansion behind",
+   "file": "Edited Great Mosque of Mecca1 5-2019-ccsa4.0 (cropped).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_(cropped).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Edited_Great_Mosque_of_Mecca1_5-2019-ccsa4.0_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    3081,
+    2521
+   ],
+   "author": "Saudipics.com",
+   "date": "7 May 2019, 17:05:16",
+   "license": "CC BY-SA 4.0",
+   "commercial_use": "yes, share-alike",
+   "attribution": "Edited Great Mosque of Mecca1 5-2019-ccsa4.0 (cropped) by Saudipics.com, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "role": "aerial-oblique-full",
+   "description": "Same viewpoint, uncropped original",
+   "file": "Great Mosque of Mecca1.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Mecca1.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Great_Mosque_of_Mecca1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    3891,
+    2617
+   ],
+   "author": "Saudipics.com",
+   "date": "2019-05-07 17:05:16",
+   "license": "CC BY-SA 4.0",
+   "commercial_use": "yes, share-alike",
+   "attribution": "Great Mosque of Mecca1 by Saudipics.com, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "role": "aerial-night-wide",
+   "description": "Night aerial covering the whole complex incl. northern expansion",
+   "file": "Great Mosque of Mecca.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Mecca.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Great_Mosque_of_Mecca.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    4737,
+    3083
+   ],
+   "author": "saudipics",
+   "date": "2019-05-07 22:05:54",
+   "license": "CC BY-SA 4.0",
+   "commercial_use": "yes, share-alike",
+   "attribution": "Great Mosque of Mecca by saudipics, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "role": "top-down",
+   "description": "Satellite plan view (footprint/layout); file name says 2019-02, metadata says taken 16 April 2020",
+   "file": "마스지드 알하람(2019 02) (1353).jpeg",
+   "page": "https://commons.wikimedia.org/wiki/File:%EB%A7%88%EC%8A%A4%EC%A7%80%EB%93%9C_%EC%95%8C%ED%95%98%EB%9E%8C(2019_02)_(1353).jpeg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/%EB%A7%88%EC%8A%A4%EC%A7%80%EB%93%9C_%EC%95%8C%ED%95%98%EB%9E%8C%282019_02%29_%281353%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    2733,
+    2733
+   ],
+   "author": "Korea Aerospace Research Institute",
+   "date": "Taken on 16 April 2020",
+   "license": "KOGL Type 1",
+   "commercial_use": "yes",
+   "attribution": "마스지드 알하람(2019 02) (1353) by Korea Aerospace Research Institute, KOGL Type 1, via Wikimedia Commons"
+  },
+  {
+   "role": "courtyard-ground-2024",
+   "description": "Ground level: Kaaba, restored Ottoman arcade, multi-level mataf, clock tower",
+   "file": "Kible-ne-tarafta.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Kible-ne-tarafta.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Kible-ne-tarafta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    4032,
+    3024
+   ],
+   "author": "Qibla-direction",
+   "date": "2024-01-25 12:17:20",
+   "license": "CC0",
+   "commercial_use": "yes",
+   "attribution": "Kible-ne-tarafta by Qibla-direction, CC0, via Wikimedia Commons"
+  },
+  {
+   "role": "courtyard-upper-2023",
+   "description": "Upper mataf level: arcade and Kaaba",
+   "file": "Masjidil Haram (Umroh Ramadhan 2023)-37.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Masjidil_Haram_(Umroh_Ramadhan_2023)-37.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Masjidil_Haram_%28Umroh_Ramadhan_2023%29-37.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    4000,
+    3000
+   ],
+   "author": "Indonesiagood",
+   "date": "2023-04-12 12:09:59",
+   "license": "CC BY 4.0",
+   "commercial_use": "yes",
+   "attribution": "Masjidil Haram (Umroh Ramadhan 2023)-37 by Indonesiagood, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+   "role": "gate-abdulaziz-2023",
+   "description": "King Abdulaziz Gate minarets (with scaffolding)",
+   "file": "Masjidil Haram (Umroh Ramadhan 2023)-11.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Masjidil_Haram_(Umroh_Ramadhan_2023)-11.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Masjidil_Haram_%28Umroh_Ramadhan_2023%29-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    4000,
+    3000
+   ],
+   "author": "Indonesiagood",
+   "date": "2023-04-07 12:56:39",
+   "license": "CC BY 4.0",
+   "commercial_use": "yes",
+   "attribution": "Masjidil Haram (Umroh Ramadhan 2023)-11 by Indonesiagood, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+   "role": "gate-facade-night-2023",
+   "description": "Gate facade detail at night",
+   "file": "Masjidil Haram (Umroh Ramadhan 2023)-35.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Masjidil_Haram_(Umroh_Ramadhan_2023)-35.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Masjidil_Haram_%28Umroh_Ramadhan_2023%29-35.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    3000,
+    4000
+   ],
+   "author": "Indonesiagood",
+   "date": "2023-04-12 00:03:35",
+   "license": "CC BY 4.0",
+   "commercial_use": "yes",
+   "attribution": "Masjidil Haram (Umroh Ramadhan 2023)-35 by Indonesiagood, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+   "role": "gate-1-minarets",
+   "description": "Minarets above Gate No. 1 (King Abdulaziz)",
+   "file": "المسجد الحرام بوابة ١ المآذن.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85_%D8%A8%D9%88%D8%A7%D8%A8%D8%A9_%D9%A1_%D8%A7%D9%84%D9%85%D8%A2%D8%B0%D9%86.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/%D8%A7%D9%84%D9%85%D8%B3%D8%AC%D8%AF_%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D9%85_%D8%A8%D9%88%D8%A7%D8%A8%D8%A9_%D9%A1_%D8%A7%D9%84%D9%85%D8%A2%D8%B0%D9%86.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    2448,
+    3264
+   ],
+   "author": "Fauzan",
+   "date": "2014-08-11",
+   "license": "CC BY 4.0",
+   "commercial_use": "yes",
+   "attribution": "المسجد الحرام بوابة ١ المآذن by Fauzan, CC BY 4.0, via Wikimedia Commons"
+  },
+  {
+   "role": "exterior-fahd",
+   "description": "King Fahd expansion exterior with twin minarets",
+   "file": "Masjid al Haram Exterior.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Masjid_al_Haram_Exterior.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Masjid_al_Haram_Exterior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    4323,
+    3239
+   ],
+   "author": "King Eliot",
+   "date": "2015-05-08 10:39:37",
+   "license": "CC BY-SA 4.0",
+   "commercial_use": "yes, share-alike",
+   "attribution": "Masjid al Haram Exterior by King Eliot, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "role": "gate-fahd",
+   "description": "King Fahd Gate",
+   "file": "King Fahd Gate Haram.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:King_Fahd_Gate_Haram.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/50/King_Fahd_Gate_Haram.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    4608,
+    3456
+   ],
+   "author": "King Eliot",
+   "date": "2015-05-08 15:23:20",
+   "license": "CC BY-SA 4.0",
+   "commercial_use": "yes, share-alike",
+   "attribution": "King Fahd Gate Haram by King Eliot, CC BY-SA 4.0, via Wikimedia Commons"
+  },
+  {
+   "role": "minarets-detail",
+   "description": "Minaret profile detail",
+   "file": "Minarets in Makkah (Mecca).jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Minarets_in_Makkah_(Mecca).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Minarets_in_Makkah_%28Mecca%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    3264,
+    2448
+   ],
+   "author": "Basil D Soufi",
+   "date": "2008-06-03",
+   "license": "CC BY-SA 3.0",
+   "commercial_use": "yes, share-alike",
+   "attribution": "Minarets in Makkah (Mecca) by Basil D Soufi, CC BY-SA 3.0, via Wikimedia Commons"
+  },
+  {
+   "role": "kaaba-close",
+   "description": "Kaaba close-up (night)",
+   "file": "Holy Kaaba.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Holy_Kaaba.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Holy_Kaaba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    5312,
+    2988
+   ],
+   "author": "MohmmadRjab",
+   "date": "2020 (EXIF date malformed)",
+   "license": "CC0",
+   "commercial_use": "yes",
+   "attribution": "Holy Kaaba by MohmmadRjab, CC0, via Wikimedia Commons"
+  },
+  {
+   "role": "maqam-ibrahim",
+   "description": "Maqam Ibrahim detail",
+   "file": "Maqam Ibrahim, Makkah.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Maqam_Ibrahim,_Makkah.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Maqam_Ibrahim%2C_Makkah.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    1763,
+    2333
+   ],
+   "author": "معتز توفيق اغبارية",
+   "date": "2016-03-31 14:08:16",
+   "license": "CC BY-SA 3.0",
+   "commercial_use": "yes, share-alike",
+   "attribution": "Maqam Ibrahim, Makkah by معتز توفيق اغبارية, CC BY-SA 3.0, via Wikimedia Commons"
+  }
+ ],
+ "gaps": [
+  "No openly licensed daytime oblique aerial from after 2020 that shows the completed King Abdullah expansion. The best aerials are 2019 (Saudipics, CC BY-SA 4.0) and show cranes.",
+  "The best oblique aerial is CC BY-SA 4.0. Commercial use is allowed with attribution. Share-alike could be argued to cover derivatives, so use it as a reference only and do not texture-project the photo onto the model. CC0, CC BY and KOGL-1 alternatives are listed.",
+  "The north facade and roof of the King Abdullah expansion are poorly documented on Commons. Official SPA/alharamain photos exist but are not openly licensed (reference only, do not upload).",
+  "No clean east elevation of the Mas'a gallery.",
+  "Exact minaret positions in the fallback model are stylised. The count (13) follows the Wikipedia infobox."
+ ]
+}
