@@ -18,7 +18,7 @@ This repository contains material under DIFFERENT terms. Read this whole file.
      - 3D model data in any format, including site/models/**/preview.glb and any GLB,
        glTF, STL, 3MF, OBJ, FBX, PLY or STEP file;
      - model generator scripts or parametric definitions that produce a specific model
-       (for example any tools/fallback_*.py present in this repository's history);
+       (for example tools/generators/*.py and any tools/fallback_*.py in history);
      - renders, posters and screenshots of models (site/models/**/poster.*);
      - catalogue text and listing copy (site/data/models.json "summary", "preview_note",
        research/**/listing text);

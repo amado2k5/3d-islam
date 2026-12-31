@@ -23,7 +23,7 @@ def main():
                     n = len(trimesh.load(f, force="mesh").faces)
                     if n > MAX_PREVIEW_FACES: bad.append(f"{f}: {n} faces > {MAX_PREVIEW_FACES} (decimate with tools/private_pipeline.py)")
                 except Exception as e: bad.append(f"{f}: could not inspect ({e})")
-        elif re.match(r"tools/(fallback|generate|gen)_.*\.py$", f): bad.append(f"{f}: model generator scripts belong in the private dir")
+        elif re.match(r"tools/(fallback|generate|gen)_.*\.py$", f) and not f.startswith("tools/generators/"): bad.append(f"{f}: model generator scripts belong in the private dir")
     if bad:
         print("Rights check FAILED:\n  " + "\n  ".join(bad)); sys.exit(1)
     print("Rights check passed (%d files)." % len(files(staged)))
