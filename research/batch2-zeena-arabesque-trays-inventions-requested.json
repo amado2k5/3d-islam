@@ -1,0 +1,760 @@
+[
+  {
+    "order": 1,
+    "id": "fanoos-classic",
+    "name": "Classic Egyptian Fanoos",
+    "category": "Fanoos",
+    "summary": "Traditional Cairene Ramadan lantern",
+    "price_usd": 2.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Classic Egyptian Fanoos. Traditional Cairene Ramadan lantern. Features: hexagonal tin-and-glass body with pierced star and arabesque cutouts, domed top with crescent finial and hanging ring, tapered pierced base; hollow interior sized for a 38 mm LED tea light, panels as thin lattice (1.2 mm). Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Cairo Ramadan fanoos tin lantern",
+        "Khan el-Khalili lantern"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Cairo%20Ramadan%20fanoos%20tin%20lantern&title=Special:MediaSearch&type=image",
+        "https://commons.wikimedia.org/w/index.php?search=Khan%20el-Khalili%20lantern&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 90x90x170 mm; LED tea-light cavity"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 2,
+    "id": "fanoos-moroccan",
+    "name": "Moroccan Pierced Lantern",
+    "category": "Fanoos",
+    "summary": "Moroccan brass lantern with star-pattern piercing",
+    "price_usd": 2.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Moroccan Pierced Lantern. Moroccan brass lantern with star-pattern piercing. Features: cylindrical body with 8-point star piercings that cast patterned shadows, onion dome top with finial, scalloped base; LED cavity. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Moroccan brass lantern"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Moroccan%20brass%20lantern&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 100x100x170 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 3,
+    "id": "fanoos-mini-set",
+    "name": "Mini Fanoos Ornament Set (x4)",
+    "category": "Fanoos",
+    "summary": "Four small hanging lanterns for strings and trees",
+    "price_usd": 2.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Mini Fanoos Ornament Set (x4). Four small hanging lanterns for strings and trees. Features: four different 50 mm lantern shapes (hexagonal, octagonal, dome, star), each with a hanging loop, printable flat or upright without supports. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "mini Ramadan lantern ornament"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=mini%20Ramadan%20lantern%20ornament&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "each 50 mm; all four on one plate"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 4,
+    "id": "zeena-crescent-star",
+    "name": "Ramadan Kareem Crescent & Star",
+    "category": "Ramadan & Eid",
+    "summary": "Table centerpiece crescent with hanging star",
+    "price_usd": 2.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Ramadan Kareem Crescent & Star. Table centerpiece crescent with hanging star. Features: large crescent moon on a stand with a star suspended inside, 'رمضان كريم' Thuluth calligraphy band on the base, LED channel. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Ramadan crescent decoration"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Ramadan%20crescent%20decoration&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 160x80x170 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 5,
+    "id": "zeena-eid-sign",
+    "name": "Eid Mubarak Calligraphy Sign",
+    "category": "Ramadan & Eid",
+    "summary": "Free-standing bilingual sign",
+    "price_usd": 2.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Eid Mubarak Calligraphy Sign. Free-standing bilingual sign. Features: 'عيد مبارك' in Thuluth with 'Eid Mubarak' beneath, framed by a mosque skyline and crescent, two-color (letters and frame). Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Eid Mubarak table sign"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Eid%20Mubarak%20table%20sign&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 170x30x110 mm, prints flat"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 6,
+    "id": "zeena-bunting",
+    "name": "Ramadan & Eid Bunting Pennants",
+    "category": "Ramadan & Eid",
+    "summary": "Hanging garland pennants",
+    "price_usd": 2.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Ramadan & Eid Bunting Pennants. Hanging garland pennants. Features: set of 6 flat pennants with lanterns, crescents, stars and mosque cutouts, string holes, prints flat in 2 colors. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Ramadan bunting garland"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Ramadan%20bunting%20garland&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "each 70x90x2.5 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 7,
+    "id": "zeena-countdown",
+    "name": "Ramadan Countdown Mosque Calendar",
+    "category": "Ramadan & Eid",
+    "summary": "30-day advent-style calendar",
+    "price_usd": 4.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Ramadan Countdown Mosque Calendar. 30-day advent-style calendar. Features: mosque facade with 30 numbered drawers/slots in Arabic and Western numerals, removable crescent marker, printable in parts. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Ramadan countdown calendar mosque"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Ramadan%20countdown%20calendar%20mosque&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main within 170 mm; large version 240 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 8,
+    "id": "arabesque-girih-tile",
+    "name": "Girih Star Tile Set",
+    "category": "Arabesque",
+    "summary": "Interlocking girih tiles (5 shapes)",
+    "price_usd": 3.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Girih Star Tile Set. Interlocking girih tiles (5 shapes). Features: the five girih tile shapes (decagon, pentagon, hexagon, bowtie, rhombus) with strapwork relief, interlock into infinite patterns; coasters or wall art. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "girih tiles Darb-i Imam",
+        "Islamic girih pattern"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=girih%20tiles%20Darb-i%20Imam&title=Special:MediaSearch&type=image",
+        "https://commons.wikimedia.org/w/index.php?search=Islamic%20girih%20pattern&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "tiles ~80 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 9,
+    "id": "arabesque-alhambra-panel",
+    "name": "Alhambra Arabesque Panel",
+    "category": "Arabesque",
+    "summary": "Relief panel after Alhambra stucco",
+    "price_usd": 3.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Alhambra Arabesque Panel. Relief panel after Alhambra stucco. Features: rectangular relief panel with interlaced vegetal arabesque, muqarnas border, 3 mm relief depth, 2-color option. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Alhambra stucco arabesque"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Alhambra%20stucco%20arabesque&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 160x160x8 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 10,
+    "id": "arabesque-rosette-lamp",
+    "name": "8-Point Star Rosette Lamp Shade",
+    "category": "Arabesque",
+    "summary": "Shadow-casting lamp shade",
+    "price_usd": 4.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: 8-Point Star Rosette Lamp Shade. Shadow-casting lamp shade. Features: spherical shade made of interlaced 8-point star lattice, fits E14/E27 LED bulb ring, prints in vase-friendly halves. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Islamic geometric lamp shade"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Islamic%20geometric%20lamp%20shade&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 160 mm sphere in 2 halves"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 11,
+    "id": "arabesque-mashrabiya",
+    "name": "Mashrabiya Screen Panel",
+    "category": "Arabesque",
+    "summary": "Miniature mashrabiya lattice screen",
+    "price_usd": 3.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Mashrabiya Screen Panel. Miniature mashrabiya lattice screen. Features: turned-bead lattice screen with central star medallion, tileable edges, prints flat. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "mashrabiya screen Cairo"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=mashrabiya%20screen%20Cairo&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 160x160x6 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 12,
+    "id": "tray-dates",
+    "name": "Ramadan Dates Tray",
+    "category": "Trays",
+    "summary": "Serving tray for dates and iftar",
+    "price_usd": 3.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Ramadan Dates Tray. Serving tray for dates and iftar. Features: 8-point star shaped tray with 9 compartments, arabesque rim, center crescent handle, food-safe note (use PETG + food-safe coating). Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Ramadan dates serving tray"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Ramadan%20dates%20serving%20tray&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 170x170x30 mm; large 240 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 13,
+    "id": "tray-moroccan",
+    "name": "Moroccan Engraved Round Tray",
+    "category": "Trays",
+    "summary": "Brass-style tea tray",
+    "price_usd": 3.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Moroccan Engraved Round Tray. Brass-style tea tray. Features: round tray with engraved concentric geometric bands and central star medallion, raised rim, decorative only. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Moroccan engraved brass tray"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Moroccan%20engraved%20brass%20tray&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 170 mm; large 240 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 14,
+    "id": "tray-crescent",
+    "name": "Crescent Moon Serving Tray",
+    "category": "Trays",
+    "summary": "Crescent-shaped iftar tray",
+    "price_usd": 3.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Crescent Moon Serving Tray. Crescent-shaped iftar tray. Features: crescent tray with lattice wall and star cutouts, 3 compartments. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "crescent moon serving tray Ramadan"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=crescent%20moon%20serving%20tray%20Ramadan&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 170x150x35 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 15,
+    "id": "inv-astrolabe",
+    "name": "Planispheric Astrolabe (working)",
+    "category": "Inventions",
+    "summary": "Working astrolabe after 10th-13th c. Islamic examples",
+    "price_usd": 5.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Planispheric Astrolabe (working). Working astrolabe after 10th-13th c. Islamic examples. Features: mater with throne (kursi) and suspension ring, engraved degree scale on limb, removable plate (tympan) for a latitude, rotating rete with star pointers, rotating alidade on rear, pin and horse wedge; print-in-place-free separate parts, 0.3 mm clearances. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "astrolabe Museum of Islamic Art Doha",
+        "astrolabe History of Science Museum Oxford Isfahan"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=astrolabe%20Museum%20of%20Islamic%20Art%20Doha&title=Special:MediaSearch&type=image",
+        "https://commons.wikimedia.org/w/index.php?search=astrolabe%20History%20of%20Science%20Museum%20Oxford%20Isfahan&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 150 mm diameter"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 16,
+    "id": "inv-jazari-elephant",
+    "name": "Al-Jazari Elephant Clock",
+    "category": "Inventions",
+    "summary": "Al-Jazari's 1206 water clock",
+    "price_usd": 5.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Al-Jazari Elephant Clock. Al-Jazari's 1206 water clock. Features: elephant carrying a howdah and tower with mahout, dragons, falcons and scribe figure, domed top with bird; decorative model, multi-part for color. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "al-Jazari elephant clock manuscript",
+        "elephant clock Ibn Battuta Mall"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=al-Jazari%20elephant%20clock%20manuscript&title=Special:MediaSearch&type=image",
+        "https://commons.wikimedia.org/w/index.php?search=elephant%20clock%20Ibn%20Battuta%20Mall&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 170 mm tall; large 240 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 17,
+    "id": "inv-armillary",
+    "name": "Armillary Sphere",
+    "category": "Inventions",
+    "summary": "Islamic observatory armillary sphere",
+    "price_usd": 5.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Armillary Sphere. Islamic observatory armillary sphere. Features: nested rotating rings (meridian, equator, ecliptic) on a stand, print-in-place rings with clearances. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Islamic armillary sphere Taqi al-Din"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Islamic%20armillary%20sphere%20Taqi%20al-Din&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 150 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 18,
+    "id": "inv-celestial-globe",
+    "name": "Celestial Globe",
+    "category": "Inventions",
+    "summary": "Islamic brass celestial globe",
+    "price_usd": 5.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Celestial Globe. Islamic brass celestial globe. Features: sphere with engraved constellation figures and star dots, meridian ring and stand. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Islamic celestial globe brass"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Islamic%20celestial%20globe%20brass&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 150 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 19,
+    "id": "inv-qibla-compass",
+    "name": "Qibla Indicator / Sundial",
+    "category": "Inventions",
+    "summary": "Qibla finder with horizontal sundial",
+    "price_usd": 4.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Qibla Indicator / Sundial. Qibla finder with horizontal sundial. Features: circular dial with city list, gnomon, compass well; functional sundial. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Islamic qibla indicator sundial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Islamic%20qibla%20indicator%20sundial&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 120 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 20,
+    "id": "inv-jazari-pump",
+    "name": "Al-Jazari Crank Pump (moving model)",
+    "category": "Inventions",
+    "summary": "Twin-cylinder water-raising machine",
+    "price_usd": 5.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Al-Jazari Crank Pump (moving model). Twin-cylinder water-raising machine. Features: crank-connecting-rod and piston mechanism that moves when turned, print-in-place-free parts. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "al-Jazari water pump model"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=al-Jazari%20water%20pump%20model&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 170 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 21,
+    "id": "inv-ibn-firnas",
+    "name": "Abbas ibn Firnas Glider",
+    "category": "Inventions",
+    "summary": "9th-c. flight attempt figure",
+    "price_usd": 3.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Abbas ibn Firnas Glider. 9th-c. flight attempt figure. Features: stylized figure with feathered wing frame, display stand. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Abbas ibn Firnas statue"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Abbas%20ibn%20Firnas%20statue&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 160 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 22,
+    "id": "req-kaaba",
+    "name": "Kaaba with Kiswah",
+    "category": "Most requested",
+    "summary": "Most-searched Islamic model on every marketplace",
+    "price_usd": 3.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Kaaba with Kiswah. Most-searched Islamic model on every marketplace. Features: black cube with gold Hizam calligraphy band, door, Hijr Ismail semicircle wall, Maqam Ibrahim, base plinth; 2-3 colors. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Kaaba kiswah close-up"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Kaaba%20kiswah%20close-up&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 120 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 23,
+    "id": "req-green-dome",
+    "name": "Green Dome of Masjid an-Nabawi",
+    "category": "Most requested",
+    "summary": "Popular decor piece",
+    "price_usd": 3.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Green Dome of Masjid an-Nabawi. Popular decor piece. Features: green ribbed dome with crescent finial on drum and base, optional LED. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Green Dome Medina"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Green%20Dome%20Medina&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 120 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 24,
+    "id": "req-ayat-kursi",
+    "name": "Ayat al-Kursi Calligraphy Wall Art",
+    "category": "Most requested",
+    "summary": "Best-selling calligraphy decor",
+    "price_usd": 3.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Ayat al-Kursi Calligraphy Wall Art. Best-selling calligraphy decor. Features: circular Thuluth calligraphy of Ayat al-Kursi in raised layers, 2 colors, wall hook. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Ayat al Kursi calligraphy circle"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Ayat%20al%20Kursi%20calligraphy%20circle&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 170 mm, large 240 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 25,
+    "id": "req-allah-muhammad",
+    "name": "Allah & Muhammad Calligraphy Pair",
+    "category": "Most requested",
+    "summary": "Classic mosque roundel pair",
+    "price_usd": 3.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Allah & Muhammad Calligraphy Pair. Classic mosque roundel pair. Features: two round medallions with 'الله' and 'محمد' in Thuluth, Hagia Sophia roundel style. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Hagia Sophia calligraphy roundels"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Hagia%20Sophia%20calligraphy%20roundels&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "each 150 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 26,
+    "id": "req-4-quls",
+    "name": "4 Quls Wall Art Set",
+    "category": "Most requested",
+    "summary": "Etsy best-seller",
+    "price_usd": 4.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: 4 Quls Wall Art Set. Etsy best-seller. Features: four panels with Surah Al-Kafirun, Al-Ikhlas, Al-Falaq, An-Nas in calligraphy. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "4 Quls wall art"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=4%20Quls%20wall%20art&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "each 150 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 27,
+    "id": "req-quran-stand",
+    "name": "Rehal Quran Stand",
+    "category": "Most requested",
+    "summary": "Folding X-shaped Quran rest",
+    "price_usd": 3.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Rehal Quran Stand. Folding X-shaped Quran rest. Features: traditional carved rehal with interlocking halves and arabesque cutouts, print-in-place hinge or two-part interlock. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "wooden rehal Quran stand"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=wooden%20rehal%20Quran%20stand&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main fits 170 mm in 2 parts"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 28,
+    "id": "req-tasbih",
+    "name": "Tasbih Counter / Bead Organizer",
+    "category": "Most requested",
+    "summary": "Prayer bead holder",
+    "price_usd": 2.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Tasbih Counter / Bead Organizer. Prayer bead holder. Features: dome-shaped tasbih holder with 33-bead groove ring, crescent top. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "tasbih holder"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=tasbih%20holder&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 90 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 29,
+    "id": "req-mosque-shadow",
+    "name": "Mosque Shadow-Light Lamp",
+    "category": "Most requested",
+    "summary": "Shadow art showing mosque silhouette",
+    "price_usd": 3.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Mosque Shadow-Light Lamp. Shadow art showing mosque silhouette. Features: cylinder that casts a mosque skyline shadow when an LED is placed inside. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "mosque shadow lamp"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=mosque%20shadow%20lamp&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "main 120x120x150 mm"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "order": 30,
+    "id": "req-prayer-mat-keychain",
+    "name": "Islamic Keychains Pack",
+    "category": "Most requested",
+    "summary": "Small fast prints",
+    "price_usd": 2.99,
+    "meshy": {
+      "mode": "text-to-3d, or image-to-3d where reference objects exist",
+      "prompt": "High-detail 3D printable model: Islamic Keychains Pack. Small fast prints. Features: pack of 6 keychains: mosque, crescent, Kaaba, fanoos, Allah calligraphy, 8-point star. Solid watertight single mesh, flat stable base, no floating parts, minimum wall 1.2 mm, minimum feature 0.8 mm, overhangs under 45 degrees where possible, crisp clean edges, separate color regions (max 4) for multi-color printing.",
+      "negative_prompt": "people, hands, background, text artifacts, garbled calligraphy, thin floating wires"
+    },
+    "reference_images": {
+      "search_terms": [
+        "Islamic keychain"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Islamic%20keychain&title=Special:MediaSearch&type=image"
+      ]
+    },
+    "print": {
+      "note": "each 45 mm"
+    },
+    "status": "prompt-ready"
+  }
+]
