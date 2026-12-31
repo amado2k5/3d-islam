@@ -1,0 +1,1052 @@
+[
+  {
+    "rank": 1,
+    "id": "masjid-al-haram",
+    "name": "Masjid al-Haram",
+    "location": "Mecca, Saudi Arabia",
+    "date": "c. 7th c. (Kaaba ancient); current form 1955–2024 expansions",
+    "significance": "Holiest site in Islam; qibla of all Muslims",
+    "batch": 1,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Masjid al-Haram, accurate to its current appearance. Key features: Kaaba as central black cube with gold-band kiswah; surrounding white marble mataf ring; Ottoman arcade with small domes; King Fahd and King Abdullah expansion wings; tall minarets (13); Abraj al-Bayt clock tower OMITTED. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Masjid%20al-Haram&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Masjid%20al-Haram"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 2,
+    "id": "masjid-an-nabawi",
+    "name": "Al-Masjid an-Nabawi",
+    "location": "Medina, Saudi Arabia",
+    "date": "622; current form 1994 + later",
+    "significance": "Prophet's Mosque; second holiest site",
+    "batch": 1,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Al-Masjid an-Nabawi, accurate to its current appearance. Key features: Green Dome over the Prophet's chamber; white-and-cream courtyard with umbrella canopies (closed); 10 tall minarets with tiered balconies; rows of sliding domes on the roof. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Al-Masjid%20an-Nabawi&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Al-Masjid%20an-Nabawi"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 3,
+    "id": "al-aqsa-qibli",
+    "name": "Al-Aqsa (Qibli) Mosque",
+    "location": "Jerusalem",
+    "date": "705; rebuilt 1035",
+    "significance": "Third holiest site; first qibla",
+    "batch": 1,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Al-Aqsa (Qibli) Mosque, accurate to its current appearance. Key features: Silver-grey lead dome; seven-arched facade portico; long basilican hall with gabled roof; stone masonry. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Al-Aqsa&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Al-Aqsa"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 4,
+    "id": "dome-of-the-rock",
+    "name": "Dome of the Rock",
+    "location": "Jerusalem",
+    "date": "691",
+    "significance": "Oldest surviving major Islamic monument",
+    "batch": 1,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Dome of the Rock, accurate to its current appearance. Key features: Octagonal base with blue/turquoise Iznik-style tile panels and calligraphy band; gilded golden dome on high drum; four portals; raised stone platform. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Dome%20of%20the%20Rock&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Dome%20of%20the%20Rock"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 5,
+    "id": "quba-mosque",
+    "name": "Quba Mosque",
+    "location": "Medina, Saudi Arabia",
+    "date": "622",
+    "significance": "First mosque built in Islam",
+    "batch": 1,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Quba Mosque, accurate to its current appearance. Key features: White modern facade (1986 Abdel-Wahed El-Wakil design); four slender minarets; one large central dome with smaller domes; arched courtyards. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Quba%20Mosque&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Quba%20Mosque"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 6,
+    "id": "great-mosque-kairouan",
+    "name": "Great Mosque of Kairouan",
+    "location": "Kairouan, Tunisia",
+    "date": "670; current 9th c.",
+    "significance": "Model for mosques across the Maghreb",
+    "batch": 1,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Great Mosque of Kairouan, accurate to its current appearance. Key features: Massive square three-tier stone minaret; fortress-like buttressed walls; ribbed dome over the mihrab bay; arcaded courtyard. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Great%20Mosque%20of%20Kairouan&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Great%20Mosque%20of%20Kairouan"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 7,
+    "id": "umayyad-mosque",
+    "name": "Umayyad Mosque",
+    "location": "Damascus, Syria",
+    "date": "715",
+    "significance": "One of the oldest and largest early mosques",
+    "batch": 1,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Umayyad Mosque, accurate to its current appearance. Key features: Wide courtyard with marble paving; prayer hall with gabled transept and Dome of the Eagle; three minarets (Bride, Jesus, Qaitbay); Dome of the Treasury on columns. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Umayyad%20Mosque&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Umayyad%20Mosque"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 8,
+    "id": "ibn-tulun",
+    "name": "Mosque of Ibn Tulun",
+    "location": "Cairo, Egypt",
+    "date": "879",
+    "significance": "Oldest intact mosque in Cairo",
+    "batch": 1,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Mosque of Ibn Tulun, accurate to its current appearance. Key features: Huge square courtyard with pointed-arch arcades; central ablution dome pavilion; spiral-stair external minaret; crenellated parapet. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Mosque%20of%20Ibn%20Tulun&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Mosque%20of%20Ibn%20Tulun"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 9,
+    "id": "great-mosque-samarra",
+    "name": "Great Mosque of Samarra (Malwiya)",
+    "location": "Samarra, Iraq",
+    "date": "851",
+    "significance": "Iconic spiral minaret",
+    "batch": 1,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Great Mosque of Samarra (Malwiya), accurate to its current appearance. Key features: 52 m helical ramp minaret (Malwiya) on square base; ruined brick enclosure wall with semicircular towers. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Great%20Mosque%20of%20Samarra&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Great%20Mosque%20of%20Samarra"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 10,
+    "id": "cordoba",
+    "name": "Mosque–Cathedral of Córdoba",
+    "location": "Córdoba, Spain",
+    "date": "785",
+    "significance": "Masterpiece of Umayyad al-Andalus",
+    "batch": 1,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Mosque–Cathedral of Córdoba, accurate to its current appearance. Key features: Hypostyle hall with red-and-white double horseshoe arches (show as cutaway section); bell-tower minaret; courtyard of orange trees; crenellated walls. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Mosque%E2%80%93Cathedral%20of%20C%C3%B3rdoba&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Mosque%E2%80%93Cathedral%20of%20C%C3%B3rdoba"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 11,
+    "id": "al-azhar",
+    "name": "Al-Azhar Mosque",
+    "location": "Cairo, Egypt",
+    "date": "970",
+    "significance": "Seat of the oldest continuously operating university",
+    "batch": 2,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Al-Azhar Mosque, accurate to its current appearance. Key features: Five minarets incl. double-finial Qansuh al-Ghuri minaret; keel-arched Fatimid courtyard; domes. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Al-Azhar%20Mosque&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Al-Azhar%20Mosque"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 12,
+    "id": "al-qarawiyyin",
+    "name": "Al-Qarawiyyin Mosque",
+    "location": "Fez, Morocco",
+    "date": "859",
+    "significance": "Founded by Fatima al-Fihri; oldest existing university",
+    "batch": 2,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Al-Qarawiyyin Mosque, accurate to its current appearance. Key features: Green-tiled pitched roofs; square white minaret; courtyard with twin fountain pavilions and zellige. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Al-Qarawiyyin%20Mosque&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Al-Qarawiyyin%20Mosque"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 13,
+    "id": "hagia-sophia",
+    "name": "Hagia Sophia Grand Mosque",
+    "location": "Istanbul, Türkiye",
+    "date": "537; mosque 1453/2020",
+    "significance": "Byzantine–Ottoman icon",
+    "batch": 2,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Hagia Sophia Grand Mosque, accurate to its current appearance. Key features: Large shallow central dome with semi-domes; buttresses; four Ottoman pencil minarets; reddish-ochre walls. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Hagia%20Sophia%20Grand%20Mosque&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Hagia%20Sophia%20Grand%20Mosque"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 14,
+    "id": "suleymaniye",
+    "name": "Süleymaniye Mosque",
+    "location": "Istanbul, Türkiye",
+    "date": "1557",
+    "significance": "Mimar Sinan's imperial masterpiece",
+    "batch": 2,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Süleymaniye Mosque, accurate to its current appearance. Key features: Central dome with cascading semi-domes; four minarets with ten balconies total; arcaded forecourt. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=S%C3%BCleymaniye%20Mosque&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/S%C3%BCleymaniye%20Mosque"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 15,
+    "id": "blue-mosque",
+    "name": "Sultan Ahmed (Blue) Mosque",
+    "location": "Istanbul, Türkiye",
+    "date": "1616",
+    "significance": "Six-minaret Ottoman landmark",
+    "batch": 2,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Sultan Ahmed (Blue) Mosque, accurate to its current appearance. Key features: Central dome with four semi-domes; six minarets; grand courtyard with domed arcade. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Sultan%20Ahmed&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Sultan%20Ahmed"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 16,
+    "id": "selimiye",
+    "name": "Selimiye Mosque",
+    "location": "Edirne, Türkiye",
+    "date": "1575",
+    "significance": "Sinan's self-described masterwork",
+    "batch": 2,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Selimiye Mosque, accurate to its current appearance. Key features: Single giant dome on octagon; four very tall slender minarets; courtyard. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Selimiye%20Mosque&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Selimiye%20Mosque"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 17,
+    "id": "imam-mosque-isfahan",
+    "name": "Shah (Imam) Mosque",
+    "location": "Isfahan, Iran",
+    "date": "1629",
+    "significance": "Safavid pinnacle on Naqsh-e Jahan Square",
+    "batch": 2,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Shah (Imam) Mosque, accurate to its current appearance. Key features: Bulbous double-shell turquoise dome; monumental iwan portal with muqarnas; paired minarets; four-iwan courtyard. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Shah&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Shah"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 18,
+    "id": "sheikh-lotfollah",
+    "name": "Sheikh Lotfollah Mosque",
+    "location": "Isfahan, Iran",
+    "date": "1619",
+    "significance": "Unique cream-tinted tile dome",
+    "batch": 2,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Sheikh Lotfollah Mosque, accurate to its current appearance. Key features: Low cream/pink tiled dome with arabesque tendrils; no minarets; portal with muqarnas. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Sheikh%20Lotfollah%20Mosque&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Sheikh%20Lotfollah%20Mosque"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 19,
+    "id": "djenne",
+    "name": "Great Mosque of Djenné",
+    "location": "Djenné, Mali",
+    "date": "1907 (orig. 13th c.)",
+    "significance": "Largest mud-brick building in the world",
+    "batch": 2,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Great Mosque of Djenné, accurate to its current appearance. Key features: Adobe walls with protruding toron palm beams; three tower-like minarets with ostrich-egg finials; raised platform. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Great%20Mosque%20of%20Djenn%C3%A9&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Great%20Mosque%20of%20Djenn%C3%A9"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 20,
+    "id": "badshahi",
+    "name": "Badshahi Mosque",
+    "location": "Lahore, Pakistan",
+    "date": "1673",
+    "significance": "Mughal grandeur",
+    "batch": 2,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Badshahi Mosque, accurate to its current appearance. Key features: Red sandstone with white marble onion domes (3); four octagonal corner minarets; vast courtyard; gateway. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Badshahi%20Mosque&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Badshahi%20Mosque"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 21,
+    "id": "jama-masjid-delhi",
+    "name": "Jama Masjid",
+    "location": "Delhi, India",
+    "date": "1656",
+    "significance": "Largest Mughal congregational mosque",
+    "batch": 3,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Jama Masjid, accurate to its current appearance. Key features: Red sandstone and white marble striped domes (3); two tall minarets; three gateways on high stairs. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Jama%20Masjid&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Jama%20Masjid"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 22,
+    "id": "bibi-khanym",
+    "name": "Bibi-Khanym Mosque",
+    "location": "Samarkand, Uzbekistan",
+    "date": "1404",
+    "significance": "Timurid imperial scale",
+    "batch": 3,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Bibi-Khanym Mosque, accurate to its current appearance. Key features: Ribbed turquoise dome; massive pishtaq portal; corner minarets; blue tilework. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Bibi-Khanym%20Mosque&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Bibi-Khanym%20Mosque"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 23,
+    "id": "xian-great-mosque",
+    "name": "Great Mosque of Xi'an",
+    "location": "Xi'an, China",
+    "date": "742; current Ming",
+    "significance": "Chinese-style Islamic architecture",
+    "batch": 3,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Great Mosque of Xi'an, accurate to its current appearance. Key features: Pagoda-style octagonal minaret (Introspection Tower); hipped glazed tile roofs; courtyards and pailou gates. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Great%20Mosque%20of%20Xi%27an&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Great%20Mosque%20of%20Xi%27an"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 24,
+    "id": "muhammad-ali",
+    "name": "Mosque of Muhammad Ali",
+    "location": "Cairo, Egypt",
+    "date": "1848",
+    "significance": "Alabaster Mosque crowning the Citadel",
+    "batch": 3,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Mosque of Muhammad Ali, accurate to its current appearance. Key features: Ottoman-style central dome with semi-domes; two very slender pencil minarets; clock tower courtyard. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Mosque%20of%20Muhammad%20Ali&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Mosque%20of%20Muhammad%20Ali"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 25,
+    "id": "sultan-hassan",
+    "name": "Mosque-Madrasa of Sultan Hassan",
+    "location": "Cairo, Egypt",
+    "date": "1363",
+    "significance": "Mamluk monumental",
+    "batch": 3,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Mosque-Madrasa of Sultan Hassan, accurate to its current appearance. Key features: Enormous cliff-like walls; tall portal with muqarnas; mausoleum dome; tall minaret. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Mosque-Madrasa%20of%20Sultan%20Hassan&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Mosque-Madrasa%20of%20Sultan%20Hassan"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 26,
+    "id": "hassan-ii",
+    "name": "Hassan II Mosque",
+    "location": "Casablanca, Morocco",
+    "date": "1993",
+    "significance": "Tallest minaret on a mosque in Africa",
+    "batch": 3,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Hassan II Mosque, accurate to its current appearance. Key features: 210 m square minaret with green zellige; ocean-side platform; green tile roofs. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Hassan%20II%20Mosque&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Hassan%20II%20Mosque"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 27,
+    "id": "sheikh-zayed",
+    "name": "Sheikh Zayed Grand Mosque",
+    "location": "Abu Dhabi, UAE",
+    "date": "2007",
+    "significance": "Modern white marble landmark",
+    "batch": 3,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Sheikh Zayed Grand Mosque, accurate to its current appearance. Key features: 82 white domes; four minarets; reflective pools; colonnade. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Sheikh%20Zayed%20Grand%20Mosque&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Sheikh%20Zayed%20Grand%20Mosque"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 28,
+    "id": "faisal-mosque",
+    "name": "Faisal Mosque",
+    "location": "Islamabad, Pakistan",
+    "date": "1986",
+    "significance": "Bedouin-tent modernist mosque",
+    "batch": 3,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Faisal Mosque, accurate to its current appearance. Key features: Eight-faceted tent-shaped roof; four tall pencil minarets; no dome. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Faisal%20Mosque&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Faisal%20Mosque"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 29,
+    "id": "istiqlal",
+    "name": "Istiqlal Mosque",
+    "location": "Jakarta, Indonesia",
+    "date": "1978",
+    "significance": "Largest mosque in Southeast Asia",
+    "batch": 3,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Istiqlal Mosque, accurate to its current appearance. Key features: Large spherical dome on square hall; single tall minaret; tiered galleries. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Istiqlal%20Mosque&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Istiqlal%20Mosque"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  },
+  {
+    "rank": 30,
+    "id": "al-nuri-mosul",
+    "name": "Great Mosque of al-Nuri",
+    "location": "Mosul, Iraq",
+    "date": "1172; destroyed 2017; rebuilt 2025",
+    "significance": "Leaning al-Hadba minaret",
+    "batch": 3,
+    "meshy": {
+      "mode": "image-to-3d (multi-image) + text guidance",
+      "prompt": "Highly detailed architectural scale model of Great Mosque of al-Nuri, accurate to its current appearance. Key features: Brick leaning cylindrical minaret with geometric brick bands; prayer hall with dome. Solid watertight single mesh, flat rectangular base plinth 3 mm thick, no floating parts, minimum wall thickness 1.2 mm, minarets and spires at least 2.5 mm diameter, no overhangs over 45 degrees without support, clean crisp edges, realistic proportions, stone/marble material, separated color regions for domes, walls and base to allow multi-color printing.",
+      "negative_prompt": "people, cars, cranes, scaffolding, surrounding city buildings, trees, text, thin floating wires",
+      "target_polycount": "high (300k+), then decimate to <150k for print"
+    },
+    "reference_images": {
+      "needed_views": [
+        "front/qibla facade",
+        "rear",
+        "left",
+        "right",
+        "45-degree aerial x4",
+        "top-down aerial"
+      ],
+      "sources": [
+        "https://commons.wikimedia.org/w/index.php?search=Great%20Mosque%20of%20al-Nuri&title=Special:MediaSearch&type=image",
+        "https://www.google.com/maps/search/Great%20Mosque%20of%20al-Nuri"
+      ],
+      "status": "to-curate: pick 4-8 CC-licensed images per view list"
+    },
+    "print": {
+      "main": "fits 170x170x170 mm (A1 mini class)",
+      "large": "scaled to 240x200x210 mm (MK4/Core One/A1/P1S/X1/K1)"
+    },
+    "status": "prompt-ready"
+  }
+]

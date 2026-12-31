@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Submit a model · 3d.islam.museum</title><link rel="stylesheet" href="style.css"></head><body>
+<header class="top"><a class="brand" href="./">3d<span>.islam.museum</span></a><nav><a href="./">Collection</a></nav></header>
+<section class="hero"><h1>Submit your model</h1><p class="lead">Share a printable Islamic model. Submissions open as a public GitHub issue and are reviewed for printability and respect before they go on the wall.</p></section>
+<form id="f">
+<input name="name" required placeholder="Model name">
+<select name="category"><option>Mosques</option><option>Ramadan &amp; Eid</option><option>Fanoos</option><option>Arabesque</option><option>Trays</option><option>Inventions</option><option>Other</option></select>
+<input name="file" type="url" required placeholder="Link to STL/3MF/GLB (https://...)">
+<input name="listings" placeholder="Your marketplace links (optional)">
+<textarea name="about" rows="5" placeholder="About the model, dimensions, colors, license"></textarea>
+<label class="note"><input type="checkbox" required> I made this model or have the right to share it.</label>
+<button class="primary">Continue on GitHub</button></form>
+<script>document.getElementById("f").onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);
+const body="**Category:** "+d.get("category")+"\n**File:** "+d.get("file")+"\n**Listings:** "+(d.get("listings")||"-")+"\n\n"+(d.get("about")||"");
+location.href="https://github.com/amado2k5/3d-islam/issues/new?labels=submission&title="+encodeURIComponent("Submission: "+d.get("name"))+"&body="+encodeURIComponent(body)}</script>
+</body></html>
