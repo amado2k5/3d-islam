@@ -2,12 +2,250 @@
  "id": "cordoba",
  "name": "Mosque–Cathedral of Córdoba",
  "commons_category": "Category:Mosque–Cathedral of Córdoba",
- "candidates_total": 0,
- "commercial_ok_total": 0,
- "top": [],
- "gaps": [
-  "no commercially reusable >=1600px photos found automatically",
-  "only share-alike licensed photos in top results",
-  "no photos dated 2018 or later in top results"
- ]
+ "candidates_total": 46,
+ "original_design": false,
+ "commercial_ok_total": 46,
+ "top": [
+  {
+   "file": "Clocktower minaret cordoba.jpg",
+   "category": "search: Mosque–Cathedral of Córdoba",
+   "page": "https://commons.wikimedia.org/wiki/File:Clocktower_minaret_cordoba.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Clocktower_minaret_cordoba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    3032,
+    4456
+   ],
+   "license": "Public domain",
+   "commercial_ok": true,
+   "share_alike": false,
+   "author": "Jebulon",
+   "date": "2010-08-11",
+   "description": "The clocktower, former minaret, of the cathedral (former mosque) of Cordoba, Spain. View from the Orange trees Courtyard."
+  },
+  {
+   "file": "Capilla Mayor, Mosque-Cathedral of Córdoba - DSC07220.JPG",
+   "category": "search: Mosque–Cathedral of Córdoba",
+   "page": "https://commons.wikimedia.org/wiki/File:Capilla_Mayor,_Mosque-Cathedral_of_C%C3%B3rdoba_-_DSC07220.JPG",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Capilla_Mayor%2C_Mosque-Cathedral_of_C%C3%B3rdoba_-_DSC07220.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    5472,
+    3648
+   ],
+   "license": "CC0",
+   "commercial_ok": true,
+   "share_alike": false,
+   "author": "Daderot",
+   "date": "2014-10-06 12:37:13",
+   "description": "Capilla Mayor, Mosque-Cathedral of Córdoba, Spain."
+  },
+  {
+   "file": "East door of the Maqsura, Mosque-Cathedral of Córdoba, Spain - DSC07158.JPG",
+   "category": "search: Mosque–Cathedral of Córdoba",
+   "page": "https://commons.wikimedia.org/wiki/File:East_door_of_the_Maqsura,_Mosque-Cathedral_of_C%C3%B3rdoba,_Spain_-_DSC07158.JPG",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/27/East_door_of_the_Maqsura%2C_Mosque-Cathedral_of_C%C3%B3rdoba%2C_Spain_-_DSC07158.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    3627,
+    4978
+   ],
+   "license": "CC0",
+   "commercial_ok": true,
+   "share_alike": false,
+   "author": "Daderot",
+   "date": "2014-10-06",
+   "description": "East door of the Maqsura, Mosque-Cathedral of Córdoba, Spain."
+  },
+  {
+   "file": "Royal Chapel, Mosque-Cathedral of Córdoba, Spain - DSC07150.JPG",
+   "category": "search: Mosque–Cathedral of Córdoba",
+   "page": "https://commons.wikimedia.org/wiki/File:Royal_Chapel,_Mosque-Cathedral_of_C%C3%B3rdoba,_Spain_-_DSC07150.JPG",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Royal_Chapel%2C_Mosque-Cathedral_of_C%C3%B3rdoba%2C_Spain_-_DSC07150.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    5472,
+    3648
+   ],
+   "license": "CC0",
+   "commercial_ok": true,
+   "share_alike": false,
+   "author": "Daderot",
+   "date": "2014-10-06",
+   "description": "Royal Chapel, Mosque-Cathedral of Córdoba, Spain."
+  },
+  {
+   "file": "Choir of the Mosque-Cathedral of Córdoba, Spain - DSC07127.JPG",
+   "category": "search: Mosque–Cathedral of Córdoba",
+   "page": "https://commons.wikimedia.org/wiki/File:Choir_of_the_Mosque-Cathedral_of_C%C3%B3rdoba,_Spain_-_DSC07127.JPG",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Choir_of_the_Mosque-Cathedral_of_C%C3%B3rdoba%2C_Spain_-_DSC07127.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    5472,
+    3648
+   ],
+   "license": "CC0",
+   "commercial_ok": true,
+   "share_alike": false,
+   "author": "Daderot",
+   "date": "2014-10-06",
+   "description": "Choir of the Mosque-Cathedral of Córdoba, Spain."
+  },
+  {
+   "file": "Mosque-Cathedral of Córdoba, Córdoba, Spain (Unsplash).jpg",
+   "category": "search: Mosque–Cathedral of Córdoba",
+   "page": "https://commons.wikimedia.org/wiki/File:Mosque-Cathedral_of_C%C3%B3rdoba,_C%C3%B3rdoba,_Spain_(Unsplash).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Mosque-Cathedral_of_C%C3%B3rdoba%2C_C%C3%B3rdoba%2C_Spain_%28Unsplash%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    4896,
+    3264
+   ],
+   "license": "CC0",
+   "commercial_ok": true,
+   "share_alike": false,
+   "author": "Bistrian Iosip bistrian",
+   "date": "2016-10-14",
+   "description": "Mosque-Cathedral of Córdoba, Córdoba, Spain"
+  },
+  {
+   "file": "Mosque–Cathedral of Córdoba (15751481656).jpg",
+   "category": "search: Mosque–Cathedral of Córdoba",
+   "page": "https://commons.wikimedia.org/wiki/File:Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba_(15751481656).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Mosque%E2%80%93Cathedral_of_C%C3%B3rdoba_%2815751481656%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    3456,
+    4608
+   ],
+   "license": "CC BY 2.0",
+   "commercial_ok": true,
+   "share_alike": false,
+   "author": "Alistair Hamilton from Wales",
+   "date": "2014-10-06 11:46",
+   "description": "Córdoba (España)."
+  },
+  {
+   "file": "Vault choir cathedral Cordoba.jpg",
+   "category": "search: Mosque–Cathedral of Córdoba",
+   "page": "https://commons.wikimedia.org/wiki/File:Vault_choir_cathedral_Cordoba.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Vault_choir_cathedral_Cordoba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    4508,
+    3000
+   ],
+   "license": "Public domain",
+   "commercial_ok": true,
+   "share_alike": false,
+   "author": "Jebulon",
+   "date": "2010-08-11 16:29:27",
+   "description": "Baroque vault of the choir of the cathedral of Cordoba Spain"
+  },
+  {
+   "file": "Mirhab mezquita cordoba.jpg",
+   "category": "search: Mosque–Cathedral of Córdoba",
+   "page": "https://commons.wikimedia.org/wiki/File:Mirhab_mezquita_cordoba.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Mirhab_mezquita_cordoba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    4328,
+    2972
+   ],
+   "license": "Public domain",
+   "commercial_ok": true,
+   "share_alike": false,
+   "author": "Jebulon",
+   "date": "2010-08-11 15:32:49",
+   "description": "arche de l'entrée du mirhab de la Mosquée (Cathédrale) de Cordoue, Espagne"
+  },
+  {
+   "file": "Mosque-Cathedral of Córdoba 2.jpg",
+   "category": "search: Mosque–Cathedral of Córdoba",
+   "page": "https://commons.wikimedia.org/wiki/File:Mosque-Cathedral_of_C%C3%B3rdoba_2.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/d/da/Mosque-Cathedral_of_C%C3%B3rdoba_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    3264,
+    2448
+   ],
+   "license": "CC0",
+   "commercial_ok": true,
+   "share_alike": false,
+   "author": "kerberosmansour",
+   "date": "8 April 2015 (according t",
+   "description": "Puerta de Santa Catalina de la Mezquita-catedral de Córdoba."
+  },
+  {
+   "file": "Mosque-Cathedral of Córdoba 3.jpg",
+   "category": "search: Mosque–Cathedral of Córdoba",
+   "page": "https://commons.wikimedia.org/wiki/File:Mosque-Cathedral_of_C%C3%B3rdoba_3.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Mosque-Cathedral_of_C%C3%B3rdoba_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    3264,
+    2448
+   ],
+   "license": "CC0",
+   "commercial_ok": true,
+   "share_alike": false,
+   "author": "kerberosmansour",
+   "date": "8 April 2015 (according t",
+   "description": "Mosque-Cathedral of Córdoba Spain"
+  },
+  {
+   "file": "Centro Histórico, 16.9 -- 2023 -- Córdoba, España.jpg",
+   "category": "search: Mosque–Cathedral of Córdoba",
+   "page": "https://commons.wikimedia.org/wiki/File:Centro_Hist%C3%B3rico,_16.9_--_2023_--_C%C3%B3rdoba,_Espa%C3%B1a.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Centro_Hist%C3%B3rico%2C_16.9_--_2023_--_C%C3%B3rdoba%2C_Espa%C3%B1a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    5984,
+    3366
+   ],
+   "license": "CC BY-SA 4.0",
+   "commercial_ok": true,
+   "share_alike": true,
+   "author": "Jose María Ligero Loarte",
+   "date": "2023-08-01 15:25:33",
+   "description": "Views of the Historic centre of Córdoba from the Guadalquivir River, from where the Mosque-Cathedral and the Roman Bridge stand out, declared a World Heritage S"
+  },
+  {
+   "file": "CoA Leopold Austria bishop Cordoba.jpg",
+   "category": "search: Mosque–Cathedral of Córdoba",
+   "page": "https://commons.wikimedia.org/wiki/File:CoA_Leopold_Austria_bishop_Cordoba.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/CoA_Leopold_Austria_bishop_Cordoba.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    2008,
+    3018
+   ],
+   "license": "CC0",
+   "commercial_ok": true,
+   "share_alike": false,
+   "author": "Jebulon",
+   "date": "2010-08-11",
+   "description": "Coat of Arms, on his gravestone, of Leopold of Austria, bishop of Cordoba, Mosque-Cathedral of Cordoba, Spain. He was an illegitimate son of Emperor Maximilian "
+  },
+  {
+   "file": "View to the Great Mosque from the Lions Tower of the Alcázar de los Reyes Cristianos. Cordoba, Spain.jpg",
+   "category": "search: Mosque–Cathedral of Córdoba",
+   "page": "https://commons.wikimedia.org/wiki/File:View_to_the_Great_Mosque_from_the_Lions_Tower_of_the_Alc%C3%A1zar_de_los_Reyes_Cristianos._Cordoba,_Spain.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/View_to_the_Great_Mosque_from_the_Lions_Tower_of_the_Alc%C3%A1zar_de_los_Reyes_Cristianos._Cordoba%2C_Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    5597,
+    2629
+   ],
+   "license": "CC BY-SA 3.0",
+   "commercial_ok": true,
+   "share_alike": true,
+   "author": "Ввласенко",
+   "date": "2013-05-02 18:43:41",
+   "description": "View to the Great Mosque from the Lions Tower of the Alcázar de los Reyes Cristianos. Cordoba, Spain"
+  },
+  {
+   "file": "Córdoba Spain View-of-the-Mosque-of-Cordoba-01.jpg",
+   "category": "search: Mosque–Cathedral of Córdoba",
+   "page": "https://commons.wikimedia.org/wiki/File:C%C3%B3rdoba_Spain_View-of-the-Mosque-of-Cordoba-01.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/2/22/C%C3%B3rdoba_Spain_View-of-the-Mosque-of-Cordoba-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    3849,
+    2566
+   ],
+   "license": "CC BY-SA 3.0",
+   "commercial_ok": true,
+   "share_alike": true,
+   "author": "CEphoto, Uwe Aranas",
+   "date": "2010-02-19",
+   "description": "Córdoba, Spain: Mosque of Cordoba (la Mezquita-Catedral de Córdoba)"
+  }
+ ],
+ "gaps": []
 }

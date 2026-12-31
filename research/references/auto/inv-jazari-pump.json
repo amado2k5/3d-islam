@@ -1,0 +1,75 @@
+{
+ "id": "inv-jazari-pump",
+ "name": "Al-Jazari Crank Pump (moving model)",
+ "commons_category": "Category:Al-Jazari",
+ "candidates_total": 4,
+ "original_design": false,
+ "commercial_ok_total": 4,
+ "top": [
+  {
+   "file": "AKM11, A Blood-Measuring Device, folio from a manuscript of The Book of Knowledge of Ingenious Mechanical Devices (Kitab al-hiyal al-nafisa) Cairo 1354.jpg",
+   "category": "Category:Al-Jazari",
+   "page": "https://commons.wikimedia.org/wiki/File:AKM11,_A_Blood-Measuring_Device,_folio_from_a_manuscript_of_The_Book_of_Knowledge_of_Ingenious_Mechanical_Devices_(Kitab_al-hiyal_al-nafisa)_Cairo_1354.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/AKM11%2C_A_Blood-Measuring_Device%2C_folio_from_a_manuscript_of_The_Book_of_Knowledge_of_Ingenious_Mechanical_Devices_%28Kitab_al-hiyal_al-nafisa%29_Cairo_1354.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    2022,
+    2774
+   ],
+   "license": "Public domain",
+   "commercial_ok": true,
+   "share_alike": false,
+   "author": "Circa 1330 artist",
+   "date": "2024-01-15",
+   "description": "AKM11, A Blood-Measuring Device, folio from a manuscript of The Book of Knowledge of Ingenious Mechanical Devices (Kitab al-hiyal al-nafisa) Cairo 1354"
+  },
+  {
+   "file": "1001 Inventions-5770568102.jpg",
+   "category": "Category:Al-Jazari",
+   "page": "https://commons.wikimedia.org/wiki/File:1001_Inventions-5770568102.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/1001_Inventions-5770568102.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    2560,
+    1920
+   ],
+   "license": "CC BY 2.0",
+   "commercial_ok": true,
+   "share_alike": false,
+   "author": "Takashi Yamamiya",
+   "date": "2011-05-28 10:07:19",
+   "description": "Elephant clock replica at the \"1001 Inventions\" exhibtion."
+  },
+  {
+   "file": "Al-Jazari's candle clock with scribe and pulley system.jpg",
+   "category": "Category:Al-Jazari",
+   "page": "https://commons.wikimedia.org/wiki/File:Al-Jazari%27s_candle_clock_with_scribe_and_pulley_system.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Al-Jazari%27s_candle_clock_with_scribe_and_pulley_system.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    2268,
+    4032
+   ],
+   "license": "CC BY-SA 4.0",
+   "commercial_ok": true,
+   "share_alike": true,
+   "author": "Bashar 0310",
+   "date": "2024-01-26",
+   "description": "This media has been taken in the country: Qatar"
+  },
+  {
+   "file": "Fil Saati Modeli.JPG",
+   "category": "Category:Al-Jazari",
+   "page": "https://commons.wikimedia.org/wiki/File:Fil_Saati_Modeli.JPG",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Fil_Saati_Modeli.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    2748,
+    3664
+   ],
+   "license": "CC BY-SA 3.0",
+   "commercial_ok": true,
+   "share_alike": true,
+   "author": "http://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Naccos",
+   "date": "2010-12-18",
+   "description": "El-Cezeri'nin fil saati."
+  }
+ ],
+ "gaps": []
+}

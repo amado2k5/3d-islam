@@ -1,27 +1,31 @@
 # Progress log
 
 ## Batch 0: setup
-- GitHub account: **amado2k5** (Ahmed Abdel Aal). Repo `amado2k5/3d-islam` already existed with an initial commit; reused it.
-- Site scaffold in `site/`: browse grid with category filters, model-viewer 3D viewer, buttons for the 7 marketplaces, community submission page (opens a GitHub issue). Styled after future.islam.museum (#0b0d12 ground, ivory text, #d8b25c gold, Cormorant Garamond).
-- Printer research: `research/printers.md`. Pricing research: `research/pricing.md`.
+- GitHub account **amado2k5**; reusing the existing public repo `amado2k5/3d-islam` (MIT license on the repo).
+- Gallery in `site/`, styled after future.islam.museum.
 
-## Batch 1: mosques
-- 30 mosques chosen and ranked, with Meshy prompts, negative prompts, views needed and image-search links: `research/mosques.json` (batch 1 = ranks 1-10).
+## Batch 1: mosques (prompts)
+- 30 mosques ranked with Meshy prompts: `research/mosques.json`.
 
-## Batch 2: zeena, fanoos, arabesque, trays, inventions, most requested
-- 30 items with Meshy prompts, suggested prices, size notes and image-search links: `research/batch2-zeena-arabesque-trays-inventions-requested.json`.
-- Fanoos (3), Ramadan/Eid zeena (4), arabesque (4), trays (3), inventions (7: astrolabe, al-Jazari elephant clock, armillary sphere, celestial globe, qibla sundial, al-Jazari pump, ibn Firnas), most requested (9: Kaaba, Green Dome, Ayat al-Kursi, Allah/Muhammad roundels, 4 Quls, rehal, tasbih holder, shadow lamp, keychains).
-- "Most requested" is based on what appears and sells most in the Islamic tags on Cults3D, Thangs, Printables, MakerWorld and Etsy.
-- Inventions were chosen from well-documented Islamic-world instruments (1001 Inventions, Museum of Islamic Art Doha, Oxford History of Science Museum). They should be matched to islam.museum's own object pages.
-- Site catalogue now has 60 entries, all marked "in production".
+## Batch 2: zeena, fanoos, arabesque, trays, inventions, most requested (prompts)
+- 30 items: `research/batch2-zeena-arabesque-trays-inventions-requested.json`.
 
-## Blockers
-1. **No browser control:** this agent has no control of the Mac Chrome browser, so it cannot log in to Meshy or the marketplaces, generate models, or upload. Options: run me in an environment with browser/computer use, or provide a Meshy API key (Meshy has a REST API) so generation can be scripted.
-2. **Marketplace accounts:** each store needs your login, and some need seller/payout setup and captchas.
-3. **Reference images:** `research/reference-images-batch1.json` holds high-resolution, openly licensed Wikimedia Commons photos for Masjid al-Haram, Masjid an-Nabawi, Quba, Umayyad, Ibn Tulun and Samarra. Al-Aqsa, Dome of the Rock, Kairouan and Córdoba came back empty (Commons appears to be throttling the sandbox); retry needed. Views still need to be picked per model.
-4. **Price confirmation:** see research/pricing.md (recommend $4.99 standard).
+## Batch 3 (2026-12-31): Masjid al-Haram priority, validation, gallery, deploy prep
+- **Architecture verified** (Wikipedia infobox and history, alharamain.gov.sa, SPA June 2024, March 2025 completion reports): 13 minarets (about 139 m), King Abdullah expansion to the north, multi-level mataf ring around the restored Ottoman arcade, Mas'a on the east, King Fahd wing on the west.
+- **References:** `research/references/masjid-al-haram.json`. 14 selected views with author, date, license, URLs, commercial-use flag, and a list of gaps.
+- **Parametric fallback:** `tools/fallback_masjid_al_haram.py` creates a 4-colour 3MF, per-colour STLs, a merged STL and a GLB preview. Main 165 × 165 × 45 mm, large 198 × 198 × 54 mm. Validator **PASS**: watertight, 1 body, walls p01 1.8 mm, no fails or warnings. **Not test-printed and not approved, so not published.** STL/3MF are git-ignored and delivered via session outputs only.
+- **Validation pipeline:** `tools/validate_mesh.py` + `tools/intake.sh` (repair, union, Z-up, scale to main/large, watertight/manifold/bodies/wall-thickness/overhang/bed checks, report.json, poster). Self-tests: fallback GLB passes; a broken mesh fails with exit code 1.
+- **Gallery:** search (English and Arabic), category and preview filters, accurate availability (an "Available" badge appears only when a real https listing exists), keyboard and focus handling, skip link, reduced motion, credits, real poster render, model-viewer vendored for strict CSP. `tests/test_site.py` (Playwright + axe WCAG A/AA): **0 failures**.
+- **Pricing corrected:** $3.99 default. Printables $5.00 (platform minimum, so $4.99 is invalid). MakerWorld and Thingiverse have no paid per-model sales. See `research/pricing.md`.
+- **Printers re-verified** with official spec sources. Large target corrected to ≤ 210 × 210 × 240 mm. See `research/printers.md`.
+- **Photo harvest for all 60 items:** `tools/harvest_commons.py` writes `research/references/auto/*.json` and `research/references/SUMMARY.md`.
+- **Deploy prep:** `docs/DEPLOY.md`, `site/CNAME`, `docs/deploy/pages.yml`.
 
-## Next
-- Curate specific reference photos for batch 1 mosques.
-- Generate with Meshy once an API key is available.
-- Deploy `site/` (GitHub Pages + 3d.islam.museum CNAME) once you approve.
+## Blockers (concrete)
+1. **Workflow push refused.** My token lacks the `workflow` scope. Copy `docs/deploy/pages.yml` to `.github/workflows/pages.yml` yourself.
+2. **GitHub Pages not enabled.** Settings → Pages → Source: GitHub Actions, custom domain `3d.islam.museum`. DNS already reaches GitHub through Cloudflare (currently a GitHub 404).
+3. **Meshy generation** needs you in Chrome (docs/MESHY_RUNBOOK.md). Then relay files to `incoming/<id>/` or attach them in chat.
+4. **Licensing decisions:**
+   - The repo is MIT-licensed and public. Anything committed (generator code, the preview GLB) is effectively free to reuse. Consider a separate license for models.
+   - The best Haram aerial photo is CC BY-SA 4.0 (share-alike).
+5. **Marketplace accounts, payouts, captchas and listing:** owner only, after confirmation.

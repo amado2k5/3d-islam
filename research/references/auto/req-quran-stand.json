@@ -1,0 +1,43 @@
+{
+ "id": "req-quran-stand",
+ "name": "Rehal Quran Stand",
+ "commons_category": null,
+ "candidates_total": 2,
+ "original_design": false,
+ "commercial_ok_total": 2,
+ "top": [
+  {
+   "file": "Silver rehal (Quran stand) at the Malay Heritage Centre.jpg",
+   "category": "search: Rehal Quran Stand",
+   "page": "https://commons.wikimedia.org/wiki/File:Silver_rehal_(Quran_stand)_at_the_Malay_Heritage_Centre.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Silver_rehal_%28Quran_stand%29_at_the_Malay_Heritage_Centre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    4000,
+    3000
+   ],
+   "license": "CC0",
+   "commercial_ok": true,
+   "share_alike": false,
+   "author": "Qhairy",
+   "date": "2026-07-26 15:20:47",
+   "description": "An ornate silver rehal (Quran stand) decorated with floral motifs, displayed at the Malay Heritage Centre, Singapore."
+  },
+  {
+   "file": "The Holy Qur'an placed on a Rehal at the Abuja National Mosque.jpg",
+   "category": "search: Rehal Quran Stand",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Holy_Qur%27an_placed_on_a_Rehal_at_the_Abuja_National_Mosque.jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/The_Holy_Qur%27an_placed_on_a_Rehal_at_the_Abuja_National_Mosque.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    3675,
+    2450
+   ],
+   "license": "CC BY-SA 2.0",
+   "commercial_ok": true,
+   "share_alike": true,
+   "author": "Mark Fischer",
+   "date": "2014-02-08",
+   "description": "A prayer book on a stand in the National Mosque in Abuja, Nigeria. The mosque was built in 1984 and one of the chief religious sites in the capital. The mosque "
+  }
+ ],
+ "gaps": []
+}

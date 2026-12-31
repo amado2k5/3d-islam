@@ -2,8 +2,9 @@
  "id": "great-mosque-samarra",
  "name": "Great Mosque of Samarra (Malwiya)",
  "commons_category": "Category:Great Mosque of Samarra",
- "candidates_total": 4,
- "commercial_ok_total": 4,
+ "candidates_total": 6,
+ "original_design": false,
+ "commercial_ok_total": 6,
  "top": [
   {
    "file": "Malweah.jpg",
@@ -20,6 +21,22 @@
    "author": "Abdo photo",
    "date": "2018-04-06",
    "description": "This is a photo of a monument in Iraq identified by the ID"
+  },
+  {
+   "file": "مأذنة سامراء (1).jpg",
+   "category": "search: Great Mosque of Samarra (Malwiya)",
+   "page": "https://commons.wikimedia.org/wiki/File:%D9%85%D8%A3%D8%B0%D9%86%D8%A9_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1_(1).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/%D9%85%D8%A3%D8%B0%D9%86%D8%A9_%D8%B3%D8%A7%D9%85%D8%B1%D8%A7%D8%A1_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    5796,
+    3870
+   ],
+   "license": "CC BY-SA 4.0",
+   "commercial_ok": true,
+   "share_alike": true,
+   "author": "Taisir Mahdi",
+   "date": "2017-01-13 09:46:45",
+   "description": "Great Mosque of Samarra"
   },
   {
    "file": "Nation past.jpg",
@@ -68,6 +85,22 @@
    "author": "Chris Hoare",
    "date": "Late 70s 08:18",
    "description": "Great Mosque of Samarra (picture cropped and retouched to better serve in thumbnail form)"
+  },
+  {
+   "file": "Great Mosque of Samarra(IHP).jpg",
+   "category": "search: Great Mosque of Samarra (Malwiya)",
+   "page": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Samarra(IHP).jpg",
+   "original_url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Great_Mosque_of_Samarra%28IHP%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "size_px": [
+    1600,
+    1200
+   ],
+   "license": "CC BY-SA 3.0",
+   "commercial_ok": true,
+   "share_alike": true,
+   "author": "Airil anuar",
+   "date": "",
+   "description": "Great Mosque of Samarra"
   }
  ],
  "gaps": []
