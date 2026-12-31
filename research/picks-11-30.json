@@ -1,0 +1,378 @@
+{
+ "al-azhar": [
+  [
+   13,
+   "primary",
+   "Courtyard: Fatimid keel-arch arcade, Mamluk minarets (incl. double-finial al-Ghuri), dome; crop the printed date stamp"
+  ],
+  [
+   0,
+   "courtyard-2019",
+   "Courtyard looking at minarets (2019)"
+  ],
+  [
+   14,
+   "arcade",
+   "Courtyard arcade with dome"
+  ],
+  [
+   2,
+   "facade",
+   "Exterior facade and minarets"
+  ]
+ ],
+ "al-qarawiyyin": [
+  [
+   2,
+   "primary",
+   "Courtyard with ablution pavilion, green-tiled roofs, white arcades"
+  ],
+  [
+   3,
+   "portal-2024",
+   "Carved portal and pavilion (2024)"
+  ],
+  [
+   0,
+   "courtyard",
+   "Courtyard axis view"
+  ],
+  [
+   14,
+   "roofs-2025",
+   "Green tiled roofs and minaret top (2025)"
+  ]
+ ],
+ "hagia-sophia": [
+  [
+   3,
+   "primary",
+   "North-west view: main dome, semi-domes, buttresses, two minarets"
+  ],
+  [
+   0,
+   "west",
+   "West view with all four minarets"
+  ],
+  [
+   7,
+   "2025",
+   "View from Sultanahmet Square (2025)"
+  ],
+  [
+   12,
+   "aerial",
+   "Aerial with surrounding context (2022)"
+  ],
+  [
+   8,
+   "2024",
+   "Park-side view (2024)"
+  ]
+ ],
+ "suleymaniye": [
+  [
+   2,
+   "primary",
+   "Aerial view: central dome, cascading semi-domes, four minarets, forecourt"
+  ],
+  [
+   6,
+   "side",
+   "Side elevation with garden"
+  ],
+  [
+   14,
+   "skyline",
+   "Skyline profile from the Golden Horn"
+  ],
+  [
+   8,
+   "courtyard-facade",
+   "Courtyard facade and minaret"
+  ]
+ ],
+ "blue-mosque": [
+  [
+   0,
+   "primary",
+   "Courtyard view toward the prayer hall: cascading domes and semi-domes, minarets, arcade (2026)"
+  ],
+  [
+   9,
+   "domes",
+   "Dome cascade detail (2026)"
+  ],
+  [
+   7,
+   "courtyard-minarets",
+   "Courtyard with two minarets (2026)"
+  ],
+  [
+   4,
+   "fountain",
+   "Courtyard ablution fountain (2026)"
+  ]
+ ],
+ "selimiye": [
+  [
+   8,
+   "primary",
+   "Full elevation: single great dome and four very tall minarets (2015)"
+  ],
+  [
+   3,
+   "front",
+   "Front view of dome and minarets"
+  ],
+  [
+   10,
+   "side",
+   "Side elevation with windows"
+  ],
+  [
+   13,
+   "2026",
+   "2026 elevation (CC BY-SA)"
+  ]
+ ],
+ "imam-mosque-isfahan": [
+  [
+   4,
+   "primary",
+   "Entrance portal from Naqsh-e Jahan square with twin minarets (2015)"
+  ],
+  [
+   10,
+   "courtyard",
+   "Courtyard: main iwan, turquoise dome, side iwans (2014)"
+  ],
+  [
+   7,
+   "iwan-dome",
+   "Main iwan with minarets and dome (scaffold) (2014)"
+  ],
+  [
+   5,
+   "iwan-2017",
+   "Side iwan (2017)"
+  ]
+ ],
+ "sheikh-lotfollah": [
+  [
+   0,
+   "primary",
+   "Front elevation from the square: cream tile dome, portal, arcade"
+  ],
+  [
+   11,
+   "front-2008",
+   "Front elevation (2008)"
+  ],
+  [
+   1,
+   "dome",
+   "Dome tile detail"
+  ],
+  [
+   7,
+   "dome-3q",
+   "Dome 3/4 view (2007)"
+  ]
+ ],
+ "djenne": [
+  [
+   1,
+   "primary",
+   "East facade: three tower minarets with ostrich-egg finials, toron beams, buttresses (2009)"
+  ],
+  [
+   10,
+   "facade-2005",
+   "Facade towers (2005)"
+  ],
+  [
+   14,
+   "entrance",
+   "Entrance stair and buttresses (2005)"
+  ],
+  [
+   7,
+   "historic-1909",
+   "1909 view (public domain) for proportions"
+  ]
+ ],
+ "badshahi": [
+  [
+   6,
+   "primary",
+   "Prayer hall: red sandstone facade, three white marble domes, corner minarets (2024)"
+  ],
+  [
+   12,
+   "three-quarter",
+   "3/4 view of prayer hall (2006)"
+  ],
+  [
+   9,
+   "elevated",
+   "Elevated view from Lahore Fort over courtyard and minarets (2014)"
+  ],
+  [
+   3,
+   "gateway",
+   "Gateway (2024)"
+  ]
+ ],
+ "jama-masjid-delhi": [
+  [
+   7,
+   "primary",
+   "inner courtyard elevated + gate"
+  ],
+  [
+   12,
+   "detail",
+   "domes"
+  ],
+  [
+   8,
+   "detail",
+   "domes+minaret"
+  ],
+  [
+   13,
+   "context",
+   "night facade"
+  ]
+ ],
+ "bibi-khanym": [
+  [
+   2,
+   "primary",
+   "2023 overall"
+  ],
+  [
+   3,
+   "detail",
+   "portal"
+  ],
+  [
+   6,
+   "detail",
+   "dome"
+  ],
+  [
+   12,
+   "context",
+   "wide"
+  ]
+ ],
+ "xian-great-mosque": [
+  [
+   1,
+   "primary",
+   "minaret pavilion"
+  ],
+  [
+   0,
+   "context",
+   "courtyard"
+  ],
+  [
+   9,
+   "detail",
+   "gate"
+  ],
+  [
+   14,
+   "detail",
+   "pailou"
+  ]
+ ],
+ "muhammad-ali": [
+  [
+   6,
+   "primary",
+   "citadel view"
+  ],
+  [
+   11,
+   "detail",
+   ""
+  ],
+  [
+   1,
+   "detail",
+   ""
+  ]
+ ],
+ "sultan-hassan": [
+  [
+   9,
+   "primary",
+   "2026 PD north facade, minarets+dome"
+  ],
+  [
+   7,
+   "detail",
+   "minaret+dome"
+  ],
+  [
+   3,
+   "context",
+   "facade"
+  ],
+  [
+   13,
+   "context",
+   "wide"
+  ]
+ ],
+ "hassan-ii": [
+  [
+   14,
+   "primary",
+   "GAP: distant minaret only (CC BY-SA 3)"
+  ],
+  [
+   8,
+   "context",
+   "sea view"
+  ],
+  [
+   5,
+   "context",
+   "2024 CC BY 4.0 shore"
+  ]
+ ],
+ "sheikh-zayed": [
+  [
+   0,
+   "context",
+   "GAP: reflection only"
+  ]
+ ],
+ "faisal-mosque": [
+  [
+   3,
+   "primary",
+   "2021 aerial"
+  ],
+  [
+   13,
+   "context",
+   "4 minarets profile"
+  ],
+  [
+   14,
+   "detail",
+   "base+minaret"
+  ],
+  [
+   8,
+   "detail",
+   "minaret"
+  ]
+ ]
+}
