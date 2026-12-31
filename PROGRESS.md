@@ -18,7 +18,7 @@
 ## Blockers
 1. **No browser control:** this agent has no control of the Mac Chrome browser, so it cannot log in to Meshy or the marketplaces, generate models, or upload. Options: run me in an environment with browser/computer use, or provide a Meshy API key (Meshy has a REST API) so generation can be scripted.
 2. **Marketplace accounts:** each store needs your login, and some need seller/payout setup and captchas.
-3. **Reference images:** curation still to do (pick specific CC-licensed photos per view).
+3. **Reference images:** `research/reference-images-batch1.json` holds high-resolution, openly licensed Wikimedia Commons photos for Masjid al-Haram, Masjid an-Nabawi, Quba, Umayyad, Ibn Tulun and Samarra. Al-Aqsa, Dome of the Rock, Kairouan and Córdoba came back empty (Commons appears to be throttling the sandbox); retry needed. Views still need to be picked per model.
 4. **Price confirmation:** see research/pricing.md (recommend $4.99 standard).
 
 ## Next
