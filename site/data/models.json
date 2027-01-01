@@ -1631,16 +1631,18 @@
   "date": null,
   "summary": "Wall plaque with Eid Mubarak in Arabic calligraphy",
   "poster": "models/zeena-eid-sign/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/art/eid-mubarak-arched-arabic-calligraphy-wall-sign"
+  },
   "preview": "models/zeena-eid-sign/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "160 × 90 × 5 mm, fits 180 mm beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1658,7 +1660,9 @@
      "regions": "background plate"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/art/eid-mubarak-arched-arabic-calligraphy-wall-sign"
+   }
   }
  },
  {
@@ -1669,16 +1673,18 @@
   "date": null,
   "summary": "Hanging garland pennants",
   "poster": "models/zeena-bunting/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/art/ramadan-and-eid-bunting-four-patterned-pennants"
+  },
   "preview": "models/zeena-bunting/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "Two plates of two pennants, 146 × 90 mm each; each pennant 70 × 90 × 2.5 mm.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1696,7 +1702,9 @@
      "regions": "raised motifs"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/art/ramadan-and-eid-bunting-four-patterned-pennants"
+   }
   }
  },
  {
@@ -1707,16 +1715,18 @@
   "date": null,
   "summary": "30-day advent-style calendar",
   "poster": "models/zeena-countdown/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/ramadan-countdown-mosque-board-with-crescent-peg"
+  },
   "preview": "models/zeena-countdown/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "Board and peg print together on one plate, 168 × 146 mm (fits 180 mm beds).",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1734,7 +1744,9 @@
      "regions": "raised lettering, numbers and motifs above the colour-change height"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/ramadan-countdown-mosque-board-with-crescent-peg"
+   }
   }
  },
  {
