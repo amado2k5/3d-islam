@@ -38,7 +38,7 @@ One plate on a 170 mm bed (fits any 180 × 180 mm printer). Print each plate onc
 
 ## Multicolour edition (in preparation)
 Per-part colour files are in the multicolour/ folder: one STL per colour with a shared origin, plus a colour 3MF per part. They rebuild each part exactly, so fits do not change. Load a part's colour STLs together as one multi-part object (or open its 3MF) and assign the filaments below. Where only horizontal colour changes are used, a single-nozzle printer can follow the listed Z heights with a filament-change pause (check the layer in the slicer preview first).
-| Part | Colours |
+| File | Colours |
 |---|---|
 | cyl | start PLA Silk Gold; change to PLA Translucent Red at Z = 3.8 mm; change to PLA Silk Gold at Z = 31.6 mm (or AMS/MMU) |
 | hex | start PLA Silk Gold; change to PLA Translucent Red at Z = 4.8 mm; change to PLA Silk Gold at Z = 28.8 mm (or AMS/MMU) |

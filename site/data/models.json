@@ -133,7 +133,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/al-masjid-an-nabawi-green-dome-and-ten-minarets"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "al-aqsa-qibli",
@@ -182,7 +185,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/al-aqsa-qibli-mosque-jerusalem-seven-arch-portico"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "dome-of-the-rock",
@@ -238,7 +244,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/dome-of-the-rock-jerusalem-architectural-miniature"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "quba-mosque",
@@ -287,7 +296,12 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/quba-mosque-madinah-56-domes-and-four-minarets"
    }
-  }
+  },
+  "print_guide": [
+   "3 colours without AMS (main file): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 16 (Z 3.2 mm) and layer 291 (Z 58.2 mm).",
+   "3 colours without AMS (large file): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 19 (Z 3.8 mm) and layer 359 (Z 71.8 mm). One layer mixes the two colours at each change.",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "great-mosque-kairouan",
@@ -329,7 +343,12 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/great-mosque-of-kairouan-tunisia-courtyard-miniature"
    }
-  }
+  },
+  "print_guide": [
+   "2 colours without AMS (main file): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 16 (Z 3.2 mm). One layer mixes the two colours at each change.",
+   "2 colours without AMS (large file): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 20 (Z 4 mm).",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "umayyad-mosque",
@@ -378,7 +397,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/umayyad-mosque-of-damascus-courtyard-and-three-minarets"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "ibn-tulun",
@@ -420,7 +442,12 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/mosque-of-ibn-tulun-cairo-spiral-minaret-and-courtyard"
    }
-  }
+  },
+  "print_guide": [
+   "2 colours without AMS (main file): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 15 (Z 3 mm). One layer mixes the two colours at each change.",
+   "2 colours without AMS (large file): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 19 (Z 3.8 mm). One layer mixes the two colours at each change.",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "great-mosque-samarra",
@@ -462,7 +489,12 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/great-mosque-of-samarra-malwiya-spiral-minaret"
    }
-  }
+  },
+  "print_guide": [
+   "2 colours without AMS (main file): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 16 (Z 3.2 mm).",
+   "2 colours without AMS (large file): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 19 (Z 3.8 mm). One layer mixes the two colours at each change.",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "cordoba",
@@ -511,7 +543,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/mosque-cathedral-of-cordoba-courtyard-and-bell-tower"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "al-azhar",
@@ -560,7 +595,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/al-azhar-mosque-cairo-courtyard-and-five-minarets"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "al-qarawiyyin",
@@ -609,7 +647,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/al-qarawiyyin-mosque-fez-courtyard-and-saadian-pavilions"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "hagia-sophia",
@@ -658,7 +699,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/hagia-sophia-grand-mosque-istanbul-dome-and-four-minarets"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "suleymaniye",
@@ -707,7 +751,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/suleymaniye-mosque-istanbul-courtyard-and-ten-balconies"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "blue-mosque",
@@ -756,7 +803,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/blue-mosque-sultan-ahmed-mosque-in-istanbul"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "selimiye",
@@ -805,7 +855,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/selimiye-mosque-edirne-dome-and-four-minarets"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "imam-mosque-isfahan",
@@ -854,7 +907,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/shah-mosque-of-isfahan-turquoise-dome-and-four-iwans"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "sheikh-lotfollah",
@@ -910,7 +966,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/sheikh-lotfollah-mosque-isfahan-cream-dome-and-tiled-portal"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "djenne",
@@ -952,7 +1011,12 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/great-mosque-of-djenne-mali-earthen-architecture"
    }
-  }
+  },
+  "print_guide": [
+   "2 colours without AMS (main file): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 16 (Z 3.2 mm).",
+   "2 colours without AMS (large file): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 19 (Z 3.8 mm). One layer mixes the two colours at each change.",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "badshahi",
@@ -1001,7 +1065,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/badshahi-mosque-lahore-courtyard-and-marble-domes"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "jama-masjid-delhi",
@@ -1050,7 +1117,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/jama-masjid-of-delhi-mughal-courtyard-and-three-domes"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "bibi-khanym",
@@ -1099,7 +1169,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/bibi-khanym-mosque-samarkand-courtyard-and-turquoise-dome"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "xian-great-mosque",
@@ -1148,7 +1221,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/great-mosque-of-xi-an-four-courtyards-and-minaret-pavilion"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "muhammad-ali",
@@ -1197,7 +1273,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/mosque-of-muhammad-ali-cairo-citadel-and-twin-minarets"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "sultan-hassan",
@@ -1246,7 +1325,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/mosque-madrasa-of-sultan-hassan-cairo-four-iwan-courtyard"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "hassan-ii",
@@ -1282,7 +1364,8 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "fit": null
  },
  {
   "id": "sheikh-zayed",
@@ -1318,7 +1401,8 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "fit": null
  },
  {
   "id": "faisal-mosque",
@@ -1354,7 +1438,8 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "fit": null
  },
  {
   "id": "istiqlal",
@@ -1390,7 +1475,8 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "fit": null
  },
  {
   "id": "al-nuri-mosul",
@@ -1439,7 +1525,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/great-mosque-of-al-nuri-mosul-and-al-hadba-minaret"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "fanoos-classic",
@@ -1488,7 +1577,11 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/home/classic-egyptian-fanoos-ramadan-led-lantern-with-removable-lid"
    }
-  }
+  },
+  "print_guide": [
+   "Print 2 plates: plate 1: body; plate 2: lid.",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
+  ]
  },
  {
   "id": "fanoos-moroccan",
@@ -1537,7 +1630,11 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/home/moroccan-pierced-fanoos-octagonal-ramadan-led-lantern"
    }
-  }
+  },
+  "print_guide": [
+   "Print 2 plates: plate 1: lid; plate 2: body.",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
+  ]
  },
  {
   "id": "fanoos-mini-set",
@@ -1579,7 +1676,11 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/art/mini-fanoos-four-ramadan-lantern-ornaments"
    }
-  }
+  },
+  "print_guide": [
+   "All parts (hex, octa, onion, cyl) print together on one plate.",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
+  ]
  },
  {
   "id": "zeena-crescent-star",
@@ -1621,7 +1722,12 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/home/ramadan-kareem-standing-crescent-and-eight-point-star"
    }
-  }
+  },
+  "print_guide": [
+   "2 colours without AMS (main file): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 35 (Z 7 mm).",
+   "2 colours without AMS (large file): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 46 (Z 9.2 mm). One layer mixes the two colours at each change.",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "zeena-eid-sign",
@@ -1663,7 +1769,11 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/art/eid-mubarak-arched-arabic-calligraphy-wall-sign"
    }
-  }
+  },
+  "print_guide": [
+   "2 colours without AMS (model): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 16 (Z 3.2 mm).",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
+  ]
  },
  {
   "id": "zeena-bunting",
@@ -1705,7 +1815,12 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/art/ramadan-and-eid-bunting-four-patterned-pennants"
    }
-  }
+  },
+  "print_guide": [
+   "Print 2 plates: plate 1: crescent and star pennants; plate 2: lantern and mosque pennants.",
+   "2 colours without AMS (model): slice at 0.2 mm layers with a 0.3 mm first layer and add a filament change at layer 13 (Z 2.7 mm).",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
+  ]
  },
  {
   "id": "zeena-countdown",
@@ -1747,7 +1862,12 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/home/ramadan-countdown-mosque-board-with-crescent-peg"
    }
-  }
+  },
+  "print_guide": [
+   "All parts (board, peg) print together on one plate.",
+   "2 colours without AMS (each plate): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 21 (Z 4.2 mm).",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
+  ]
  },
  {
   "id": "arabesque-girih-tile",
@@ -1789,7 +1909,11 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/art/girih-star-tiles-five-interlocking-geometric-patterns"
    }
-  }
+  },
+  "print_guide": [
+   "2 colours without AMS (model): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 21 (Z 4.2 mm).",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
+  ]
  },
  {
   "id": "arabesque-alhambra-panel",
@@ -1831,7 +1955,12 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/art/alhambra-arabesque-interlaced-star-and-cross-wall-panel"
    }
-  }
+  },
+  "print_guide": [
+   "2 colours without AMS (main file): slice at 0.2 mm layers with a 0.25 mm first layer and add a filament change at layer 22 (Z 4.45 mm).",
+   "2 colours without AMS (large file): slice at 0.2 mm layers with a 0.25 mm first layer and add a filament change at layer 27 (Z 5.45 mm).",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "arabesque-rosette-lamp",
@@ -1873,7 +2002,11 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/home/eight-point-star-rosette-led-lantern-shade"
    }
-  }
+  },
+  "print_guide": [
+   "3 colours without AMS (model): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 26 (Z 5.2 mm) and layer 626 (Z 125.2 mm).",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
+  ]
  },
  {
   "id": "arabesque-mashrabiya",
@@ -1915,7 +2048,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/art/mashrabiya-eight-point-star-lattice-wall-panel"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "tray-dates",
@@ -1957,7 +2093,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/home/ramadan-dates-tray-eight-compartments-and-star-well"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "tray-moroccan",
@@ -1999,7 +2138,12 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/home/moroccan-round-tray-engraved-eight-point-star"
    }
-  }
+  },
+  "print_guide": [
+   "2 colours without AMS (main file): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 24 (Z 4.8 mm).",
+   "2 colours without AMS (large file): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 29 (Z 5.8 mm). One layer mixes the two colours at each change.",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "tray-crescent",
@@ -2041,7 +2185,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/home/crescent-moon-tray-raised-eight-point-star"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "inv-astrolabe",
@@ -2093,7 +2240,11 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "print_guide": [
+   "Print 3 plates: plate 1: mater; plate 2: plate; plate 3: rete, alidade, pin.",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
+  ]
  },
  {
   "id": "inv-jazari-elephant",
@@ -2138,7 +2289,10 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "inv-armillary",
@@ -2176,7 +2330,10 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "inv-celestial-globe",
@@ -2214,7 +2371,10 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "inv-qibla-compass",
@@ -2259,7 +2419,11 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "print_guide": [
+   "Print 2 plates: plate 1: bezel; plate 2: dial.",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
+  ]
  },
  {
   "id": "inv-jazari-pump",
@@ -2297,7 +2461,11 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "print_guide": [
+   "All parts (base, wheel, pin, rod-a, rod-b) print together on one plate.",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
+  ]
  },
  {
   "id": "inv-ibn-firnas",
@@ -2342,7 +2510,11 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "print_guide": [
+   "All parts (glider, stand) print together on one plate.",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
+  ]
  },
  {
   "id": "req-kaaba",
@@ -2391,7 +2563,10 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/kaaba-with-kiswah-three-color-makkah-miniature"
    }
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "req-green-dome",
@@ -2447,7 +2622,12 @@
    "listings": {
     "cults3d": "https://cults3d.com/en/3d-model/architecture/green-dome-of-al-masjid-an-nabawi-madinah-miniature"
    }
-  }
+  },
+  "print_guide": [
+   "4 colours without AMS (model): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 21 (Z 4.2 mm), layer 219 (Z 43.8 mm) and layer 472 (Z 94.4 mm).",
+   "4 colours without AMS (large file): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 29 (Z 5.8 mm), layer 306 (Z 61.2 mm) and layer 660 (Z 132 mm). One layer mixes the two colours at each change.",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
+  ]
  },
  {
   "id": "req-ayat-kursi",
@@ -2483,7 +2663,8 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "fit": null
  },
  {
   "id": "req-allah-muhammad",
@@ -2521,7 +2702,12 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "print_guide": [
+   "Print 2 plates: plate 1: allah; plate 2: muhammad.",
+   "2 colours without AMS (model): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 16 (Z 3.2 mm).",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
+  ]
  },
  {
   "id": "req-4-quls",
@@ -2557,7 +2743,8 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "fit": null
  },
  {
   "id": "req-quran-stand",
@@ -2595,7 +2782,11 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "print_guide": [
+   "Print 2 plates: plate 1: board-a; plate 2: board-b.",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
+  ]
  },
  {
   "id": "req-tasbih",
@@ -2633,7 +2824,10 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "print_guide": [
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
+  ]
  },
  {
   "id": "req-mosque-shadow",
@@ -2671,7 +2865,11 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "print_guide": [
+   "3 colours without AMS (model): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 21 (Z 4.2 mm) and layer 606 (Z 121.2 mm).",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
+  ]
  },
  {
   "id": "req-prayer-mat-keychain",
@@ -2709,6 +2907,11 @@
     }
    ],
    "listings": {}
-  }
+  },
+  "print_guide": [
+   "All parts (mat, crescent, star, lantern) print together on one plate.",
+   "2 colours without AMS (each plate): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 16 (Z 3.2 mm).",
+   "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
+  ]
  }
 ]

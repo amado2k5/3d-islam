@@ -42,8 +42,9 @@ def latest_results(i):
 KITS_P = os.path.join(ROOT, "research/listings/multicolor-kits.json")
 KITS = json.load(open(KITS_P)) if os.path.exists(KITS_P) else {}
 
-def colour_steps(rules):
+def colour_steps(rules, scale=1.0):
     """Describe one part's colour plan; single-nozzle printers can follow it when every split is horizontal."""
+    rules = [dict(r, z_mm=round(r["z_mm"] * scale, 2)) if "z_mm" in r else r for r in rules]
     below = sorted((r for r in rules if r["kind"] == "below"), key=lambda r: r["z_mm"])
     above = sorted((r for r in rules if r["kind"] == "above"), key=lambda r: r["z_mm"])
     rest = [r for r in rules if r["kind"] == "rest"]
@@ -69,6 +70,8 @@ for m in models:
     res = latest_results(i)
     pieces = rep.get("pieces") if isinstance(rep.get("pieces"), dict) else None
     inputs = [f"{i}-{p}.stl" for p in pieces] if pieces else [f"{i}.stl"]
+    extra = rep.get("extra_plates", [])          # further plates of a single-file set (e.g. bunting plate 2)
+    inputs += [f"{i}-{p}.stl" for p in extra]
     missing = [f for f in inputs if f not in res]
     failing = [f for f in inputs if f in res and res[f][0]["verdict"] != "PASS"]
     if missing or failing:
@@ -80,7 +83,8 @@ for m in models:
     multicolour = (not pieces) and len(colours) > 1
     for f in inputs:
         r, vdir = res[f]
-        piece = f[len(i) + 1:-4] if pieces else ""
+        piece = f[len(i) + 1:-4] if (pieces or f != f"{i}.stl") else ""
+        stem = f"{i}-{piece}" if piece else i
         for size, rr in r["results"].items():
             stl = os.path.join(vdir, f"{i}-{size}.stl")
             name = f"{i}-{piece + '-' if piece else ''}{size}.stl"
@@ -90,17 +94,22 @@ for m in models:
             dims.append((piece or "model", SIZE_LABEL.get(size, size), mm(e)))
             checks.append((piece or "model", SIZE_LABEL.get(size, size), wt.get("pct_below_min", 0), wt.get("p01_mm"), r["repaired_topology"]["watertight"], r["repaired_topology"]["components"]))
             if multicolour:
-                s = rr["scale"]; sc = trimesh.Scene(); base = trimesh.load(os.path.join(gen, f"{i}.stl"))
+                s = rr["scale"]; sc = trimesh.Scene(); base = trimesh.load(os.path.join(gen, f"{stem}.stl"))
                 off = None
                 for cname, rgba in colours.items():
-                    cm = trimesh.load(os.path.join(gen, f"{i}-{cname}.stl")); cm.apply_scale(s)
+                    cm = trimesh.load(os.path.join(gen, f"{stem}-{cname}.stl")); cm.apply_scale(s)
                     if off is None:
                         b = base.copy(); b.apply_scale(s); off = -b.bounds[0] * [1, 1, 1]; off[:2] -= b.extents[:2] / 2 * 0
                     cm.apply_translation(off)
-                    cn = f"{i}-{size}-colour-{cname}.stl"; cm.export(os.path.join(pkg, cn)); files.append(cn)
+                    cn = f"{stem}-{size}-colour-{cname}.stl"; cm.export(os.path.join(pkg, cn)); files.append(cn)
                     cm.visual = trimesh.visual.ColorVisuals(cm, face_colors=rgba); sc.add_geometry(cm, node_name=cname, geom_name=cname)
-                c3 = f"{i}-{size}-colour.3mf"; sc.export(os.path.join(pkg, c3)); files.append(c3)
+                c3 = f"{stem}-{size}-colour.3mf"; sc.export(os.path.join(pkg, c3)); files.append(c3)
     plan_rows = []   # (plate label, file, [piece names])
+    if extra:
+        labels = rep.get("plate_labels", {})
+        for n, p in enumerate([""] + extra, 1):
+            fn = next(x for x in files if x.startswith(f"{i}-{p + '-' if p else ''}") and not re.search(r"colour|plated", x[len(i):]) or (p and x.startswith(f"{i}-{p}-") and "colour" not in x))
+            plan_rows.append((f"Plate {n}", fn, [labels.get(p or "plate1", f"plate {n}")]))
     piece_files = [(f[len(i) + 1:].rsplit("-", 1)[0], f) for f in files] if pieces else []
     if pieces and rep.get("plate_fits_170"):
         shutil.copy(os.path.join(gen, f"{i}.stl"), os.path.join(pkg, f"{i}-all-parts-plate.stl")); files.append(f"{i}-all-parts-plate.stl")
@@ -123,11 +132,28 @@ for m in models:
             else:
                 name = dict(piece_files)[pl[0][0]]
             plan_rows.append((f"Plate {n}", name, [pn for pn, _ in pl]))
-    kit = KITS.get(i)
+    kit = KITS.get(i); kit_scales = {}
     if kit and os.path.isdir(os.path.join(PRIV, i, "mc")):
         os.makedirs(os.path.join(pkg, "multicolour"))
-        for f in sorted(os.listdir(os.path.join(PRIV, i, "mc"))):
-            shutil.copy(os.path.join(PRIV, i, "mc", f), os.path.join(pkg, "multicolour", f)); files.append("multicolour/" + f)
+        mcd = os.path.join(PRIV, i, "mc")
+        if pieces:     # kit parts are sold at native size: the colour files match them as they are
+            for f in sorted(os.listdir(mcd)):
+                shutil.copy(os.path.join(mcd, f), os.path.join(pkg, "multicolour", f)); files.append("multicolour/" + f)
+        else:          # single-part models: the original-size colour files, plus copies scaled like the main/large files
+            for f in sorted(os.listdir(mcd)):
+                shutil.copy(os.path.join(mcd, f), os.path.join(pkg, "multicolour", f)); files.append("multicolour/" + f)
+            kit_scales["original size (multicolour edition)"] = 1.0
+            r, _ = res[f"{i}.stl"]; base = trimesh.load(os.path.join(gen, f"{i}.stl"))
+            for size, rr in r["results"].items():
+                s = rr["scale"]; b = base.copy(); b.apply_scale(s); off = -b.bounds[0]; sc = trimesh.Scene()
+                for cname in dict.fromkeys(c["colour"] for c in kit["model"]):
+                    cm = trimesh.load(os.path.join(mcd, f"{i}-colour-{cname}.stl")); cm.apply_scale(s); cm.apply_translation(off)
+                    cn = f"{i}-{size}-colour-{cname}.stl"; cm.export(os.path.join(pkg, "multicolour", cn)); files.append("multicolour/" + cn)
+                    fil = next(c["filament"] for c in kit["model"] if c["colour"] == cname)
+                    hx = next(q["color"] for q in m["multicolor"]["parts"] if q["filament"] == fil)
+                    cm.visual = trimesh.visual.ColorVisuals(cm, face_colors=[int(hx[k:k + 2], 16) for k in (1, 3, 5)] + [255]); sc.add_geometry(cm, node_name=cname, geom_name=cname)
+                c3 = f"{i}-{size}-colour.3mf"; sc.export(os.path.join(pkg, "multicolour", c3)); files.append("multicolour/" + c3)
+                kit_scales[size] = s
     note = open(note_p).read() if os.path.exists(note_p) else ""
     desc = section(note, "Description")
     prn = section(note, "Print settings")
@@ -153,8 +179,11 @@ for m in models:
     if kit:
         lines += ["", "## Multicolour edition (in preparation)",
                   "Per-part colour files are in the multicolour/ folder: one STL per colour with a shared origin, plus a colour 3MF per part. They rebuild each part exactly, so fits do not change. Load a part's colour STLs together as one multi-part object (or open its 3MF) and assign the filaments below. Where only horizontal colour changes are used, a single-nozzle printer can follow the listed Z heights with a filament-change pause (check the layer in the slicer preview first).",
-                  "| Part | Colours |", "|---|---|"]
-        lines += [f"| {p} | {colour_steps(r)} |" for p, r in kit.items()]
+                  "| File | Colours |", "|---|---|"]
+        if kit_scales:
+            lines += [f"| {SIZE_LABEL.get(sz, sz)} | {colour_steps(kit['model'], k)} |" for sz, k in kit_scales.items()]
+        else:
+            lines += [f"| {p} | {colour_steps(r)} |" for p, r in kit.items()]
         lines += ["", "The multicolour edition has passed digital checks only; it has not yet been opened in a slicer by a person or test-printed."]
     lines += ["", "## Dimensions (validated files)", "| Part | Size | Extents |", "|---|---|---|"]
     lines += [f"| {p} | {s} | {d} |" for p, s, d in dims]

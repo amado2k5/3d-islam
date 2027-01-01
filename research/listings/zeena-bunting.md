@@ -9,11 +9,11 @@ Generator: tools/generators/zeena_bunting.py. Check with tools/local_repair.py. 
 Four separate watertight pennants. 
 
 ## Description (truthful)
-Four 70 × 90 × 2.5 mm pennants with raised crescent, star, lantern and mosque motifs and two string holes each. Colour change at 2.5 mm.
+Four 70 × 90 × 2.5 mm pennants with raised crescent, star, lantern and mosque motifs and two string holes each. Two plates of two pennants; colour change where the motif starts (2.5 mm).
 Original islam.museum design (not a replica), so no third-party image rights are involved. 
 
 ## Print settings
-0.4 mm nozzle, 0.2 mm layers, flat, colour change at 2.5 mm (M600 or AMS).
+0.4 mm nozzle, 0.3 mm first layer + 0.2 mm layers, flat. Print both plates. For two colours without AMS, add a filament change (M600) at layer 13 (Z 2.7 mm); slicer-tested in PrusaSlicer 2.8.1 so the split lands exactly on a layer boundary.
 
 ## Price and marketplace notes
 Same as research/listings/masjid-al-haram.md.

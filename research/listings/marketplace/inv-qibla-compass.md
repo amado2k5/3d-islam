@@ -30,7 +30,7 @@ Glue a standard 20 mm button compass (not included) into the centre recess. Drop
 
 ## Multicolour edition (in preparation)
 Per-part colour files are in the multicolour/ folder: one STL per colour with a shared origin, plus a colour 3MF per part. They rebuild each part exactly, so fits do not change. Load a part's colour STLs together as one multi-part object (or open its 3MF) and assign the filaments below. Where only horizontal colour changes are used, a single-nozzle printer can follow the listed Z heights with a filament-change pause (check the layer in the slicer preview first).
-| Part | Colours |
+| File | Colours |
 |---|---|
 | bezel | start PLA Silk Gold; change to PLA Matte Black at Z = 3.6 mm (or AMS/MMU) |
 | dial | start PLA Matte Ivory; change to PLA Matte Black at Z = 9 mm (or AMS/MMU) |

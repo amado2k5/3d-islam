@@ -31,7 +31,7 @@ Drop the onion-dome lid onto the body (octagonal lip, 0.4 mm per side) and put a
 
 ## Multicolour edition (in preparation)
 Per-part colour files are in the multicolour/ folder: one STL per colour with a shared origin, plus a colour 3MF per part. They rebuild each part exactly, so fits do not change. Load a part's colour STLs together as one multi-part object (or open its 3MF) and assign the filaments below. Where only horizontal colour changes are used, a single-nozzle printer can follow the listed Z heights with a filament-change pause (check the layer in the slicer preview first).
-| Part | Colours |
+| File | Colours |
 |---|---|
 | body | start PLA Matte Black; change to PLA Silk Bronze at Z = 7.8 mm (or AMS/MMU) |
 | lid | start PLA Matte Black; change to PLA Silk Bronze at Z = 5.8 mm; change to PLA Silk Gold at Z = 68 mm (or AMS/MMU) |

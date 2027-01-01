@@ -70,6 +70,8 @@ function open(m) {
     a === "preview" ? (m.preview_note || "3D preview available. Printable files are being checked and are not for sale yet.") :
     "Being researched. A 3D preview will appear here once a printable model passes checks.";
   $("v-fit").textContent = m.fit || "";
+  $("v-guide").hidden = !(m.print_guide && m.print_guide.length);
+  $("v-guide-list").replaceChildren(...(m.print_guide || []).map(t => el("li", { text: t })));
   const mv = $("mv"), none = $("no-model");
   if (m.preview) {
     mv.hidden = false; none.hidden = true;

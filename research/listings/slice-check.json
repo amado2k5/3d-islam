@@ -1,0 +1,1755 @@
+{
+ "al-aqsa-qibli": {
+  "files": [
+   {
+    "file": "al-aqsa-qibli-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 307,
+    "time": "10h 34m 17s",
+    "max_z": 61.4
+   },
+   {
+    "file": "al-aqsa-qibli-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 380,
+    "time": "17h 33m 45s",
+    "max_z": 76.0
+   }
+  ]
+ },
+ "al-azhar": {
+  "files": [
+   {
+    "file": "al-azhar-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 263,
+    "time": "9h 9m 52s",
+    "max_z": 52.6
+   },
+   {
+    "file": "al-azhar-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 326,
+    "time": "14h 44m 55s",
+    "max_z": 65.2
+   }
+  ]
+ },
+ "al-nuri-mosul": {
+  "files": [
+   {
+    "file": "al-nuri-mosul-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 533,
+    "time": "9h 16m 29s",
+    "max_z": 106.6
+   },
+   {
+    "file": "al-nuri-mosul-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 657,
+    "time": "14h 16m 40s",
+    "max_z": 131.4
+   }
+  ]
+ },
+ "al-qarawiyyin": {
+  "files": [
+   {
+    "file": "al-qarawiyyin-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 271,
+    "time": "9h 6m 58s",
+    "max_z": 54.2
+   },
+   {
+    "file": "al-qarawiyyin-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 335,
+    "time": "14h 47m 48s",
+    "max_z": 67.0
+   }
+  ]
+ },
+ "arabesque-alhambra-panel": {
+  "files": [
+   {
+    "file": "arabesque-alhambra-panel-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 42,
+    "time": "10h 7m 20s",
+    "max_z": 8.4,
+    "colour_changes": [
+     {
+      "split_mm": 4.25,
+      "on_layer_top_at_0.2": false,
+      "first_new_colour_layer": 22,
+      "layer_top_mm": 4.4
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.25,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       22,
+       4.45
+      ]
+     ],
+     "time": "9h 58m 33s"
+    }
+   },
+   {
+    "file": "arabesque-alhambra-panel-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 53,
+    "time": "17h 12m 21s",
+    "max_z": 10.6,
+    "colour_changes": [
+     {
+      "split_mm": 5.25,
+      "on_layer_top_at_0.2": false,
+      "first_new_colour_layer": 27,
+      "layer_top_mm": 5.4
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.25,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       27,
+       5.45
+      ]
+     ],
+     "time": "16h 43m 23s"
+    }
+   }
+  ]
+ },
+ "arabesque-girih-tile": {
+  "files": [
+   {
+    "file": "arabesque-girih-tile-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 26,
+    "time": "5h 11m 17s",
+    "max_z": 5.2,
+    "colour_changes": [
+     {
+      "split_mm": 4.0,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 21,
+      "layer_top_mm": 4.2
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       21,
+       4.2
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "arabesque-mashrabiya": {
+  "files": [
+   {
+    "file": "arabesque-mashrabiya-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 32,
+    "time": "8h 42m 47s",
+    "max_z": 6.4
+   },
+   {
+    "file": "arabesque-mashrabiya-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 39,
+    "time": "13h 23m 13s",
+    "max_z": 7.8
+   }
+  ]
+ },
+ "arabesque-rosette-lamp": {
+  "files": [
+   {
+    "file": "arabesque-rosette-lamp-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 650,
+    "time": "9h 22m 51s",
+    "max_z": 130.0,
+    "colour_changes": [
+     {
+      "split_mm": 5.0,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 26,
+      "layer_top_mm": 5.2
+     },
+     {
+      "split_mm": 125.0,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 626,
+      "layer_top_mm": 125.2
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       26,
+       5.2
+      ],
+      [
+       626,
+       125.2
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "badshahi": {
+  "files": [
+   {
+    "file": "badshahi-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 272,
+    "time": "8h 50m 10s",
+    "max_z": 54.4
+   },
+   {
+    "file": "badshahi-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 337,
+    "time": "14h 4m 1s",
+    "max_z": 67.4
+   }
+  ]
+ },
+ "bibi-khanym": {
+  "files": [
+   {
+    "file": "bibi-khanym-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 407,
+    "time": "10h 48m 33s",
+    "max_z": 81.4
+   },
+   {
+    "file": "bibi-khanym-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 503,
+    "time": "17h 27m 57s",
+    "max_z": 100.6
+   }
+  ]
+ },
+ "blue-mosque": {
+  "files": [
+   {
+    "file": "blue-mosque-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 431,
+    "time": "9h 20m 11s",
+    "max_z": 86.2
+   },
+   {
+    "file": "blue-mosque-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 533,
+    "time": "15h 16m 58s",
+    "max_z": 106.6
+   }
+  ]
+ },
+ "cordoba": {
+  "files": [
+   {
+    "file": "cordoba-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 265,
+    "time": "9h 18m 31s",
+    "max_z": 53.0
+   },
+   {
+    "file": "cordoba-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 328,
+    "time": "14h 42m 59s",
+    "max_z": 65.6
+   }
+  ]
+ },
+ "djenne": {
+  "files": [
+   {
+    "file": "djenne-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 292,
+    "time": "11h 10m 38s",
+    "max_z": 58.4,
+    "colour_changes": [
+     {
+      "split_mm": 3.0,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 16,
+      "layer_top_mm": 3.2
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       16,
+       3.2
+      ]
+     ]
+    }
+   },
+   {
+    "file": "djenne-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 360,
+    "time": "18h 10m 56s",
+    "max_z": 72.0,
+    "colour_changes": [
+     {
+      "split_mm": 3.706,
+      "on_layer_top_at_0.2": false,
+      "first_new_colour_layer": 19,
+      "layer_top_mm": 3.8
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": false,
+     "change_layers": [
+      [
+       19,
+       3.8
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "dome-of-the-rock": {
+  "files": [
+   {
+    "file": "dome-of-the-rock-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 586,
+    "time": "17h 20m 46s",
+    "max_z": 117.2
+   },
+   {
+    "file": "dome-of-the-rock-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 724,
+    "time": "1d 4h 58m 29s",
+    "max_z": 144.8
+   }
+  ]
+ },
+ "fanoos-classic": {
+  "files": [
+   {
+    "file": "fanoos-classic-body-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 547,
+    "time": "7h 33m 44s",
+    "max_z": 109.4
+   },
+   {
+    "file": "fanoos-classic-lid-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 380,
+    "time": "3h 1m 45s",
+    "max_z": 76.0
+   }
+  ],
+  "kit_colour_changes": {
+   "body": [
+    {
+     "split_mm": 13.6,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 69,
+     "layer_top_mm": 13.8
+    },
+    {
+     "split_mm": 105.4,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 528,
+     "layer_top_mm": 105.6
+    }
+   ],
+   "lid": [
+    {
+     "split_mm": 46.0,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 231,
+     "layer_top_mm": 46.2
+    }
+   ]
+  }
+ },
+ "fanoos-mini-set": {
+  "files": [
+   {
+    "file": "fanoos-mini-set-all-parts-plate.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 260,
+    "time": "2h 4m 53s",
+    "max_z": 52.0
+   }
+  ],
+  "kit_colour_changes": {
+   "cyl": [
+    {
+     "split_mm": 3.8,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 20,
+     "layer_top_mm": 4.0
+    },
+    {
+     "split_mm": 31.6,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 159,
+     "layer_top_mm": 31.8
+    }
+   ],
+   "hex": [
+    {
+     "split_mm": 4.8,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 25,
+     "layer_top_mm": 5.0
+    },
+    {
+     "split_mm": 28.8,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 145,
+     "layer_top_mm": 29.0
+    }
+   ],
+   "octa": [
+    {
+     "split_mm": 3.8,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 20,
+     "layer_top_mm": 4.0
+    },
+    {
+     "split_mm": 29.6,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 149,
+     "layer_top_mm": 29.8
+    }
+   ],
+   "onion": [
+    {
+     "split_mm": 3.8,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 20,
+     "layer_top_mm": 4.0
+    },
+    {
+     "split_mm": 25.6,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 129,
+     "layer_top_mm": 25.8
+    }
+   ]
+  }
+ },
+ "fanoos-moroccan": {
+  "files": [
+   {
+    "file": "fanoos-moroccan-lid-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 420,
+    "time": "5h 37m 27s",
+    "max_z": 84.0
+   },
+   {
+    "file": "fanoos-moroccan-body-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 559,
+    "time": "9h 31m 24s",
+    "max_z": 111.8
+   }
+  ],
+  "kit_colour_changes": {
+   "body": [
+    {
+     "split_mm": 7.8,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 40,
+     "layer_top_mm": 8.0
+    }
+   ],
+   "lid": [
+    {
+     "split_mm": 5.8,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 30,
+     "layer_top_mm": 6.0
+    },
+    {
+     "split_mm": 68.0,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 341,
+     "layer_top_mm": 68.2
+    }
+   ]
+  }
+ },
+ "great-mosque-kairouan": {
+  "files": [
+   {
+    "file": "great-mosque-kairouan-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 215,
+    "time": "7h 13m 22s",
+    "max_z": 43.0,
+    "colour_changes": [
+     {
+      "split_mm": 3.072,
+      "on_layer_top_at_0.2": false,
+      "first_new_colour_layer": 16,
+      "layer_top_mm": 3.2
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": false,
+     "change_layers": [
+      [
+       16,
+       3.2
+      ]
+     ]
+    }
+   },
+   {
+    "file": "great-mosque-kairouan-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 266,
+    "time": "11h 26m 39s",
+    "max_z": 53.2,
+    "colour_changes": [
+     {
+      "split_mm": 3.795,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 20,
+      "layer_top_mm": 4.0
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       20,
+       4.0
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "great-mosque-samarra": {
+  "files": [
+   {
+    "file": "great-mosque-samarra-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 224,
+    "time": "5h 9m 13s",
+    "max_z": 44.8,
+    "colour_changes": [
+     {
+      "split_mm": 3.0,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 16,
+      "layer_top_mm": 3.2
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       16,
+       3.2
+      ]
+     ]
+    }
+   },
+   {
+    "file": "great-mosque-samarra-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 277,
+    "time": "7h 30m 19s",
+    "max_z": 55.4,
+    "colour_changes": [
+     {
+      "split_mm": 3.706,
+      "on_layer_top_at_0.2": false,
+      "first_new_colour_layer": 19,
+      "layer_top_mm": 3.8
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": false,
+     "change_layers": [
+      [
+       19,
+       3.8
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "hagia-sophia": {
+  "files": [
+   {
+    "file": "hagia-sophia-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 501,
+    "time": "16h 38m 6s",
+    "max_z": 100.2
+   },
+   {
+    "file": "hagia-sophia-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 619,
+    "time": "1d 3h 43m 47s",
+    "max_z": 123.8
+   }
+  ]
+ },
+ "ibn-tulun": {
+  "files": [
+   {
+    "file": "ibn-tulun-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 209,
+    "time": "9h 32m 48s",
+    "max_z": 41.8,
+    "colour_changes": [
+     {
+      "split_mm": 2.985,
+      "on_layer_top_at_0.2": false,
+      "first_new_colour_layer": 15,
+      "layer_top_mm": 3.0
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": false,
+     "change_layers": [
+      [
+       15,
+       3.0
+      ]
+     ]
+    }
+   },
+   {
+    "file": "ibn-tulun-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 260,
+    "time": "15h 0m 14s",
+    "max_z": 52.0,
+    "colour_changes": [
+     {
+      "split_mm": 3.687,
+      "on_layer_top_at_0.2": false,
+      "first_new_colour_layer": 19,
+      "layer_top_mm": 3.8
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": false,
+     "change_layers": [
+      [
+       19,
+       3.8
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "imam-mosque-isfahan": {
+  "files": [
+   {
+    "file": "imam-mosque-isfahan-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 351,
+    "time": "10h 22m 36s",
+    "max_z": 70.2
+   },
+   {
+    "file": "imam-mosque-isfahan-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 434,
+    "time": "16h 45m 40s",
+    "max_z": 86.8
+   }
+  ]
+ },
+ "inv-armillary": {
+  "files": [
+   {
+    "file": "inv-armillary-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 850,
+    "time": "11h 3m 7s",
+    "max_z": 170.0
+   },
+   {
+    "file": "inv-armillary-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 1200,
+    "time": "1d 1h 20m 10s",
+    "max_z": 240.0
+   }
+  ]
+ },
+ "inv-astrolabe": {
+  "files": [
+   {
+    "file": "inv-astrolabe-mater-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 28,
+    "time": "2h 36m 33s",
+    "max_z": 5.6
+   },
+   {
+    "file": "inv-astrolabe-plate-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 13,
+    "time": "1h 35m 27s",
+    "max_z": 2.6
+   },
+   {
+    "file": "inv-astrolabe-printplate-1.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 65,
+    "time": "49m 3s",
+    "max_z": 13.0
+   }
+  ],
+  "kit_colour_changes": {
+   "plate": [
+    {
+     "split_mm": 2.0,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 11,
+     "layer_top_mm": 2.2
+    }
+   ]
+  }
+ },
+ "inv-celestial-globe": {
+  "files": [
+   {
+    "file": "inv-celestial-globe-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 849,
+    "time": "20h 53m 31s",
+    "max_z": 169.8
+   },
+   {
+    "file": "inv-celestial-globe-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 1187,
+    "time": "2d 1h 49m 2s",
+    "max_z": 237.4
+   }
+  ]
+ },
+ "inv-ibn-firnas": {
+  "files": [
+   {
+    "file": "inv-ibn-firnas-all-parts-plate.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 160,
+    "time": "1h 43m 53s",
+    "max_z": 32.0
+   }
+  ],
+  "kit_colour_changes": {
+   "glider": [
+    {
+     "split_mm": 3.0,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 16,
+     "layer_top_mm": 3.2
+    }
+   ]
+  }
+ },
+ "inv-jazari-elephant": {
+  "files": [
+   {
+    "file": "inv-jazari-elephant-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 850,
+    "time": "12h 4m 54s",
+    "max_z": 170.0
+   },
+   {
+    "file": "inv-jazari-elephant-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 1200,
+    "time": "1d 1h 54m 12s",
+    "max_z": 240.0
+   }
+  ]
+ },
+ "inv-jazari-pump": {
+  "files": [
+   {
+    "file": "inv-jazari-pump-all-parts-plate.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 200,
+    "time": "3h 48m 46s",
+    "max_z": 40.0
+   }
+  ],
+  "kit_colour_changes": {}
+ },
+ "inv-qibla-compass": {
+  "files": [
+   {
+    "file": "inv-qibla-compass-bezel-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 23,
+    "time": "47m 28s",
+    "max_z": 4.6
+   },
+   {
+    "file": "inv-qibla-compass-dial-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 49,
+    "time": "1h 48m 57s",
+    "max_z": 9.8
+   }
+  ],
+  "kit_colour_changes": {
+   "bezel": [
+    {
+     "split_mm": 3.6,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 19,
+     "layer_top_mm": 3.8
+    }
+   ],
+   "dial": [
+    {
+     "split_mm": 9.0,
+     "on_layer_top_at_0.2": true,
+     "first_new_colour_layer": 46,
+     "layer_top_mm": 9.2
+    }
+   ]
+  }
+ },
+ "jama-masjid-delhi": {
+  "files": [
+   {
+    "file": "jama-masjid-delhi-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 332,
+    "time": "10h 46m 7s",
+    "max_z": 66.4
+   },
+   {
+    "file": "jama-masjid-delhi-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 410,
+    "time": "17h 26m 19s",
+    "max_z": 82.0
+   }
+  ]
+ },
+ "masjid-al-haram": {
+  "skipped": "no private package built by tools/make_descriptions.py (owner-built files)"
+ },
+ "masjid-an-nabawi": {
+  "files": [
+   {
+    "file": "masjid-an-nabawi-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 237,
+    "time": "8h 15m 5s",
+    "max_z": 47.4
+   },
+   {
+    "file": "masjid-an-nabawi-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 293,
+    "time": "13h 24m 8s",
+    "max_z": 58.6
+   }
+  ]
+ },
+ "muhammad-ali": {
+  "files": [
+   {
+    "file": "muhammad-ali-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 640,
+    "time": "7h 29m 32s",
+    "max_z": 128.0
+   },
+   {
+    "file": "muhammad-ali-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 791,
+    "time": "12h 0m 0s",
+    "max_z": 158.2
+   }
+  ]
+ },
+ "quba-mosque": {
+  "files": [
+   {
+    "file": "quba-mosque-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 316,
+    "time": "9h 47m 9s",
+    "max_z": 63.2,
+    "colour_changes": [
+     {
+      "split_mm": 3.0,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 16,
+      "layer_top_mm": 3.2
+     },
+     {
+      "split_mm": 58.0,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 291,
+      "layer_top_mm": 58.2
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       16,
+       3.2
+      ],
+      [
+       291,
+       58.2
+      ]
+     ]
+    }
+   },
+   {
+    "file": "quba-mosque-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 391,
+    "time": "15h 59m 48s",
+    "max_z": 78.2,
+    "colour_changes": [
+     {
+      "split_mm": 3.706,
+      "on_layer_top_at_0.2": false,
+      "first_new_colour_layer": 19,
+      "layer_top_mm": 3.8
+     },
+     {
+      "split_mm": 71.647,
+      "on_layer_top_at_0.2": false,
+      "first_new_colour_layer": 359,
+      "layer_top_mm": 71.8
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": false,
+     "change_layers": [
+      [
+       19,
+       3.8
+      ],
+      [
+       359,
+       71.8
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "req-allah-muhammad": {
+  "files": [
+   {
+    "file": "req-allah-muhammad-allah-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 25,
+    "time": "2h 25m 15s",
+    "max_z": 5.0,
+    "colour_changes": [
+     {
+      "split_mm": 3.0,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 16,
+      "layer_top_mm": 3.2
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       16,
+       3.2
+      ]
+     ]
+    }
+   },
+   {
+    "file": "req-allah-muhammad-muhammad-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 25,
+    "time": "2h 24m 34s",
+    "max_z": 5.0,
+    "colour_changes": [
+     {
+      "split_mm": 3.0,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 16,
+      "layer_top_mm": 3.2
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       16,
+       3.2
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "req-green-dome": {
+  "files": [
+   {
+    "file": "req-green-dome-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 566,
+    "time": "7h 8m 31s",
+    "max_z": 113.2,
+    "colour_changes": [
+     {
+      "split_mm": 4.0,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 21,
+      "layer_top_mm": 4.2
+     },
+     {
+      "split_mm": 43.6,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 219,
+      "layer_top_mm": 43.8
+     },
+     {
+      "split_mm": 94.2,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 472,
+      "layer_top_mm": 94.4
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       21,
+       4.2
+      ],
+      [
+       219,
+       43.8
+      ],
+      [
+       472,
+       94.4
+      ]
+     ]
+    }
+   },
+   {
+    "file": "req-green-dome-large-x1.4.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 793,
+    "time": "15h 58m 9s",
+    "max_z": 158.6,
+    "colour_changes": [
+     {
+      "split_mm": 5.6,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 29,
+      "layer_top_mm": 5.8
+     },
+     {
+      "split_mm": 61.04,
+      "on_layer_top_at_0.2": false,
+      "first_new_colour_layer": 306,
+      "layer_top_mm": 61.2
+     },
+     {
+      "split_mm": 131.88,
+      "on_layer_top_at_0.2": false,
+      "first_new_colour_layer": 660,
+      "layer_top_mm": 132.0
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": false,
+     "change_layers": [
+      [
+       29,
+       5.8
+      ],
+      [
+       306,
+       61.2
+      ],
+      [
+       660,
+       132.0
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "req-kaaba": {
+  "files": [
+   {
+    "file": "req-kaaba-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 599,
+    "time": "20h 59m 30s",
+    "max_z": 119.8
+   },
+   {
+    "file": "req-kaaba-large-x1.4.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 839,
+    "time": "2d 2h 33m 44s",
+    "max_z": 167.8
+   }
+  ]
+ },
+ "req-mosque-shadow": {
+  "files": [
+   {
+    "file": "req-mosque-shadow-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 625,
+    "time": "8h 8m 0s",
+    "max_z": 125.0,
+    "colour_changes": [
+     {
+      "split_mm": 4.0,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 21,
+      "layer_top_mm": 4.2
+     },
+     {
+      "split_mm": 121.0,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 606,
+      "layer_top_mm": 121.2
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       21,
+       4.2
+      ],
+      [
+       606,
+       121.2
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "req-prayer-mat-keychain": {
+  "files": [
+   {
+    "file": "req-prayer-mat-keychain-all-parts-plate.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 20,
+    "time": "1h 8m 32s",
+    "max_z": 4.0,
+    "colour_changes": [
+     {
+      "split_mm": 3.0,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 16,
+      "layer_top_mm": 3.2
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       16,
+       3.2
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "req-quran-stand": {
+  "files": [
+   {
+    "file": "req-quran-stand-board-a-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 25,
+    "time": "4h 30m 26s",
+    "max_z": 5.0
+   },
+   {
+    "file": "req-quran-stand-board-b-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 25,
+    "time": "4h 30m 48s",
+    "max_z": 5.0
+   }
+  ],
+  "kit_colour_changes": {}
+ },
+ "req-tasbih": {
+  "files": [
+   {
+    "file": "req-tasbih-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 60,
+    "time": "2h 34m 23s",
+    "max_z": 12.0
+   }
+  ]
+ },
+ "selimiye": {
+  "files": [
+   {
+    "file": "selimiye-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 524,
+    "time": "9h 39m 49s",
+    "max_z": 104.8
+   },
+   {
+    "file": "selimiye-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 647,
+    "time": "15h 57m 29s",
+    "max_z": 129.4
+   }
+  ]
+ },
+ "sheikh-lotfollah": {
+  "files": [
+   {
+    "file": "sheikh-lotfollah-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 489,
+    "time": "14h 4m 7s",
+    "max_z": 97.8
+   },
+   {
+    "file": "sheikh-lotfollah-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 604,
+    "time": "23h 32m 4s",
+    "max_z": 120.8
+   }
+  ]
+ },
+ "suleymaniye": {
+  "files": [
+   {
+    "file": "suleymaniye-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 546,
+    "time": "9h 50m 27s",
+    "max_z": 109.2
+   },
+   {
+    "file": "suleymaniye-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 674,
+    "time": "16h 17m 56s",
+    "max_z": 134.8
+   }
+  ]
+ },
+ "sultan-hassan": {
+  "files": [
+   {
+    "file": "sultan-hassan-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 450,
+    "time": "11h 26m 15s",
+    "max_z": 90.0
+   },
+   {
+    "file": "sultan-hassan-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 556,
+    "time": "19h 4m 41s",
+    "max_z": 111.2
+   }
+  ]
+ },
+ "tray-crescent": {
+  "files": [
+   {
+    "file": "tray-crescent-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 215,
+    "time": "6h 24m 15s",
+    "max_z": 43.0
+   },
+   {
+    "file": "tray-crescent-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 265,
+    "time": "12h 1m 26s",
+    "max_z": 53.0
+   }
+  ]
+ },
+ "tray-dates": {
+  "files": [
+   {
+    "file": "tray-dates-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 174,
+    "time": "11h 57m 59s",
+    "max_z": 34.8
+   },
+   {
+    "file": "tray-dates-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 215,
+    "time": "20h 46m 54s",
+    "max_z": 43.0
+   }
+  ]
+ },
+ "tray-moroccan": {
+  "files": [
+   {
+    "file": "tray-moroccan-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 132,
+    "time": "6h 55m 33s",
+    "max_z": 26.4,
+    "colour_changes": [
+     {
+      "split_mm": 4.6,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 24,
+      "layer_top_mm": 4.8
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       24,
+       4.8
+      ]
+     ]
+    }
+   },
+   {
+    "file": "tray-moroccan-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 163,
+    "time": "11h 35m 16s",
+    "max_z": 32.6,
+    "colour_changes": [
+     {
+      "split_mm": 5.682,
+      "on_layer_top_at_0.2": false,
+      "first_new_colour_layer": 29,
+      "layer_top_mm": 5.8
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": false,
+     "change_layers": [
+      [
+       29,
+       5.8
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "umayyad-mosque": {
+  "files": [
+   {
+    "file": "umayyad-mosque-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 407,
+    "time": "8h 18m 23s",
+    "max_z": 81.4
+   },
+   {
+    "file": "umayyad-mosque-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 503,
+    "time": "13h 34m 6s",
+    "max_z": 100.6
+   }
+  ]
+ },
+ "xian-great-mosque": {
+  "files": [
+   {
+    "file": "xian-great-mosque-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 166,
+    "time": "4h 22m 53s",
+    "max_z": 33.2
+   },
+   {
+    "file": "xian-great-mosque-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 205,
+    "time": "6h 26m 36s",
+    "max_z": 41.0
+   }
+  ]
+ },
+ "zeena-bunting": {
+  "files": [
+   {
+    "file": "zeena-bunting-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 19,
+    "time": "2h 21m 45s",
+    "max_z": 3.8,
+    "colour_changes": [
+     {
+      "split_mm": 2.5,
+      "on_layer_top_at_0.2": false,
+      "first_new_colour_layer": 13,
+      "layer_top_mm": 2.6
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.3,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       13,
+       2.7
+      ]
+     ],
+     "time": "2h 13m 58s"
+    }
+   },
+   {
+    "file": "zeena-bunting-plate2-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 19,
+    "time": "2h 23m 44s",
+    "max_z": 3.8,
+    "colour_changes": [
+     {
+      "split_mm": 2.5,
+      "on_layer_top_at_0.2": false,
+      "first_new_colour_layer": 13,
+      "layer_top_mm": 2.6
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.3,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       13,
+       2.7
+      ]
+     ],
+     "time": "2h 15m 59s"
+    }
+   }
+  ]
+ },
+ "zeena-countdown": {
+  "files": [
+   {
+    "file": "zeena-countdown-all-parts-plate.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 37,
+    "time": "5h 1m 45s",
+    "max_z": 7.4,
+    "colour_changes": [
+     {
+      "split_mm": 4.0,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 21,
+      "layer_top_mm": 4.2
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       21,
+       4.2
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "zeena-crescent-star": {
+  "files": [
+   {
+    "file": "zeena-crescent-star-main-170.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 850,
+    "time": "6h 1m 37s",
+    "max_z": 170.0,
+    "colour_changes": [
+     {
+      "split_mm": 6.8,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 35,
+      "layer_top_mm": 7.0
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       35,
+       7.0
+      ]
+     ]
+    }
+   },
+   {
+    "file": "zeena-crescent-star-large-210.stl",
+    "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
+    "ok": true,
+    "layers": 1136,
+    "time": "11h 25m 6s",
+    "max_z": 227.2,
+    "colour_changes": [
+     {
+      "split_mm": 9.09,
+      "on_layer_top_at_0.2": false,
+      "first_new_colour_layer": 46,
+      "layer_top_mm": 9.2
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": false,
+     "change_layers": [
+      [
+       46,
+       9.2
+      ]
+     ]
+    }
+   }
+  ]
+ },
+ "zeena-eid-sign": {
+  "files": [
+   {
+    "file": "zeena-eid-sign-native.stl",
+    "bed": "180 × 180 × 180 mm (A1 mini class)",
+    "ok": true,
+    "layers": 25,
+    "time": "3h 33m 0s",
+    "max_z": 5.0,
+    "colour_changes": [
+     {
+      "split_mm": 3.0,
+      "on_layer_top_at_0.2": true,
+      "first_new_colour_layer": 16,
+      "layer_top_mm": 3.2
+     }
+    ],
+    "setting": {
+     "first_layer_mm": 0.2,
+     "layer_mm": 0.2,
+     "all_aligned": true,
+     "change_layers": [
+      [
+       16,
+       3.2
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}

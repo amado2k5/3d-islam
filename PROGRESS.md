@@ -120,3 +120,15 @@
   - The 16 multicolour kits also have a per-part colour plan with Z heights for filament-change pauses, where only horizontal splits are used. Inlays are marked as needing AMS/MMU.
   - The multicolour files are copied into the private package/multicolour/. The colour plans are in research/listings/multicolor-kits.json.
 - Listings, prices and multicolour links are unchanged for all 60 entries.
+
+## Batch 16: print-guidance audit with slicer tests
+- Installed PrusaSlicer 2.8.1 (CLI, outside the repo). New tools/slice_check.py slices every active model's files: main plates on a 180 mm bed, large files on a 220 × 220 × 250 mm bed. It finds stacked colour splits and checks that each falls on a layer boundary; where it doesn't, it searches for a first-layer/layer-height setting that lines up and re-slices to confirm. Results are in research/listings/SLICE-CHECK.md and slice-check.json. All 53 packaged models slice on their stated beds. Masjid al-Haram was skipped because its files were built by the owner.
+- New tools/make_print_guide.py writes slicer-tested "How to print" steps (plates, filament-change layers and Z heights) into models.json print_guide. The model dialog shows them in a "How to print (slicer-tested)" section. Cache tag 20270101e; tests added.
+- Fixed:
+  - Zeena bunting: the download had only plate 1 (2 of the 4 advertised pennants). Plate 2 is now validated and packaged with its colour files.
+  - Alhambra panel: "colour change at 4 mm" is right only at the original 160 mm size. It is 4.25 mm on the 170 mm file and 5.25 mm on the 210 mm file, and tested settings now cover those. The owner's live fit wording is kept.
+  - Crescent tray: the main and large sizes were revalidated after the star fix.
+  - Single-part multicolour kits: the original-size colour files are kept, and copies scaled to each sold size are added, with Z heights scaled to match.
+  - Bunting: the 2.5 mm colour split did not land on a layer boundary at 0.2 mm layers. A 0.3 mm first layer makes it land exactly.
+- Six large editions cannot put their colour split on a layer boundary with any common setting: Djenné, Samarra, Ibn Tulun, Quba, the green dome and the crescent-star (plus Kairouan's main file and the large Moroccan tray). Their guides say that one layer mixes the two colours.
+- Marketplace links could not be checked: the fetch tool could not reach Cults3D's public pages (url_not_accessible), and it refused the rest by policy. Links and prices are unchanged.
