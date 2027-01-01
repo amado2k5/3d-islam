@@ -3212,5 +3212,285 @@
    ]
   },
   "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "prayer-mat-roll-band",
+  "name": "Prayer mat roll band",
+  "category": "Accessories",
+  "summary": "Slide over a rolled prayer mat to stop it unrolling. Print two for a long roll.",
+  "poster": "models/prayer-mat-roll-band/poster.webp",
+  "preview": "models/prayer-mat-roll-band/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/prayer-mat-roll-band-with-contrast-stripe"
+  },
+  "price": 3.99,
+  "fit": "90.0 × 90.0 × 20.0 mm. Two colours: band plus top stripe (colour change at 17 mm). Print flat at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/prayer-mat-roll-band-with-contrast-stripe"
+   },
+   "parts": [
+    {
+     "name": "Band",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Stripe",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "qibla-card-stand",
+  "name": "Card stand (qibla or prayer-times card)",
+  "category": "Accessories",
+  "summary": "Holds a printed qibla-direction or prayer-times card upright on a desk or hotel table. The card is not included; the stand has no compass.",
+  "poster": "models/qibla-card-stand/poster.webp",
+  "preview": "models/qibla-card-stand/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/qibla-and-prayer-times-card-stand"
+  },
+  "price": 3.99,
+  "fit": "100.0 × 36.0 × 12.0 mm. Two colours: base plus slotted ridge (colour change at 4 mm). Print flat at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/qibla-and-prayer-times-card-stand"
+   },
+   "parts": [
+    {
+     "name": "Base",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Ridge",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "shoe-rack-tag",
+  "name": "Shoe rack number tag",
+  "category": "Accessories",
+  "summary": "Tag for home or masjid shoe racks: tie it on through the two holes and write a number in the frame.",
+  "poster": "models/shoe-rack-tag/poster.webp",
+  "preview": "models/shoe-rack-tag/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/shoe-rack-number-tag-with-tie-holes"
+  },
+  "price": 3.99,
+  "fit": "60.0 × 80.0 × 3.8 mm. Two colours: tag plus raised frame (colour change at 3.0 mm). Print flat at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/shoe-rack-number-tag-with-tie-holes"
+   },
+   "parts": [
+    {
+     "name": "Tag",
+     "material": "part0",
+     "color": "#e9e1cc",
+     "filament": "PLA"
+    },
+    {
+     "name": "Frame",
+     "material": "part1",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "travel-luggage-tag",
+  "name": "Travel luggage tag",
+  "category": "Accessories",
+  "summary": "One-piece tag for Hajj/Umrah or everyday luggage. Thread a strap or cord through the top slot; write your name on the flat field.",
+  "poster": "models/travel-luggage-tag/poster.webp",
+  "preview": "models/travel-luggage-tag/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/travel-luggage-tag-with-eight-point-star"
+  },
+  "price": 3.99,
+  "fit": "60.0 × 100.0 × 3.8 mm. Two colours: tag plus raised border and star (colour change at 3.0 mm). Print flat at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/travel-luggage-tag-with-eight-point-star"
+   },
+   "parts": [
+    {
+     "name": "Tag",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Trim",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "attar-bottle-rack",
+  "name": "Attar bottle rack",
+  "category": "Accessories",
+  "summary": "Desk or shelf rack for six small attar/perfume bottles. Scale X/Y slightly if your bottles are larger.",
+  "poster": "models/attar-bottle-rack/poster.webp",
+  "preview": "models/attar-bottle-rack/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/six-bottle-attar-organizer-rack"
+  },
+  "price": 3.99,
+  "fit": "112.0 × 40.0 × 14.0 mm. Two colours: block plus top band (colour change at 12 mm). Print flat at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/six-bottle-attar-organizer-rack"
+   },
+   "parts": [
+    {
+     "name": "Block",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Band",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "kufi-cap-stand",
+  "name": "Kufi cap stand",
+  "category": "Accessories",
+  "summary": "Set a kufi or prayer cap over the ring to store it without crushing the crown.",
+  "poster": "models/kufi-cap-stand/poster.webp",
+  "preview": "models/kufi-cap-stand/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/kufi-cap-display-and-storage-stand"
+  },
+  "price": 3.99,
+  "fit": "160.0 × 160.0 × 45.0 mm. Two colours: stand plus top rim (colour change at 42 mm). Print flat at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/kufi-cap-display-and-storage-stand"
+   },
+   "parts": [
+    {
+     "name": "Stand",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Rim",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "scarf-drawer-dividers",
+  "name": "Scarf drawer dividers (pair)",
+  "category": "Accessories",
+  "summary": "Two strips that slot together into a cross: rolled hijabs or scarves sit in the cells. Print more pairs for wider drawers.",
+  "poster": "models/scarf-drawer-dividers/poster.webp",
+  "preview": "models/scarf-drawer-dividers/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/interlocking-scarf-drawer-dividers"
+  },
+  "price": 3.99,
+  "fit": "160.0 × 110.0 × 2.4 mm. Two colours: one strip per colour (or print each strip separately). Print flat at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/interlocking-scarf-drawer-dividers"
+   },
+   "parts": [
+    {
+     "name": "Divider A",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Divider B",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "tasbih-hanger-plate",
+  "name": "Tasbih hanger plate",
+  "category": "Accessories",
+  "summary": "Screw to a wall (plate flat, posts pointing out) and hang tasbih loops on the posts.",
+  "poster": "models/tasbih-hanger-plate/poster.webp",
+  "preview": "models/tasbih-hanger-plate/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/three-post-tasbih-wall-hanger"
+  },
+  "price": 3.99,
+  "fit": "120.0 × 50.0 × 27.0 mm. Two colours: plate plus posts (colour change at 5 mm). Print flat at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/three-post-tasbih-wall-hanger"
+   },
+   "parts": [
+    {
+     "name": "Plate",
+     "material": "part0",
+     "color": "#e9e1cc",
+     "filament": "PLA"
+    },
+    {
+     "name": "Posts",
+     "material": "part1",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
  }
 ]
