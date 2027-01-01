@@ -3492,5 +3492,355 @@
    ]
   },
   "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "drawer-label-tabs",
+  "name": "Drawer label tabs (set of 6)",
+  "category": "Accessories",
+  "summary": "Label hijab, prayer-kit or Eid-gift drawers: write with a paint pen.",
+  "poster": "models/drawer-label-tabs/poster.webp",
+  "preview": "models/drawer-label-tabs/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/drawer-label-tabs-set-of-six"
+  },
+  "price": 3.99,
+  "fit": "122.0 × 50.0 × 2.2 mm. Needs hardware: double-sided mounting tape (not included). Print as supplied at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/drawer-label-tabs-set-of-six"
+   },
+   "parts": [
+    {
+     "name": "Tabs",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Rims",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "book-end-pair",
+  "name": "Book ends (pair)",
+  "category": "Accessories",
+  "summary": "Keeps a row of books or a mushaf shelf upright. The weight of the books on the base holds it.",
+  "poster": "models/book-end-pair/poster.webp",
+  "preview": "models/book-end-pair/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/book-ends-for-paperbacks-and-small-books"
+  },
+  "price": 3.99,
+  "fit": "165.0 × 160.0 × 35.0 mm. Uncertain fit: PLA book ends suit paperbacks and light hardbacks; a heavy row may push them. Print as supplied at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/book-ends-for-paperbacks-and-small-books"
+   },
+   "parts": [
+    {
+     "name": "End A",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "End B",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "desk-cable-organiser",
+  "name": "Desk cable organiser",
+  "category": "Accessories",
+  "summary": "Keeps charging cables at the edge of a desk or bedside table.",
+  "poster": "models/desk-cable-organiser/poster.webp",
+  "preview": "models/desk-cable-organiser/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/desk-cable-organiser-for-charging-cords"
+  },
+  "price": 3.99,
+  "fit": "90.0 × 22.0 × 18.0 mm. Needs hardware: double-sided mounting tape to fix it in place (not included). Print as supplied at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/desk-cable-organiser-for-charging-cords"
+   },
+   "parts": [
+    {
+     "name": "Block",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Cap Band",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "desk-name-plate",
+  "name": "Desk name plate",
+  "category": "Accessories",
+  "summary": "Desk or classroom name plate. Add a name with a sticker, vinyl or paint pen.",
+  "poster": "models/desk-name-plate/poster.webp",
+  "preview": "models/desk-name-plate/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/blank-desk-name-plate-with-base"
+  },
+  "price": 3.99,
+  "fit": "40.0 × 150.0 × 34.0 mm.  Print as supplied at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/blank-desk-name-plate-with-base"
+   },
+   "parts": [
+    {
+     "name": "Body",
+     "material": "part0",
+     "color": "#e9e1cc",
+     "filament": "PLA"
+    },
+    {
+     "name": "Caps",
+     "material": "part1",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "card-frame",
+  "name": "Dua and note card frame",
+  "category": "Accessories",
+  "summary": "Frame a dua, a du'a-for-leaving-home card or a reminder on a mirror, desk or fridge. Printed face-down; the first layer is the front.",
+  "poster": "models/card-frame/poster.webp",
+  "preview": "models/card-frame/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/free-standing-card-frame"
+  },
+  "price": 3.99,
+  "fit": "104.0 × 79.0 × 5.0 mm. Needs hardware: tape to hold the card and double-sided tape to mount (not included). Print as supplied at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/free-standing-card-frame"
+   },
+   "parts": [
+    {
+     "name": "Face",
+     "material": "part0",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    },
+    {
+     "name": "Frame",
+     "material": "part1",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "hair-tie-post",
+  "name": "Hair tie and scrunchie post",
+  "category": "Accessories",
+  "summary": "Vanity post for hair ties and scrunchies; the knob stops them sliding off.",
+  "poster": "models/hair-tie-post/poster.webp",
+  "preview": "models/hair-tie-post/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/hair-tie-and-scrunchie-holder-post"
+  },
+  "price": 3.99,
+  "fit": "70.0 × 70.0 × 98.4 mm.  Print as supplied at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/hair-tie-and-scrunchie-holder-post"
+   },
+   "parts": [
+    {
+     "name": "Post",
+     "material": "part0",
+     "color": "#e9e1cc",
+     "filament": "PLA"
+    },
+    {
+     "name": "Knob",
+     "material": "part1",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "scarf-slide-rings",
+  "name": "Scarf slide rings (set of 3)",
+  "category": "Accessories",
+  "summary": "Slide both ends of a shawl or long scarf through a ring to hold it in place: no pins needed.",
+  "poster": "models/scarf-slide-rings/poster.webp",
+  "preview": "models/scarf-slide-rings/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/scarf-slide-rings-set-of-three"
+  },
+  "price": 3.99,
+  "fit": "150.0 × 30.0 × 4.0 mm. Uncertain fit: thick wool shawls may not pass through; suits chiffon, jersey and cotton. Print as supplied at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/scarf-slide-rings-set-of-three"
+   },
+   "parts": [
+    {
+     "name": "Rings A",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Ring B",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "desk-cable-grommet",
+  "name": "Desk cable grommet",
+  "category": "Accessories",
+  "summary": "Finishes a desk cable hole; cables pass through the notch in the cap.",
+  "poster": "models/desk-cable-grommet/poster.webp",
+  "preview": "models/desk-cable-grommet/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/desk-cable-grommet-for-a-60-mm-hole"
+  },
+  "price": 3.99,
+  "fit": "144.3 × 70.0 × 22.5 mm. Uncertain fit: only for 60 mm holes; desks thicker than 20 mm leave the sleeve short. Measure your hole first. Print as supplied at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/desk-cable-grommet-for-a-60-mm-hole"
+   },
+   "parts": [
+    {
+     "name": "Sleeve",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Cap",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "door-sign-blank",
+  "name": "Door sign blank",
+  "category": "Accessories",
+  "summary": "Hang on a door handle. Write a message with a paint pen or vinyl.",
+  "poster": "models/door-sign-blank/poster.webp",
+  "preview": "models/door-sign-blank/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/blank-door-hanger-sign-with-raised-frame"
+  },
+  "price": 3.99,
+  "fit": "80.0 × 165.0 × 3.8 mm. Uncertain fit: large knobs over 44 mm and bulky lever handles will not pass through the hole. Print as supplied at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/blank-door-hanger-sign-with-raised-frame"
+   },
+   "parts": [
+    {
+     "name": "Sign",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Frame",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "hijab-folding-board",
+  "name": "Hijab folding board",
+  "category": "Accessories",
+  "summary": "Lay a hijab flat, fold the sides over the board along the guides, fold up and slide the board out. Pairs with the scarf drawer dividers.",
+  "poster": "models/hijab-folding-board/poster.webp",
+  "preview": "models/hijab-folding-board/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/hijab-folding-board-with-alignment-guides"
+  },
+  "price": 3.99,
+  "fit": "150.0 × 120.0 × 3.0 mm.  Print as supplied at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/hijab-folding-board-with-alignment-guides"
+   },
+   "parts": [
+    {
+     "name": "Board",
+     "material": "part0",
+     "color": "#e9e1cc",
+     "filament": "PLA"
+    },
+    {
+     "name": "Guides",
+     "material": "part1",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
  }
 ]
