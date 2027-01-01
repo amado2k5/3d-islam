@@ -472,16 +472,18 @@
   "date": "785",
   "summary": "Masterpiece of Umayyad al-Andalus",
   "poster": "models/cordoba/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/mosque-cathedral-of-cordoba-courtyard-and-bell-tower"
+  },
   "preview": "models/cordoba/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 130.8 × 170 × 53.1 mm fits 180 mm beds (Bambu A1 mini and up). Large file 161.5 × 210 × 65.6 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -506,7 +508,9 @@
      "regions": "walls, arcades, minaret shafts"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/mosque-cathedral-of-cordoba-courtyard-and-bell-tower"
+   }
   }
  },
  {
