@@ -3002,5 +3002,75 @@
    ]
   },
   "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "reading-wedge",
+  "name": "Reading Wedge",
+  "category": "Accessories",
+  "summary": "Print two supports and place their low ends toward the spine of a small book or mushaf.",
+  "poster": "models/reading-wedge/poster.webp",
+  "preview": "models/reading-wedge/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/reading-wedge-for-small-books-and-mushafs"
+  },
+  "price": 3.99,
+  "fit": "116 × 40 × 44.2 mm each. Print twice on the broad triangular side. Turn onto the long edge for use. Use 0.2 mm layers, three walls and no supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/reading-wedge-for-small-books-and-mushafs"
+   },
+   "parts": [
+    {
+     "name": "Rim and star",
+     "material": "part0",
+     "color": "#e7b553",
+     "filament": "Gold PLA"
+    },
+    {
+     "name": "Body",
+     "material": "part1",
+     "color": "#185b6c",
+     "filament": "Teal PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "study-pen-caddy",
+  "name": "Study Pen Caddy",
+  "category": "Accessories",
+  "summary": "Three 28 mm wells for pens, pencils and slim markers.",
+  "poster": "models/study-pen-caddy/poster.webp",
+  "preview": "models/study-pen-caddy/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/three-well-study-pen-caddy-with-star-trim"
+  },
+  "price": 3.99,
+  "fit": "106 × 74 × 61 mm. Print upright on the flat base. Use 0.2 mm layers, three walls and no supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/three-well-study-pen-caddy-with-star-trim"
+   },
+   "parts": [
+    {
+     "name": "Rim and star",
+     "material": "part0",
+     "color": "#e7b553",
+     "filament": "Gold PLA"
+    },
+    {
+     "name": "Body",
+     "material": "part1",
+     "color": "#185b6c",
+     "filament": "Teal PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
  }
 ]
