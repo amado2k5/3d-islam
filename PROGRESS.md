@@ -132,3 +132,13 @@
   - Bunting: the 2.5 mm colour split did not land on a layer boundary at 0.2 mm layers. A 0.3 mm first layer makes it land exactly.
 - Six large editions cannot put their colour split on a layer boundary with any common setting: Djenné, Samarra, Ibn Tulun, Quba, the green dome and the crescent-star (plus Kairouan's main file and the large Moroccan tray). Their guides say that one layer mixes the two colours.
 - Marketplace links could not be checked: the fetch tool could not reach Cults3D's public pages (url_not_accessible), and it refused the rest by policy. Links and prices are unchanged.
+
+## Batch 17: separate colour add-ons for lanterns and lamps
+- Audited the 16 former planned-palette models against their private packages. All multicolour files are present and the filaments match the gallery. One fix: the classic fanoos "Blue glass walls" label implied glazing, but its arched windows are open, so the label is now "Blue walls". The files are unchanged.
+- New tools/make_upgrades.py makes separate colour add-ons that fit the parts buyers already have (private-3d/<id>/upgrade/; summary in research/listings/UPGRADES.md):
+  - fanoos-classic: 6 translucent window inserts (0.2 mm plug clearance, flange on the inner wall).
+  - fanoos-moroccan: a translucent liner sleeve (0.3–0.4 mm clearance, clear of the lid lip).
+  - rosette lamp and mosque shadow lamp: 2 rim caps each (0.2 mm over the rims).
+  - A virtual fit check against the sold parts passed (no overlap; side clearances within spec). The mesh checks pass, and each add-on slices on a 180 mm bed. Not test-printed.
+- slice_check.py now checks that the toolpath stays on the bed, because the PrusaSlicer CLI slices objects that overhang the bed without reporting an error. After the re-run, all 53 models are still within their beds.
+- Nothing published. No links, prices or deploys changed.

@@ -1560,11 +1560,11 @@
      "regions": "body: base band and top band; lid: finial"
     },
     {
-     "name": "Blue glass walls",
+     "name": "Blue walls",
      "material": "part1",
      "color": "#2f7fb8",
      "filament": "PLA Translucent Blue",
-     "regions": "body: window walls between the gold bands"
+     "regions": "body: walls around the open arched windows, between the gold bands"
     },
     {
      "name": "Red roof",

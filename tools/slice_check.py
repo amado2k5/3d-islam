@@ -31,6 +31,10 @@ def slice_file(path, bed, layer=0.2, tag="", first=0.2):
         return {"ok": False, "error": (r.stderr + r.stdout).strip().splitlines()[-1][:160] if (r.stderr + r.stdout).strip() else f"exit {r.returncode}"}
     g = open(out).read()
     zs = [float(v) for v in re.findall(r"^;Z:([\d.]+)", g, re.M)]
+    # the CLI slices objects that overhang the bed without complaint: check the extruding moves ourselves
+    xy = [(float(mx), float(my)) for mx, my in re.findall(r"^G1 X(-?[\d.]+) Y(-?[\d.]+) E[\d.]+", g, re.M)]
+    if not xy or min(p[0] for p in xy) < -0.5 or max(p[0] for p in xy) > x + 0.5 or min(p[1] for p in xy) < -0.5 or max(p[1] for p in xy) > y + 0.5 or (zs and max(zs) > z + 0.01):
+        return {"ok": False, "error": "toolpath leaves the bed or build height"}
     t = re.search(r"estimated printing time \(normal mode\) = (.+)", g)
     return {"ok": True, "layers": len(zs), "zs": zs, "time": t.group(1).strip() if t else "?", "max_z": max(zs) if zs else 0}
 

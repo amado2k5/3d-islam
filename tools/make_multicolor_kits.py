@@ -60,7 +60,7 @@ SPEC = {
 # Per-item names and regions for the gallery (checked against the split bodies' heights and volumes).
 LBL = {
  ("fanoos-classic", "gold"): ("Gold frame", "body: base band and top band; lid: finial"),
- ("fanoos-classic", "blue-glass"): ("Blue glass walls", "body: window walls between the gold bands"),
+ ("fanoos-classic", "blue-glass"): ("Blue walls", "body: walls around the open arched windows, between the gold bands"),
  ("fanoos-classic", "red"): ("Red roof", "lid: the roof"),
  ("fanoos-moroccan", "black"): ("Black base rings", "body: bottom ring; lid: bottom rim"),
  ("fanoos-moroccan", "bronze"): ("Bronze pierced walls", "body and lid: pierced walls between the black rings"),

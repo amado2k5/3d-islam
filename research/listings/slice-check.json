@@ -86,7 +86,7 @@
     "bed": "180 × 180 × 180 mm (A1 mini class)",
     "ok": true,
     "layers": 42,
-    "time": "10h 7m 20s",
+    "time": "10h 7m 30s",
     "max_z": 8.4,
     "colour_changes": [
      {
@@ -106,7 +106,7 @@
        4.45
       ]
      ],
-     "time": "9h 58m 33s"
+     "time": "9h 58m 38s"
     }
    },
    {
@@ -114,7 +114,7 @@
     "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
     "ok": true,
     "layers": 53,
-    "time": "17h 12m 21s",
+    "time": "17h 12m 18s",
     "max_z": 10.6,
     "colour_changes": [
      {
@@ -134,7 +134,7 @@
        5.45
       ]
      ],
-     "time": "16h 43m 23s"
+     "time": "16h 43m 12s"
     }
    }
   ]
@@ -197,7 +197,7 @@
     "bed": "180 × 180 × 180 mm (A1 mini class)",
     "ok": true,
     "layers": 650,
-    "time": "9h 22m 51s",
+    "time": "9h 22m 52s",
     "max_z": 130.0,
     "colour_changes": [
      {
@@ -238,7 +238,7 @@
     "bed": "180 × 180 × 180 mm (A1 mini class)",
     "ok": true,
     "layers": 272,
-    "time": "8h 50m 10s",
+    "time": "8h 50m 0s",
     "max_z": 54.4
    },
    {
@@ -278,7 +278,7 @@
     "bed": "180 × 180 × 180 mm (A1 mini class)",
     "ok": true,
     "layers": 431,
-    "time": "9h 20m 11s",
+    "time": "9h 20m 12s",
     "max_z": 86.2
    },
    {
@@ -286,7 +286,7 @@
     "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
     "ok": true,
     "layers": 533,
-    "time": "15h 16m 58s",
+    "time": "15h 16m 51s",
     "max_z": 106.6
    }
   ]
@@ -345,7 +345,7 @@
     "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
     "ok": true,
     "layers": 360,
-    "time": "18h 10m 56s",
+    "time": "18h 10m 57s",
     "max_z": 72.0,
     "colour_changes": [
      {
@@ -510,7 +510,7 @@
     "bed": "180 × 180 × 180 mm (A1 mini class)",
     "ok": true,
     "layers": 420,
-    "time": "5h 37m 27s",
+    "time": "5h 37m 28s",
     "max_z": 84.0
    },
    {
@@ -518,7 +518,7 @@
     "bed": "180 × 180 × 180 mm (A1 mini class)",
     "ok": true,
     "layers": 559,
-    "time": "9h 31m 24s",
+    "time": "9h 31m 35s",
     "max_z": 111.8
    }
   ],
@@ -670,7 +670,7 @@
     "bed": "180 × 180 × 180 mm (A1 mini class)",
     "ok": true,
     "layers": 501,
-    "time": "16h 38m 6s",
+    "time": "16h 38m 4s",
     "max_z": 100.2
    },
    {
@@ -768,7 +768,7 @@
     "bed": "180 × 180 × 180 mm (A1 mini class)",
     "ok": true,
     "layers": 850,
-    "time": "11h 3m 7s",
+    "time": "11h 3m 14s",
     "max_z": 170.0
    },
    {
@@ -962,7 +962,7 @@
     "bed": "180 × 180 × 180 mm (A1 mini class)",
     "ok": true,
     "layers": 237,
-    "time": "8h 15m 5s",
+    "time": "8h 15m 15s",
     "max_z": 47.4
    },
    {
@@ -970,7 +970,7 @@
     "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
     "ok": true,
     "layers": 293,
-    "time": "13h 24m 8s",
+    "time": "13h 24m 17s",
     "max_z": 58.6
    }
   ]
@@ -990,7 +990,7 @@
     "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
     "ok": true,
     "layers": 791,
-    "time": "12h 0m 0s",
+    "time": "12h 0m 3s",
     "max_z": 158.2
    }
   ]
@@ -1039,7 +1039,7 @@
     "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
     "ok": true,
     "layers": 391,
-    "time": "15h 59m 48s",
+    "time": "16h 0m 47s",
     "max_z": 78.2,
     "colour_changes": [
      {
@@ -1256,7 +1256,7 @@
     "bed": "180 × 180 × 180 mm (A1 mini class)",
     "ok": true,
     "layers": 625,
-    "time": "8h 8m 0s",
+    "time": "8h 7m 57s",
     "max_z": 125.0,
     "colour_changes": [
      {
@@ -1361,7 +1361,7 @@
     "bed": "180 × 180 × 180 mm (A1 mini class)",
     "ok": true,
     "layers": 524,
-    "time": "9h 39m 49s",
+    "time": "9h 39m 32s",
     "max_z": 104.8
    },
    {
@@ -1369,7 +1369,7 @@
     "bed": "220 × 220 × 250 mm (Ender-3 V3 SE class)",
     "ok": true,
     "layers": 647,
-    "time": "15h 57m 29s",
+    "time": "15h 56m 54s",
     "max_z": 129.4
    }
   ]
@@ -1401,7 +1401,7 @@
     "bed": "180 × 180 × 180 mm (A1 mini class)",
     "ok": true,
     "layers": 546,
-    "time": "9h 50m 27s",
+    "time": "9h 50m 47s",
     "max_z": 109.2
    },
    {
@@ -1539,7 +1539,7 @@
     "bed": "180 × 180 × 180 mm (A1 mini class)",
     "ok": true,
     "layers": 407,
-    "time": "8h 18m 23s",
+    "time": "8h 18m 20s",
     "max_z": 81.4
    },
    {
@@ -1670,7 +1670,7 @@
     "bed": "180 × 180 × 180 mm (A1 mini class)",
     "ok": true,
     "layers": 850,
-    "time": "6h 1m 37s",
+    "time": "6h 1m 46s",
     "max_z": 170.0,
     "colour_changes": [
      {
