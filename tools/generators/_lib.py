@@ -122,6 +122,13 @@ def finish(name, groups, colors, order, out, facts):
         final[k] = from_man(m)
         taken = to_man(merged[k]) if taken is None else taken + to_man(merged[k])
     whole = from_man(taken)
+    # sealed cavities (e.g. an arch recess closed off by a portal in front of it) appear as inverted inner shells;
+    # fill them so the print body is solid
+    shells = whole.split(only_watertight=False)
+    cavities = [s for s in shells if s.volume < 0]
+    if cavities:
+        whole = max(shells, key=lambda s: s.volume)
+    facts = dict(facts, filled_cavities=len(cavities))
     whole.export(os.path.join(out, f"{name}.stl"))
     scene = trimesh.Scene()
     for k, m in final.items():
@@ -216,3 +223,31 @@ def half_dome(r, x, y, z0, facing_deg, rise=1.0, sections=48):
     n = [math.cos(math.radians(facing_deg)), math.sin(math.radians(facing_deg)), 0]
     d = d.slice_plane([0, 0, 0], n, cap=True)
     return at(d, x, y, z0)
+
+def onion_dome(r, x=0.0, y=0.0, z0=0.0, bulge=1.18, height=None, sections=32, neck=0.0):
+    """Bulbous (onion) dome: base radius r, widest r*bulge at about 35 % of its height, pointed top.
+    The bulge overhang stays within about 20 degrees of vertical, so it prints without supports."""
+    h = height or 2.1 * r
+    pts = [(0.0, 0.0), (r, 0.0)]
+    if neck:
+        pts.append((r, neck))
+    prof = [(0.12, 1.06), (0.35, bulge), (0.55, 1.0), (0.72, 0.72), (0.86, 0.38), (0.95, 0.14), (1.0, 0.0)]
+    for t, k in prof:
+        pts.append((r * k if k > 0 else 0.0, neck + h * t))
+    return at(revolve(np.array(pts), sections=sections), x, y, z0)
+
+def pishtaq(w, d, h, x, y, z0, rz=0.0, arch_w=None, arch_h=None, recess=2.4):
+    """Iwan portal: a block w wide, d deep and h high with a tall pointed-looking arched recess on its
+    front face (-y before rotation). Returns the mesh."""
+    aw, ah = arch_w or w * 0.55, arch_h or h * 0.72
+    body = blk(w, d, h, 0, 0, 0)
+    cut = at(arch_cutter(aw, ah, recess * 2, "y"), 0, -d / 2, 0.0)
+    cut2 = at(blk(aw * 0.5, recess * 2, ah * 0.12, 0, 0, 0), 0, -d / 2, ah - aw * 0.5 + aw * 0.5 * 0.85)   # raise the crown: pointed look
+    return at(at(subtract(body, [cut, cut2]), rz=rz), x, y, z0)
+
+def chhatri(x, y, z0, r=2.6, h=3.0, sections=8):
+    """Solid Mughal kiosk: octagonal block, overhanging eave slab (0.6 mm), small dome + finial."""
+    out = [cyl(r, h, x, y, z0, sections), cyl(r + 0.6, 1.0, x, y, z0 + h - 0.2, sections),
+           dome(r, x, y, z0 + h + 0.6, rise=1.0, sections=16, pointed=0.3),
+           cyl(0.8, 2.4, x, y, z0 + h + 0.6 + r * 1.3 - 0.6, 12)]
+    return out
