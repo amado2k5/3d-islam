@@ -1681,7 +1681,7 @@
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
+  "preview_note": "Print in one color or pause for a filament change at the raised details. Digital checks completed. Physical test print pending.",
   "fit": "Two plates of two pennants, 146 × 90 mm each; each pennant 70 × 90 × 2.5 mm.",
   "multicolor": {
    "status": "available",
@@ -1723,7 +1723,7 @@
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
+  "preview_note": "Print in one color or pause for a filament change at the raised details. Digital checks completed. Physical test print pending.",
   "fit": "Board and peg print together on one plate, 168 × 146 mm (fits 180 mm beds).",
   "multicolor": {
    "status": "available",
@@ -1765,7 +1765,7 @@
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
+  "preview_note": "Print in one color or pause for a filament change at the raised details. Digital checks completed. Physical test print pending.",
   "fit": "Set of 5 tiles on one 155.7 × 147.3 mm plate (30 mm edges).",
   "multicolor": {
    "status": "available",
@@ -1808,7 +1808,7 @@
    "printables": 5.0
   },
   "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
-  "fit": "Main file 160 × 160 × 8 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 10.5 mm fits 220 mm+ beds.",
+  "fit": "160 × 160 × 8 mm for the multicolor edition. Single-color files include the original size and a 210 mm version.",
   "multicolor": {
    "status": "available",
    "geometry": "real",
@@ -1892,7 +1892,7 @@
    "printables": 5.0
   },
   "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
-  "fit": "170 × 170 × 6.4 mm (fits 180 mm beds); large 210 × 210 × 7.9 mm.",
+  "fit": "160 × 160 × 6 mm for the multicolor edition. Single-color files include the original size and a 210 mm version.",
   "multicolor": {
    "status": "available",
    "geometry": "real",
@@ -1933,7 +1933,7 @@
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
+  "preview_note": "Includes single-color and multicolor versions. Decorative use only. Use a separate food-safe dish for food.",
   "fit": "Main file 170 × 170 × 34.9 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 43 mm fits 220 mm+ beds.",
   "multicolor": {
    "status": "available",
@@ -1967,16 +1967,18 @@
   "date": null,
   "summary": "Brass-style tea tray",
   "poster": "models/tray-moroccan/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/moroccan-round-tray-engraved-eight-point-star"
+  },
   "preview": "models/tray-moroccan/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor versions. Decorative use only. Use a separate food-safe dish for food.",
   "fit": "Main file 170 × 170 × 26.4 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 32.6 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1994,7 +1996,9 @@
      "regions": "floor and base up to 4.6 mm"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/moroccan-round-tray-engraved-eight-point-star"
+   }
   }
  },
  {
@@ -2005,16 +2009,18 @@
   "date": null,
   "summary": "Crescent-shaped iftar tray",
   "poster": "models/tray-crescent/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/crescent-moon-tray-raised-eight-point-star"
+  },
   "preview": "models/tray-crescent/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor versions. Decorative use only. Use a separate food-safe dish for food.",
   "fit": "Main file 121.5 × 170 × 43 mm fits 180 mm beds (Bambu A1 mini and up). Large file 150 × 210 × 53.1 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -2032,7 +2038,9 @@
      "regions": "floor, walls and rim"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/crescent-moon-tray-raised-eight-point-star"
+   }
   }
  },
  {
@@ -2491,7 +2499,7 @@
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Print in one color or pause for a filament change at the raised details. Digital checks completed. Physical test print pending.",
   "fit": "Each medallion 110 × 110 mm: one per plate on 180 mm beds, or both together on 230 mm+ beds.",
   "multicolor": {
    "status": "in-preparation",
@@ -2679,7 +2687,7 @@
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Print in one color or pause for a filament change at the raised details. Digital checks completed. Physical test print pending.",
   "fit": "All four on one plate, 149 × 52 mm.",
   "multicolor": {
    "status": "in-preparation",
