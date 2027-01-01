@@ -42,7 +42,7 @@
    "printables": 5.0
   },
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -74,7 +74,9 @@
      "regions": "arcades, expansions and minarets"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/masjid-al-haram-makkah-two-mosque-miniatures-in-four-sizes"
+   }
   }
  },
  {
@@ -96,7 +98,7 @@
   "preview_note": "Low-detail preview of the printable model (10 minarets, 27 sliding domes, the Green Dome). Available on Cults3D for $3.99. The download has main (170 mm) and large (210 mm) files that passed digital print checks.",
   "fit": "Main file 114 × 170 × 47.5 mm fits 180 mm beds (Bambu A1 mini and up). Large file 140.8 × 210 × 58.7 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -128,7 +130,9 @@
      "regions": "walls, arcades, minaret shafts"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/al-masjid-an-nabawi-green-dome-and-ten-minarets"
+   }
   }
  },
  {
@@ -192,10 +196,10 @@
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files at 170 mm and 210 mm. Digital checks completed. Physical test print pending.",
   "fit": "Main file 170 × 170 × 117.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 144.8 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -227,7 +231,9 @@
      "regions": "walls, arcades, minaret shafts"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/dome-of-the-rock-jerusalem-architectural-miniature"
+   }
   }
  },
  {
@@ -249,7 +255,7 @@
   "preview_note": "Low-detail preview of the printable model (4 minarets, 56 domes). Available on Cults3D for $3.99. The download has main (170 mm) and large (210 mm) files that passed digital print checks.",
   "fit": "Main file 110 × 170 × 63.4 mm fits 180 mm beds (Bambu A1 mini and up). Large file 135.9 × 210 × 78.3 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -274,7 +280,9 @@
      "regions": "walls, arcades, minaret shafts"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/quba-mosque-madinah-56-domes-and-four-minarets"
+   }
   }
  },
  {
@@ -285,16 +293,18 @@
   "date": "670; current 9th c.",
   "summary": "Model for mosques across the Maghreb",
   "poster": "models/great-mosque-kairouan/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/great-mosque-of-kairouan-tunisia-courtyard-miniature"
+  },
   "preview": "models/great-mosque-kairouan/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files at 170 mm and 210 mm. Digital checks completed. Physical test print pending.",
   "fit": "Main file 107.5 × 170 × 43.1 mm fits 180 mm beds (Bambu A1 mini and up). Large file 132.8 × 210 × 53.2 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -312,7 +322,9 @@
      "regions": "walls, arcades, minaret shafts"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/great-mosque-of-kairouan-tunisia-courtyard-miniature"
+   }
   }
  },
  {

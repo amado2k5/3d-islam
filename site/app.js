@@ -126,7 +126,7 @@ function drawMulticolor(m) {
   const mc = m.multicolor || { status: "in-preparation", geometry: "planned", parts: [] };
   const live = mcListings(m), real = mc.geometry === "real" && !!m.preview;
   $("mc-status").textContent = mc.status === "on-hold" ? "On hold: no multicolor edition is being produced yet (rights or text review pending)." :
-    live.length ? "Multicolor edition available on the marketplaces below." :
+    live.length ? "The bundle includes both editions. Assign filaments to the named parts in your slicer. Preview colors are for display only." :
     "Multicolor edition in preparation. The colours here are an interactive preview only, not a printable file. Verified multicolor print packs will be linked here when they are ready.";
   $("mc-geometry").textContent = real ? "These colours come from the model's real colour bodies (" + mc.parts.length + " bodies). Pick a colour to try filament combinations." :
     "Planned palette. This model's colour bodies are not modelled yet, so the 3D preview does not change colour.";
@@ -138,7 +138,7 @@ function drawMulticolor(m) {
     return el("li", {}, pick, el("span", {}, el("strong", { text: p.name }), " · " + p.filament + (p.regions ? " · " + p.regions : "")));
   }));
   $("mc-reset").hidden = !real;
-  $("mc-buy").replaceChildren(...(live.length ? live.map(([k, n]) => el("a", { href: m.multicolor.listings[k], target: "_blank", rel: "noopener", text: n + " · multicolor" })) :
+  $("mc-buy").replaceChildren(...(live.length ? live.map(([k, n]) => el("a", { href: m.multicolor.listings[k], target: "_blank", rel: "noopener", text: n + " · multicolor" + (m.price ? " · $" + (m.prices?.[k] || m.price).toFixed(2) : "") })) :
     [el("p", { text: "No multicolor listing yet. Single-color links are on the Single color tab." })]));
 }
 $("mc-reset").onclick = () => { mcColors = {}; if (current) drawMulticolor(current); applyColours(); };

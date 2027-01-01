@@ -143,7 +143,7 @@ for m in models:
     else:
         parts = [{"name": n, "material": None, "color": h, "filament": f, "regions": r} for n, h, f, r in PLANNED.get(i, [])]
     assert parts, f"no palette for {i}"
-    status = "on-hold" if i in HOLD else "in-preparation"
+    status = "on-hold" if i in HOLD else "available" if m.get("multicolor", {}).get("listings") else "in-preparation"
     m["multicolor"] = {"status": status, "geometry": "real" if real else "planned", "parts": parts, "listings": m.get("multicolor", {}).get("listings", {})}
     sizes = "main file within 170 × 170 × 170 mm (Bambu A1 mini and larger), large file within 210 × 210 × 240 mm" if m["category"] in ("Mosques", "Most requested", "Inventions") else "native size within a 180 mm bed; kits split into parts that each fit"
     body_list = "\n".join(f"{n + 1}. **{p['name']}** ({p['color']}, {p['filament']}): {p['regions']}." for n, p in enumerate(parts))

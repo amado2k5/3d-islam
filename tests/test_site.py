@@ -65,11 +65,12 @@ with socketserver.TCPServer(("127.0.0.1", 0), functools.partial(Q, directory=SIT
         check(pg.get_attribute("#tab-multi", "aria-selected") == "true" and pg.locator("#panel-multi").is_visible() and pg.locator("#panel-single").is_hidden(), "Multicolor tab switches panels")
         mc0 = data[0]["multicolor"]
         st = pg.locator("#mc-status").inner_text()
-        check("not a printable file" in st and "in preparation" in st, "multicolor status says in preparation and preview is not a print file")
+        check("Preview colors are for display only" in st if mc0["listings"] else "in preparation" in st and "not a printable file" in st, "multicolor status reflects availability and explains preview limits")
         check(pg.locator("#mc-parts li").count() == len(mc0["parts"]), f"multicolor parts listed ({len(mc0['parts'])})")
         check(pg.locator("#mc-parts input[type=color]").count() == len(mc0["parts"]), "real colour bodies get colour pickers")
         mcl = {v for v in (mc0.get("listings") or {}).values() if str(v).startswith("https://")}
         check(pg.locator("#mc-buy a").count() == len(mcl) and (mcl or "No multicolor listing yet" in pg.locator("#mc-buy").inner_text()), "multicolor links match catalogue (none until verified)")
+        check(set(pg.locator("#mc-buy a").evaluate_all("links => links.map(a => a.href)")) == mcl, "multicolor links point to the published bundles")
         pg.evaluate("""() => { const i = document.querySelector('#mc-parts input[type=color]'); i.value = '#ff0000'; i.dispatchEvent(new Event('input', {bubbles: true})); }""")
         mat = mc0["parts"][0]["material"]
         col = pg.evaluate(f"() => document.getElementById('mv').model.materials.find(m => m.name === '{mat}').pbrMetallicRoughness.baseColorFactor.slice(0, 3)")
