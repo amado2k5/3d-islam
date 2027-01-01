@@ -1498,16 +1498,18 @@
   "date": null,
   "summary": "Moroccan brass lantern with star-pattern piercing",
   "poster": "models/fanoos-moroccan/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/moroccan-pierced-fanoos-octagonal-ramadan-led-lantern"
+  },
   "preview": "models/fanoos-moroccan/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "Two parts: body 94 × 94 × 112 mm and lid 94 × 94 × 84 mm; each fits 180 mm beds. About 190 mm tall assembled.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1532,7 +1534,9 @@
      "regions": "lid: finial"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/moroccan-pierced-fanoos-octagonal-ramadan-led-lantern"
+   }
   }
  },
  {
@@ -1543,16 +1547,18 @@
   "date": null,
   "summary": "Four small hanging lanterns for strings and trees",
   "poster": "models/fanoos-mini-set/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/art/mini-fanoos-four-ramadan-lantern-ornaments"
+  },
   "preview": "models/fanoos-mini-set/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "All four fit on one plate under 170 mm; each ornament is about 20 × 21 × 50 mm.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1570,7 +1576,9 @@
      "regions": "all four lanterns: walls between the rims"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/art/mini-fanoos-four-ramadan-lantern-ornaments"
+   }
   }
  },
  {
@@ -1581,16 +1589,18 @@
   "date": null,
   "summary": "Table centerpiece crescent with hanging star",
   "poster": "models/zeena-crescent-star/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/ramadan-kareem-standing-crescent-and-eight-point-star"
+  },
   "preview": "models/zeena-crescent-star/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "Main file 157.1 × 56.3 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 75.2 × 227.2 mm needs a 220 mm+ bed with at least 230 mm build height (not the Prusa MK4S, which is 220 mm tall).",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1608,7 +1618,9 @@
      "regions": "plinth / ground plate / back plate"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/ramadan-kareem-standing-crescent-and-eight-point-star"
+   }
   }
  },
  {
