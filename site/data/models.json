@@ -143,16 +143,18 @@
   "date": "705; rebuilt 1035",
   "summary": "Third holiest site; first qibla",
   "poster": "models/al-aqsa-qibli/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/al-aqsa-qibli-mosque-jerusalem-seven-arch-portico"
+  },
   "preview": "models/al-aqsa-qibli/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 123.5 × 170 × 61.5 mm fits 180 mm beds (Bambu A1 mini and up). Large file 152.6 × 210 × 76.0 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -177,7 +179,9 @@
      "regions": "walls, arcades, minaret shafts"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/al-aqsa-qibli-mosque-jerusalem-seven-arch-portico"
+   }
   }
  },
  {
@@ -422,16 +426,18 @@
   "date": "851",
   "summary": "Iconic spiral minaret",
   "poster": "models/great-mosque-samarra/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/great-mosque-of-samarra-malwiya-spiral-minaret"
+  },
   "preview": "models/great-mosque-samarra/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 95.4 × 170 × 44.8 mm fits 180 mm beds (Bambu A1 mini and up). Large file 117.8 × 210 × 55.4 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -449,7 +455,9 @@
      "regions": "brick walls and minaret"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/great-mosque-of-samarra-malwiya-spiral-minaret"
+   }
   }
  },
  {
