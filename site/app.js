@@ -9,7 +9,7 @@ const isHttps = u => typeof u === "string" && /^https:\/\/[^\s]+$/.test(u);
 const listings = m => STORES.filter(([k]) => isHttps(m.listings && m.listings[k]));
 const mcListings = m => STORES.filter(([k]) => isHttps(m.multicolor && m.multicolor.listings && m.multicolor.listings[k]));
 const availability = m => listings(m).length ? "buy" : (m.preview ? "preview" : "research");
-const LABEL = { buy: "Available to print", preview: "3D preview · not yet for sale", research: "In research" };
+const LABEL = { buy: "Available to print", preview: "3D preview · not yet for sale", research: "Design study · In research" };
 
 function el(tag, attrs = {}, ...kids) {
   const e = document.createElement(tag);
@@ -68,7 +68,7 @@ function open(m) {
   const a = availability(m);
   $("v-status").textContent = a === "buy" ? "Available on the marketplaces below." :
     a === "preview" ? (m.preview_note || "3D preview available. Printable files are being checked and are not for sale yet.") :
-    "Being researched. A 3D preview will appear here once a printable model passes checks.";
+    m.preview_note || "Being researched. A 3D preview will appear here once a printable model passes checks.";
   $("v-fit").textContent = m.fit || "";
   $("v-guide").hidden = !(m.print_guide && m.print_guide.length);
   $("v-guide-list").replaceChildren(...(m.print_guide || []).map(t => el("li", { text: t })));
@@ -79,7 +79,14 @@ function open(m) {
     if (m.poster) mv.setAttribute("poster", m.poster); else mv.removeAttribute("poster");
     mv.src = m.preview;
     if (reduceMotion) mv.removeAttribute("auto-rotate"); else mv.setAttribute("auto-rotate", "");
-  } else { mv.removeAttribute("src"); mv.hidden = true; none.hidden = false; }
+  } else {
+    mv.removeAttribute("src");
+    mv.hidden = true;
+    none.hidden = false;
+    none.replaceChildren(m.poster
+      ? el("img", { src: m.poster, alt: "Design study for " + m.name })
+      : el("p", { text: "No 3D preview yet." }));
+  }
   current = m; mcColors = {}; originals = {};
   drawMulticolor(m); setTab("single", false);
   const ls = listings(m);

@@ -1337,7 +1337,7 @@
   "location": "Casablanca, Morocco",
   "date": "1993",
   "summary": "Tallest minaret on a mosque in Africa",
-  "poster": null,
+  "poster": "models/hassan-ii/study.webp",
   "listings": {},
   "preview": null,
   "price": 3.99,
@@ -1365,7 +1365,8 @@
    ],
    "listings": {}
   },
-  "fit": null
+  "fit": null,
+  "preview_note": "Original architectural study. A replica and print files await rights clearance."
  },
  {
   "id": "sheikh-zayed",
@@ -1374,7 +1375,7 @@
   "location": "Abu Dhabi, UAE",
   "date": "2007",
   "summary": "Modern white marble landmark",
-  "poster": null,
+  "poster": "models/sheikh-zayed/study.webp",
   "listings": {},
   "preview": null,
   "price": 3.99,
@@ -1402,7 +1403,8 @@
    ],
    "listings": {}
   },
-  "fit": null
+  "fit": null,
+  "preview_note": "Original architectural study. A replica and print files await rights clearance."
  },
  {
   "id": "faisal-mosque",
@@ -1411,7 +1413,7 @@
   "location": "Islamabad, Pakistan",
   "date": "1986",
   "summary": "Bedouin-tent modernist mosque",
-  "poster": null,
+  "poster": "models/faisal-mosque/study.webp",
   "listings": {},
   "preview": null,
   "price": 3.99,
@@ -1439,7 +1441,8 @@
    ],
    "listings": {}
   },
-  "fit": null
+  "fit": null,
+  "preview_note": "Original architectural study. A replica and print files await rights clearance."
  },
  {
   "id": "istiqlal",
@@ -1448,7 +1451,7 @@
   "location": "Jakarta, Indonesia",
   "date": "1978",
   "summary": "Largest mosque in Southeast Asia",
-  "poster": null,
+  "poster": "models/istiqlal/study.webp",
   "listings": {},
   "preview": null,
   "price": 3.99,
@@ -1476,7 +1479,8 @@
    ],
    "listings": {}
   },
-  "fit": null
+  "fit": null,
+  "preview_note": "Original architectural study. A replica and print files await rights clearance."
  },
  {
   "id": "al-nuri-mosul",
@@ -2664,7 +2668,7 @@
   "location": null,
   "date": null,
   "summary": "Best-selling calligraphy decor",
-  "poster": null,
+  "poster": "models/req-ayat-kursi/study.webp",
   "listings": {},
   "preview": null,
   "price": 3.99,
@@ -2692,7 +2696,8 @@
    ],
    "listings": {}
   },
-  "fit": null
+  "fit": null,
+  "preview_note": "Frame layout study. The inscription awaits text review before publication."
  },
  {
   "id": "req-allah-muhammad",
@@ -2748,7 +2753,7 @@
   "location": null,
   "date": null,
   "summary": "Etsy best-seller",
-  "poster": null,
+  "poster": "models/req-4-quls/study.webp",
   "listings": {},
   "preview": null,
   "price": 3.99,
@@ -2776,7 +2781,8 @@
    ],
    "listings": {}
   },
-  "fit": null
+  "fit": null,
+  "preview_note": "Frame layout study. The inscription awaits text review before publication."
  },
  {
   "id": "req-quran-stand",
