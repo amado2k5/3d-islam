@@ -3072,5 +3072,145 @@
    ]
   },
   "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "geometric-bookmark",
+  "name": "Geometric star bookmark",
+  "category": "Accessories",
+  "summary": "A slim bookmark with four raised stars and a cord hole.",
+  "poster": "models/geometric-bookmark/poster.webp",
+  "preview": "models/geometric-bookmark/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/eight-point-star-bookmark-with-cord-hole"
+  },
+  "price": 3.99,
+  "fit": "38 × 150 × 1.6 mm. Change filament at 1.0 mm. Print flat at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/eight-point-star-bookmark-with-cord-hole"
+   },
+   "parts": [
+    {
+     "name": "Card",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Stars",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "hijab-loop-bar",
+  "name": "Hijab loop bar",
+  "category": "Accessories",
+  "summary": "Four closed loops for lightweight scarves. Hang from the small top opening on a peg or hanger hook.",
+  "poster": "models/hijab-loop-bar/poster.webp",
+  "preview": "models/hijab-loop-bar/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/four-loop-hijab-and-scarf-organizer"
+  },
+  "price": 3.99,
+  "fit": "40 × 165 × 5.8 mm. Change filament at 5.0 mm. Light fabric only. Print flat at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/four-loop-hijab-and-scarf-organizer"
+   },
+   "parts": [
+    {
+     "name": "Bar",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Rings",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "prayer-kit-insert",
+  "name": "Prayer kit partition insert",
+  "category": "Accessories",
+  "summary": "One long compartment and two small wells for a prayer kit drawer.",
+  "poster": "models/prayer-kit-insert/poster.webp",
+  "preview": "models/prayer-kit-insert/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/prayer-kit-drawer-insert-with-three-compartments"
+  },
+  "price": 3.99,
+  "fit": "150 × 100 × 30 mm. Change filament at 1.2 mm. Print flat at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/prayer-kit-drawer-insert-with-three-compartments"
+   },
+   "parts": [
+    {
+     "name": "Floor",
+     "material": "part0",
+     "color": "#e9e1cc",
+     "filament": "PLA"
+    },
+    {
+     "name": "Walls",
+     "material": "part1",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "travel-cable-spool",
+  "name": "Travel cable and earbud spool",
+  "category": "Accessories",
+  "summary": "A pocket cable winder with two different cord slots and a raised star.",
+  "poster": "models/travel-cable-spool/poster.webp",
+  "preview": "models/travel-cable-spool/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/travel-cable-and-earbud-spool-with-star"
+  },
+  "price": 3.99,
+  "fit": "100 × 50 × 4.6 mm. Change filament at 4.0 mm. Print flat at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/travel-cable-and-earbud-spool-with-star"
+   },
+   "parts": [
+    {
+     "name": "Spool",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Star",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
  }
 ]
