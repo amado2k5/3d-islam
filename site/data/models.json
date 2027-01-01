@@ -7,11 +7,13 @@
   "date": "Kaaba ancient; mosque from 7th c.; third Saudi expansion completed 2025",
   "summary": "Holiest site in Islam; qibla of all Muslims",
   "poster": "models/masjid-al-haram/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/masjid-al-haram-makkah-two-mosque-miniatures-in-four-sizes"
+  },
   "preview": "models/masjid-al-haram/preview.glb",
   "name_ar": "المسجد الحرام",
-  "preview_note": "Stylised printable fallback model (4 colours: plinth, buildings, Kaaba, gold). Not for sale yet: it still needs a test print and your approval. A detailed Meshy version is in progress.",
-  "fit": "Main file 165 × 165 × 45 mm fits 180 mm beds (Bambu A1 mini and up). Large file 198 mm fits 220 mm+ beds.",
+  "preview_note": "Low-detail preview of the 4-colour edition. The bundle includes a detailed single-body edition and a 4-colour edition, each in two sizes, all with 13 minarets.",
+  "fit": "Two editions, four sizes. Detailed: 170 × 145 × 61.8 mm (fits 180 mm beds such as the Bambu A1 mini) and 210 × 179.1 × 76.3 mm (220 mm+ beds). Colour (4 colours): 165 × 165 × 42.6 mm and 198 × 198 × 51.1 mm.",
   "credits": [
    {
     "title": "Edited Great Mosque of Mecca1 5-2019-ccsa4.0 (cropped).jpg",
@@ -183,13 +185,15 @@
   "location": "Córdoba, Spain",
   "date": "785",
   "summary": "Masterpiece of Umayyad al-Andalus",
-  "poster": null,
+  "poster": "models/cordoba/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/cordoba/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Main file 130.8 × 170 × 53.1 mm fits 180 mm beds (Bambu A1 mini and up). Large file 161.5 × 210 × 65.6 mm fits 220 mm+ beds."
  },
  {
   "id": "al-azhar",
@@ -198,13 +202,15 @@
   "location": "Cairo, Egypt",
   "date": "970",
   "summary": "Seat of the oldest continuously operating university",
-  "poster": null,
+  "poster": "models/al-azhar/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/al-azhar/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Main file 129 × 170 × 52.9 mm fits 180 mm beds (Bambu A1 mini and up). Large file 159.4 × 210 × 65.4 mm fits 220 mm+ beds."
  },
  {
   "id": "al-qarawiyyin",
@@ -213,13 +219,15 @@
   "location": "Fez, Morocco",
   "date": "859",
   "summary": "Founded by Fatima al-Fihri; oldest existing university",
-  "poster": null,
+  "poster": "models/al-qarawiyyin/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/al-qarawiyyin/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Main file 170 × 139.9 × 54.3 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 172.8 × 67.1 mm fits 220 mm+ beds."
  },
  {
   "id": "hagia-sophia",
