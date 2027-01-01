@@ -1449,16 +1449,18 @@
   "date": null,
   "summary": "Traditional Cairene Ramadan lantern",
   "poster": "models/fanoos-classic/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/classic-egyptian-fanoos-ramadan-led-lantern-with-removable-lid"
+  },
   "preview": "models/fanoos-classic/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Two-piece lantern with a removable lid. The bundle includes single-color STL files and multipart 3MF files. Use a battery LED tea light only. Digital checks completed. Physical test print pending.",
   "fit": "Two parts: body 95 × 110 × 109 mm and lid 81 × 94 × 76 mm; each fits 180 mm beds (Bambu A1 mini and up). About 185 mm tall assembled.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1483,7 +1485,9 @@
      "regions": "lid: the roof"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/classic-egyptian-fanoos-ramadan-led-lantern-with-removable-lid"
+   }
   }
  },
  {
@@ -2296,16 +2300,18 @@
   "date": null,
   "summary": "Most-searched Islamic model on every marketplace",
   "poster": "models/req-kaaba/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/kaaba-with-kiswah-three-color-makkah-miniature"
+  },
   "preview": "models/req-kaaba/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at both sizes. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 109 × 126 × 120 mm fits 180 mm beds (Bambu A1 mini and up). Large file 153 × 176 × 168 mm fits 180 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -2330,7 +2336,9 @@
      "regions": "black kiswah cloth"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/kaaba-with-kiswah-three-color-makkah-miniature"
+   }
   }
  },
  {
@@ -2341,16 +2349,18 @@
   "date": null,
   "summary": "Popular decor piece",
   "poster": "models/req-green-dome/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/green-dome-of-al-masjid-an-nabawi-madinah-miniature"
+  },
   "preview": "models/req-green-dome/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at both sizes. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 96 × 96 × 113 mm fits 180 mm beds. Large file 134 × 134 × 159 mm fits 180 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -2382,7 +2392,9 @@
      "regions": "walls, arcades, minaret shafts"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/green-dome-of-al-masjid-an-nabawi-madinah-miniature"
+   }
   }
  },
  {
