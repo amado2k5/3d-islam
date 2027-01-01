@@ -251,3 +251,15 @@ def chhatri(x, y, z0, r=2.6, h=3.0, sections=8):
            dome(r, x, y, z0 + h + 0.6, rise=1.0, sections=16, pointed=0.3),
            cyl(0.8, 2.4, x, y, z0 + h + 0.6 + r * 1.3 - 0.6, 12)]
     return out
+
+def hip_roof(sx, sy, h, x=0.0, y=0.0, z0=0.0, eave=0.8, slab=1.2):
+    """Chinese-style hipped roof: a 1.2 mm eave slab overhanging 0.8 mm, then a hipped pyramid/ridge.
+    Overhang 0.8 mm only, so it prints without supports."""
+    out = [blk(sx + 2 * eave, sy + 2 * eave, slab, x, y, z0)]
+    r = min(sx, sy) / 2 + eave
+    ridge = max(sx, sy) - min(sx, sy)
+    # square plan: one pyramid; oblong plan: two pyramids joined along the ridge
+    out.append(at(cone(radius=r * math.sqrt(2), height=h, sections=4), x, y, z0 + slab - 0.2, rz=45)
+               if ridge < 1 else at(union([at(cone(radius=r * math.sqrt(2), height=h, sections=4), -ridge / 2 if sx >= sy else 0, 0 if sx >= sy else -ridge / 2, 0, rz=45),
+                                             at(cone(radius=r * math.sqrt(2), height=h, sections=4), ridge / 2 if sx >= sy else 0, 0 if sx >= sy else ridge / 2, 0, rz=45)]), x, y, z0 + slab - 0.2))
+    return out
