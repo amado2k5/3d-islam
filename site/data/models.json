@@ -1757,16 +1757,18 @@
   "date": null,
   "summary": "Interlocking girih tiles (5 shapes)",
   "poster": "models/arabesque-girih-tile/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/art/girih-star-tiles-five-interlocking-geometric-patterns"
+  },
   "preview": "models/arabesque-girih-tile/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "Set of 5 tiles on one 155.7 × 147.3 mm plate (30 mm edges).",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1784,7 +1786,9 @@
      "regions": "interlaced strap bands"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/art/girih-star-tiles-five-interlocking-geometric-patterns"
+   }
   }
  },
  {
@@ -1795,16 +1799,18 @@
   "date": null,
   "summary": "Relief panel after Alhambra stucco",
   "poster": "models/arabesque-alhambra-panel/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/art/alhambra-arabesque-interlaced-star-and-cross-wall-panel"
+  },
   "preview": "models/arabesque-alhambra-panel/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "Main file 160 × 160 × 8 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 10.5 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1822,7 +1828,9 @@
      "regions": "backing plate up to 4 mm"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/art/alhambra-arabesque-interlaced-star-and-cross-wall-panel"
+   }
   }
  },
  {
@@ -1833,16 +1841,18 @@
   "date": null,
   "summary": "Shadow-casting lamp shade",
   "poster": "models/arabesque-rosette-lamp/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/eight-point-star-rosette-led-lantern-shade"
+  },
   "preview": "models/arabesque-rosette-lamp/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "95 × 95 × 130 mm, fits 180 mm beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1860,7 +1870,9 @@
      "regions": "pierced shade between the rings"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/eight-point-star-rosette-led-lantern-shade"
+   }
   }
  },
  {
@@ -1871,16 +1883,18 @@
   "date": null,
   "summary": "Miniature mashrabiya lattice screen",
   "poster": "models/arabesque-mashrabiya/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/art/mashrabiya-eight-point-star-lattice-wall-panel"
+  },
   "preview": "models/arabesque-mashrabiya/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "170 × 170 × 6.4 mm (fits 180 mm beds); large 210 × 210 × 7.9 mm.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1898,7 +1912,9 @@
      "regions": "lattice inside the frame"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/art/mashrabiya-eight-point-star-lattice-wall-panel"
+   }
   }
  },
  {
@@ -1909,16 +1925,18 @@
   "date": null,
   "summary": "Serving tray for dates and iftar",
   "poster": "models/tray-dates/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/ramadan-dates-tray-eight-compartments-and-star-well"
+  },
   "preview": "models/tray-dates/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "Main file 170 × 170 × 34.9 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 43 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1936,7 +1954,9 @@
      "regions": "floor, walls and the rest"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/ramadan-dates-tray-eight-compartments-and-star-well"
+   }
   }
  },
  {
