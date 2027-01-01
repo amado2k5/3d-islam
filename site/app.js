@@ -20,7 +20,7 @@ function el(tag, attrs = {}, ...kids) {
   return e;
 }
 
-fetch("data/models.json").then(r => r.json()).then(d => {
+fetch("data/models.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   models = d;
   drawFilters(); draw(); openFromHash();
 }).catch(() => { grid.replaceChildren(el("p", { class: "empty", text: "The catalogue could not be loaded." })); });

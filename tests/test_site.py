@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """End-to-end gallery test (Playwright Chromium + axe-core). Usage: python3 tests/test_site.py [site_dir]"""
+import re
 import json, os, sys, threading, http.server, functools, socketserver
 from playwright.sync_api import sync_playwright
 SITE = sys.argv[1] if len(sys.argv) > 1 else "site"
@@ -14,6 +15,9 @@ with socketserver.TCPServer(("127.0.0.1", 0), functools.partial(Q, directory=SIT
     port = srv.server_address[1]; threading.Thread(target=srv.serve_forever, daemon=True).start()
     base = f"http://127.0.0.1:{port}/"
     data = json.load(open(os.path.join(SITE, "data/models.json")))
+    idx_html = open(os.path.join(SITE, "index.html")).read(); app_js = open(os.path.join(SITE, "app.js")).read()
+    check(re.search(r'src="app\.js\?v=[\w.-]+"', idx_html) is not None, "index.html loads a versioned app.js (cache bust)")
+    check('fetch("data/models.json", { cache: "no-store" })' in app_js, "catalog fetched with cache: no-store")
     with sync_playwright() as p:
         b = p.chromium.launch(args=["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"])
         pg = b.new_page(viewport={"width": 1280, "height": 900})
