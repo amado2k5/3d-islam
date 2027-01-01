@@ -29,7 +29,8 @@ import json as _j
 plate = trimesh.util.concatenate(pieces[:2]); plate.export(os.path.join(OUT, "zeena-bunting.stl"))
 p2 = trimesh.util.concatenate(pieces[2:]); p2.apply_translation([-1000, 0, 0]); p2.export(os.path.join(OUT, "zeena-bunting-plate2.stl"))
 for i, p in enumerate(pieces): p.export(os.path.join(OUT, f"zeena-bunting-piece{i + 1}.stl"))
-for key, lst in (("flag", gflag[:2]), ("motif", gmot[:2])):
-    m = trimesh.util.concatenate(lst); m.visual = trimesh.visual.ColorVisuals(m, face_colors=COLORS[key]); m.export(os.path.join(OUT, f"zeena-bunting-{key}.stl"))
+mot_b = union(gmot[:2]); flag_b = subtract(union(gflag[:2]), [mot_b])   # disjoint colour bodies
+for key, m in (("flag", flag_b), ("motif", mot_b)):
+    m.visual = trimesh.visual.ColorVisuals(m, face_colors=COLORS[key]); m.export(os.path.join(OUT, f"zeena-bunting-{key}.stl"))
 rep = {"pieces": 4, "all_watertight": all(p.is_watertight for p in pieces), "extents_mm": [round(float(v), 2) for v in plate.extents], "colors": COLORS}
 _j.dump(rep, open(os.path.join(OUT, "generator-report.json"), "w"), indent=1); print(_j.dumps(rep)); assert rep["all_watertight"]

@@ -61,8 +61,10 @@ plate.export(os.path.join(OUT, "arabesque-girih-tile.stl"))
 scene = trimesh.Scene()
 for i, m in enumerate(pieces):
     m.export(os.path.join(OUT, f"arabesque-girih-tile-piece{i + 1}.stl"))
+bodies = {"strap": union(g["strap"])}
+bodies["tile"] = subtract(union(g["tile"]), [bodies["strap"]])     # colour bodies must not overlap (strap sinks 0.2 mm into the tile)
 for key in ("tile", "strap"):
-    m = trimesh.util.concatenate(g[key]); m.visual = trimesh.visual.ColorVisuals(m, face_colors=COLORS[key])
+    m = bodies[key]; m.visual = trimesh.visual.ColorVisuals(m, face_colors=COLORS[key])
     m.export(os.path.join(OUT, f"arabesque-girih-tile-{key}.stl"))
 rep = {"pieces": len(pieces), "all_watertight": all(p.is_watertight for p in pieces), "extents_mm": [round(float(v), 2) for v in plate.extents], "colors": COLORS}
 _j.dump(rep, open(os.path.join(OUT, "generator-report.json"), "w"), indent=1); print(_j.dumps(rep))

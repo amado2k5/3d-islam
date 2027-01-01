@@ -22,7 +22,7 @@ def tube(x):
     h = trimesh.creation.cylinder(radius=3.4, height=40, sections=24, transform=trimesh.transformations.rotation_matrix(math.pi / 2, [0, 1, 0]))
     return subtract(union([at(t, x, 0, 12), blk(30, 14, 6, x, 0, 4)]), [at(h, x, 0, 12)])
 base = union([base, tube(-50), tube(50)])
-wheel = subtract(union([cyl(22, 5, 0, 0, 0, 96), cyl(4, 8, 14, 0, 5, 32)] + [blk(3, 44, 5, 0, 0, 0)]), [cyl(2.4, 20, 0, 0, -1, 32)])
+wheel = subtract(union([cyl(22, 5, 0, 0, 0, 96), cyl(4, 8, 14, 0, 5, 32)] + [blk(3, 44, 5, 0, 0, 0)]), [cyl(2.65, 20, 0, 0, -1, 32)])   # 5.3 mm bore on the 4.7 mm pin: 0.6 mm running clearance
 pin = union([cyl(5, 2, 0, 0, 0, 32), cyl(2.35, 24, 0, 0, 2, 32)])
 def rod():
     bar = extrude(unary_union([sbox(0, -2.2, 60, 2.2), Point(60, 0).buffer(7.2)]).difference(Point(60, 0).buffer(4.4)), 4.0)

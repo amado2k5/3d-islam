@@ -71,6 +71,17 @@
 - **Next three listings:** `research/listings/next-three-copy.md` (Al-Aqsa, Dome of the Rock, Kairouan).
 - **Metadata fixes:** Eid sign, qibla dial and tasbih dish names and summaries now match the designs.
 
+## Batch 12 (2027-01-01): colour-body repairs
+- **Al-Aqsa stone body repaired:** 51 non-manifold edges where stone pieces touched along a line were welded; every body is now watertight.
+- **`finish()` colour-body repair (`fix_color_bodies`)** runs automatically:
+  - welds shells that touch only along an edge, using a 0.3 mm same-colour bridge taken from the neighbours;
+  - puts filled cavities into the largest body.
+  The merged single-body STL stays byte-identical, so existing validations stay valid.
+- **Regenerated** al-Nuri, Qarawiyyin, Blue Mosque, Córdoba, Hagia Sophia, Jama Masjid, Muhammad Ali, Selimiye, Süleymaniye, Umayyad (welds) and Jama Masjid and Sultan Hassan (cavity fill).
+- **Overlaps fixed:** girih tiles and bunting colour bodies overlapped by 0.2 mm; they are now disjoint and revalidated.
+- **Checker:** `tools/check_color_bodies.py` tests each colour body on its own (watertight, shells, pairwise overlap, volume equals the single body, colour regions narrower than 0.8 mm per layer where the whole is wide). All 65 package/size combinations pass; see `research/listings/COLOR-BODIES.md`.
+- **Kit fits** (`research/listings/KIT-FITS.md`): the pump wheel bore was too tight (0.1 mm) and is now 0.6 mm clearance; the others are 0.4–0.9 mm.
+
 ## Blockers (concrete)
 0. **Qur'anic text** (Ayat al-Kursi, the 4 Quls) is on hold: it needs human verification of the text and script, and a decision on size and harakat. See `research/calligraphy-holds.md`.
 1. **Marketplace sign-in, payouts and publishing:** owner only (in progress). Add each live URL with `tools/add_listing.py <id> <store> <url> --check`.

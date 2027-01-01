@@ -111,6 +111,52 @@ def private_out(default):
     os.makedirs(out, exist_ok=True)
     return out
 
+def _bad_edges(m):
+    m = m.copy(); m.merge_vertices()
+    e, c = np.unique(m.edges_sorted, axis=0, return_counts=True)
+    return m.vertices[e[c != 2]]
+
+def _thin(m, s):
+    sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    argv, sys.argv = sys.argv, sys.argv[:1]
+    import local_repair as lr
+    sys.argv = argv
+    ms = m.copy(); ms.apply_scale(s)
+    if len(ms.faces) == 0: return 0.0, 0.0
+    fi, d = lr.thickness(ms, 4000)[:2]
+    frac = float((d < 0.8).mean()) if len(d) else 0.0
+    return frac * 100, frac * float(ms.area)
+
+def fix_color_bodies(final, whole, taken, main=170.0, grow_mm=1.2, weld_mm=0.3):
+    """Make each colour body printable on its own (checked at the 170 mm main scale):
+    - sealed cavities filled in the whole are added to the largest body (colour volumes then equal the single body);
+    - shells that touch only along an edge (non-manifold) are welded with a small same-colour bridge taken from neighbours.
+    The union of the bodies is unchanged, so the merged single-body file and its validation stay valid."""
+    s = main / float(max(whole.extents)); log = []
+    W = to_man(whole)
+    big = max(final, key=lambda k: final[k].volume)
+    gap = W - taken
+    if gap.volume() > 1e-6:
+        final[big] = from_man(to_man(final[big]) + gap); log.append(f"cavity fill -> {big}")
+    def take(k, add):
+        add = add ^ W
+        final[k] = from_man(to_man(final[k]) + add)
+        for j in final:
+            if j != k: final[j] = from_man(to_man(final[j]) - add)
+    for _ in range(3):
+        todo = [(k, _bad_edges(final[k])) for k in final]
+        todo = [(k, b) for k, b in todo if len(b)]
+        if not todo: break
+        for k, b in todo:
+            r = weld_mm / s
+            caps = [trimesh.creation.cylinder(radius=r, segment=[p0, p1], sections=8) for p0, p1 in b.reshape(-1, 2, 3) if np.linalg.norm(p1 - p0) > 1e-6]
+            caps += [at(trimesh.creation.icosphere(subdivisions=1, radius=r * 1.2), *p) for p in b.reshape(-1, 3)]
+            take(k, mf.Manifold.batch_boolean([to_man(c) for c in caps], mf.OpType.Add))
+            log.append(f"weld {k}: {len(b) // 2} edges")
+    left = [k for k in final if len(_bad_edges(final[k]))]
+    if left: log.append("STILL NON-MANIFOLD: " + ",".join(left))
+    return final, log
+
 def finish(name, groups, colors, order, out, facts):
     """groups: {colour: [meshes]} (cutters already applied). order: priority for disjoint colours."""
     merged = {k: union(v) for k, v in groups.items() if v}
@@ -129,7 +175,11 @@ def finish(name, groups, colors, order, out, facts):
     if cavities:
         whole = max(shells, key=lambda s: s.volume)
     facts = dict(facts, filled_cavities=len(cavities))
-    whole.export(os.path.join(out, f"{name}.stl"))
+    final, cfix = fix_color_bodies(final, whole, taken)
+    facts = dict(facts, color_body_fixes=cfix)
+    p = os.path.join(out, f"{name}.stl"); data = trimesh.exchange.stl.export_stl(whole)
+    if not (os.path.exists(p) and open(p, "rb").read() == data):   # keep the validated file untouched when unchanged
+        open(p, "wb").write(data)
     scene = trimesh.Scene()
     for k, m in final.items():
         m.visual = trimesh.visual.ColorVisuals(m, face_colors=colors[k])
