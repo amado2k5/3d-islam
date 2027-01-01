@@ -668,16 +668,18 @@
   "date": "1557",
   "summary": "Mimar Sinan's imperial masterpiece",
   "poster": "models/suleymaniye/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/suleymaniye-mosque-istanbul-courtyard-and-ten-balconies"
+  },
   "preview": "models/suleymaniye/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 108.7 × 170 × 109.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 134.3 × 210 × 135 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -702,7 +704,9 @@
      "regions": "walls, arcades, minaret shafts"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/suleymaniye-mosque-istanbul-courtyard-and-ten-balconies"
+   }
   }
  },
  {
@@ -713,16 +717,18 @@
   "date": "1616",
   "summary": "Six-minaret Ottoman landmark",
   "poster": "models/blue-mosque/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/blue-mosque-sultan-ahmed-mosque-in-istanbul"
+  },
   "preview": "models/blue-mosque/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 102.2 × 170 × 86.3 mm fits 180 mm beds (Bambu A1 mini and up). Large file 126.2 × 210 × 106.6 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -747,7 +753,9 @@
      "regions": "walls, arcades, minaret shafts"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/blue-mosque-sultan-ahmed-mosque-in-istanbul"
+   }
   }
  },
  {
