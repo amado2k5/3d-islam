@@ -3842,5 +3842,180 @@
    ]
   },
   "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "charity-coin-box",
+  "name": "Sadaqah coin box",
+  "category": "Accessories",
+  "summary": "Household sadaqah box. Lift the lid to empty it. Print the lid lip-up; flip it to fit. Single-nozzle printers: print each piece separately in its own colour, or everything in one colour.",
+  "poster": "models/charity-coin-box/poster.webp",
+  "preview": "models/charity-coin-box/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/sadaqah-coin-box-with-removable-lid"
+  },
+  "price": 3.99,
+  "fit": "160.0 × 78.0 × 70.0 mm. Slip-fit lid: it lifts off freely and is held by gravity; the box does not lock, so it is not for unattended or public collection. Print as supplied at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/sadaqah-coin-box-with-removable-lid"
+   },
+   "parts": [
+    {
+     "name": "Box",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Lid",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "ramadan-calendar-peg-board",
+  "name": "Ramadan calendar peg board",
+  "category": "Accessories",
+  "summary": "Count the days of Ramadan: move a peg each day. Day numbers 1-30 are raised under each hole. Single-nozzle printers: print each piece separately in its own colour, or everything in one colour.",
+  "poster": "models/ramadan-calendar-peg-board/poster.webp",
+  "preview": "models/ramadan-calendar-peg-board/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/ramadan-calendar-with-numbered-peg-board"
+  },
+  "price": 3.99,
+  "fit": "160.0 × 139.8 × 18.0 mm. Uncertain fit: peg clearance depends on printer calibration; if tight, scale the pegs to 97%. Optional hardware: cord or two small nails to hang (not included). Print as supplied at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/ramadan-calendar-with-numbered-peg-board"
+   },
+   "parts": [
+    {
+     "name": "Board",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Pegs Numbers",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "wall-key-plate",
+  "name": "Wall key plate",
+  "category": "Accessories",
+  "summary": "Entryway plate: screw it to the wall and hang key rings on the posts. Single-nozzle printers: change filament at 5.0 mm for the second colour, or print in one colour.",
+  "poster": "models/wall-key-plate/poster.webp",
+  "preview": "models/wall-key-plate/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/wall-key-plate-with-retaining-lips"
+  },
+  "price": 3.99,
+  "fit": "150.0 × 60.0 × 25.0 mm. Needs hardware: two 4 mm wood screws with wall plugs (not included). Print as supplied at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/wall-key-plate-with-retaining-lips"
+   },
+   "parts": [
+    {
+     "name": "Plate",
+     "material": "part0",
+     "color": "#e9e1cc",
+     "filament": "PLA"
+    },
+    {
+     "name": "Posts Stars",
+     "material": "part1",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "phone-stand-flat",
+  "name": "Phone stand",
+  "category": "Accessories",
+  "summary": "Desk stand for reading Qur'an apps, prayer times or video calls. Portrait or landscape; in portrait the phone can charge through the gap in the lip. Single-nozzle printers: change filament at 60.0 mm for the second colour, or print in one colour.",
+  "poster": "models/phone-stand-flat/poster.webp",
+  "preview": "models/phone-stand-flat/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/phone-stand-with-charging-cable-gap-ahamdy3"
+  },
+  "price": 3.99,
+  "fit": "75.0 × 78.0 × 66.0 mm. Uncertain fit: phones in very thick rugged cases (over 12 mm at the bottom edge) may not sit in the channel; measure before printing. Print as supplied at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/phone-stand-with-charging-cable-gap-ahamdy3"
+   },
+   "parts": [
+    {
+     "name": "Body",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Side Band",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
+ },
+ {
+  "id": "mat-corner-weights",
+  "name": "Travel mat corner weights (set of 4)",
+  "category": "Accessories",
+  "summary": "Set a block on each corner of a travel prayer mat to stop it curling. Print at 100% infill for weight: about 26 g per block, 105 g per set. The slicer estimate below is at default infill (about 9 g per block); at 100% infill expect about 105 g and a longer print.",
+  "poster": "models/mat-corner-weights/poster.webp",
+  "preview": "models/mat-corner-weights/preview.glb",
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/travel-prayer-mat-corner-weights-set-of-four"
+  },
+  "price": 3.99,
+  "fit": "82.0 × 82.0 × 15.0 mm. Uncertain fit: each block weighs only about 25-30 g in PLA at 100% infill; helps with curling, not with strong wind. Print as supplied at 0.2 mm layers with a 0.4 mm nozzle. No supports.",
+  "multicolor": {
+   "status": "available",
+   "geometry": "real",
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/travel-prayer-mat-corner-weights-set-of-four"
+   },
+   "parts": [
+    {
+     "name": "Blocks",
+     "material": "part0",
+     "color": "#2f5d50",
+     "filament": "PLA"
+    },
+    {
+     "name": "Stars",
+     "material": "part1",
+     "color": "#d8b45a",
+     "filament": "PLA"
+    }
+   ]
+  },
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending."
  }
 ]
