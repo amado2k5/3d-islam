@@ -2400,16 +2400,18 @@
   "date": null,
   "summary": "Qibla dial for a button compass, with a rotating pointer bezel",
   "poster": "models/inv-qibla-compass/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/gadget/qibla-compass-with-rotating-bezel"
+  },
   "preview": "models/inv-qibla-compass/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "Dial 90 × 90 mm and bezel 88 × 96 mm, both fit 180 mm beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -2434,7 +2436,9 @@
      "regions": "bezel: ring under its raised top"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/gadget/qibla-compass-with-rotating-bezel"
+   }
   },
   "print_guide": [
    "Print 2 plates: plate 1: bezel; plate 2: dial.",
@@ -2449,16 +2453,18 @@
   "date": null,
   "summary": "Twin-cylinder water-raising machine",
   "poster": "models/inv-jazari-pump/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/gadget/al-jazari-twin-cylinder-crank-pump"
+  },
   "preview": "models/inv-jazari-pump/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "All five parts on one plate, 150 × 120 mm.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -2476,7 +2482,9 @@
      "regions": "wheel, pin and both rods (whole parts)"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/gadget/al-jazari-twin-cylinder-crank-pump"
+   }
   },
   "print_guide": [
    "All parts (base, wheel, pin, rod-a, rod-b) print together on one plate.",
@@ -2491,16 +2499,18 @@
   "date": null,
   "summary": "9th-c. flight attempt figure",
   "poster": "models/inv-ibn-firnas/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/art/abbas-ibn-firnas-glider-and-stand"
+  },
   "preview": "models/inv-ibn-firnas/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "Glider (150 × 65 mm, with the stand tab) and stand print together on one plate, 150 × 115 mm.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -2525,7 +2535,9 @@
      "regions": "stand (whole part)"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/art/abbas-ibn-firnas-glider-and-stand"
+   }
   },
   "print_guide": [
    "All parts (glider, stand) print together on one plate.",
@@ -2690,16 +2702,18 @@
   "date": null,
   "summary": "Classic mosque roundel pair",
   "poster": "models/req-allah-muhammad/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/art/allah-and-muhammad-calligraphy-medallions"
+  },
   "preview": "models/req-allah-muhammad/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Print in one color or pause for a filament change at the raised details. Digital checks completed. Physical test print pending.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "Each medallion 110 × 110 mm: one per plate on 180 mm beds, or both together on 230 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -2717,7 +2731,9 @@
      "regions": "raised lettering, numbers and motifs above the colour-change height"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/art/allah-and-muhammad-calligraphy-medallions"
+   }
   },
   "print_guide": [
    "Print 2 plates: plate 1: allah; plate 2: muhammad.",
@@ -2770,16 +2786,18 @@
   "date": null,
   "summary": "Folding X-shaped Quran rest",
   "poster": "models/req-quran-stand/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/rehal-quran-stand-with-pierced-stars"
+  },
   "preview": "models/req-quran-stand/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "Each board 110 × 170 mm; one per plate on 180 mm beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -2797,7 +2815,9 @@
      "regions": "board B (whole part)"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/rehal-quran-stand-with-pierced-stars"
+   }
   },
   "print_guide": [
    "Print 2 plates: plate 1: board-a; plate 2: board-b.",
@@ -2812,16 +2832,18 @@
   "date": null,
   "summary": "Dish with a bead channel to keep a tasbih tidy",
   "poster": "models/req-tasbih/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/scalloped-tasbih-dish-with-eight-point-star"
+  },
   "preview": "models/req-tasbih/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "101 × 101 × 12 mm, fits any mainstream bed.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -2839,7 +2861,9 @@
      "regions": "dish and rim"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/scalloped-tasbih-dish-with-eight-point-star"
+   }
   },
   "print_guide": [
    "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class)). Not yet test-printed."
@@ -2853,16 +2877,18 @@
   "date": null,
   "summary": "Shadow art showing mosque silhouette",
   "poster": "models/req-mosque-shadow/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/home/octagonal-mosque-shadow-light-shade"
+  },
   "preview": "models/req-mosque-shadow/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "103 × 103 × 125 mm, fits 180 mm beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -2880,7 +2906,9 @@
      "regions": "shade with the mosque silhouette between the rings"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/home/octagonal-mosque-shadow-light-shade"
+   }
   },
   "print_guide": [
    "3 colours without AMS (model): slice at 0.2 mm layers with a 0.2 mm first layer and add a filament change at layer 21 (Z 4.2 mm) and layer 606 (Z 121.2 mm).",
@@ -2895,16 +2923,18 @@
   "date": null,
   "summary": "Small fast prints",
   "poster": "models/req-prayer-mat-keychain/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/gadget/prayer-mat-crescent-star-and-lantern-keychains"
+  },
   "preview": "models/req-prayer-mat-keychain/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Print in one color or pause for a filament change at the raised details. Digital checks completed. Physical test print pending.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "All four on one plate, 149 × 52 mm.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -2922,7 +2952,9 @@
      "regions": "raised lettering, numbers and motifs above the colour-change height"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/gadget/prayer-mat-crescent-star-and-lantern-keychains"
+   }
   },
   "print_guide": [
    "All parts (mat, crescent, star, lantern) print together on one plate.",
