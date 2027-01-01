@@ -43,8 +43,16 @@
 - **Tooling:** `finish_pieces()` for multi-part kits; `local_repair.py --native / --large-scale`; cache-busting for app.js and style.css.
 - **Tests:** all three suites pass (0 failures).
 
+## Batch 9 (2027-01-01): inventions, requested items, first calligraphy
+- **New generators, all validated** (native size for flat and functional items; 170/210 mm for the elephant, globe and armillary):
+  - zeena-countdown, arabesque-rosette-lamp, zeena-eid-sign
+  - inv-astrolabe (working 5-part kit, projection for 21.4° N), inv-qibla-compass, inv-armillary, inv-celestial-globe, inv-jazari-elephant, inv-jazari-pump (simplified moving model), inv-ibn-firnas
+  - req-quran-stand (cross-lap rehal), req-tasbih, req-mosque-shadow, req-prayer-mat-keychain, req-allah-muhammad
+- **Arabic text:** `_text.py` (HarfBuzz + Amiri, OFL). See `research/calligraphy-holds.md`.
+- `finish_pieces(relief_z=...)` gives two-tone previews for flat kits.
+
 ## Blockers (concrete)
-0. **Calligraphy items** (Ayat al-Kursi, Allah/Muhammad, 4 Quls, Eid sign) need an OFL Arabic font with shaping, and the Qur'an text needs verifying, before they can be generated.
+0. **Qur'anic text** (Ayat al-Kursi, the 4 Quls) is on hold: it needs human verification of the text and script, and a decision on size and harakat. See `research/calligraphy-holds.md`.
 1. **Marketplace sign-in, payouts and publishing:** owner only (in progress). Add each live URL with `tools/add_listing.py <id> <store> <url> --check`.
 2. **Test prints** of the parametric models before listing.
 3. **Photo gaps:** Hassan II and Sheikh Zayed (no usable Commons photos found by the auto harvest). Al-Nuri (Mosul): the harvest returned the Homs mosque, so it needs a targeted search.

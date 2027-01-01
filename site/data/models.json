@@ -602,13 +602,15 @@
   "location": null,
   "date": null,
   "summary": "Free-standing bilingual sign",
-  "poster": null,
+  "poster": "models/zeena-eid-sign/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/zeena-eid-sign/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "fit": "160 × 90 × 5 mm, fits 180 mm beds."
  },
  {
   "id": "zeena-bunting",
@@ -634,13 +636,15 @@
   "location": null,
   "date": null,
   "summary": "30-day advent-style calendar",
-  "poster": null,
+  "poster": "models/zeena-countdown/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/zeena-countdown/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Board and peg print together on one plate, 168 × 146 mm (fits 180 mm beds)."
  },
  {
   "id": "arabesque-girih-tile",
@@ -683,13 +687,15 @@
   "location": null,
   "date": null,
   "summary": "Shadow-casting lamp shade",
-  "poster": null,
+  "poster": "models/arabesque-rosette-lamp/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/arabesque-rosette-lamp/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "fit": "95 × 95 × 130 mm, fits 180 mm beds."
  },
  {
   "id": "arabesque-mashrabiya",
@@ -766,13 +772,15 @@
   "location": null,
   "date": null,
   "summary": "Working astrolabe after 10th-13th c. Islamic examples",
-  "poster": null,
+  "poster": "models/inv-astrolabe/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/inv-astrolabe/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Five flat parts, the largest 110 × 126 mm; print them on two plates on a 180 mm bed."
  },
  {
   "id": "inv-jazari-elephant",
@@ -781,13 +789,15 @@
   "location": null,
   "date": null,
   "summary": "Al-Jazari's 1206 water clock",
-  "poster": null,
+  "poster": "models/inv-jazari-elephant/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/inv-jazari-elephant/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Main file 147.6 × 75.9 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 208.3 × 107.2 × 240 mm fits 220 mm+ beds."
  },
  {
   "id": "inv-armillary",
@@ -796,13 +806,15 @@
   "location": null,
   "date": null,
   "summary": "Islamic observatory armillary sphere",
-  "poster": null,
+  "poster": "models/inv-armillary/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/inv-armillary/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Main file 141.7 × 141.7 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 200 × 200 × 240 mm fits 220 mm+ beds."
  },
  {
   "id": "inv-celestial-globe",
@@ -811,13 +823,15 @@
   "location": null,
   "date": null,
   "summary": "Islamic brass celestial globe",
-  "poster": null,
+  "poster": "models/inv-celestial-globe/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/inv-celestial-globe/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Main file 150.3 × 135.3 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 189 × 237.5 mm fits 220 mm+ beds."
  },
  {
   "id": "inv-qibla-compass",
@@ -826,13 +840,15 @@
   "location": null,
   "date": null,
   "summary": "Qibla finder with horizontal sundial",
-  "poster": null,
+  "poster": "models/inv-qibla-compass/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/inv-qibla-compass/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Dial 90 × 90 mm and bezel 88 × 96 mm, both fit 180 mm beds."
  },
  {
   "id": "inv-jazari-pump",
@@ -841,13 +857,15 @@
   "location": null,
   "date": null,
   "summary": "Twin-cylinder water-raising machine",
-  "poster": null,
+  "poster": "models/inv-jazari-pump/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/inv-jazari-pump/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "fit": "All five parts on one plate, 150 × 120 mm."
  },
  {
   "id": "inv-ibn-firnas",
@@ -856,13 +874,15 @@
   "location": null,
   "date": null,
   "summary": "9th-c. flight attempt figure",
-  "poster": null,
+  "poster": "models/inv-ibn-firnas/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/inv-ibn-firnas/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Glider and stand on one plate, 150 × 102 mm."
  },
  {
   "id": "req-kaaba",
@@ -920,13 +940,15 @@
   "location": null,
   "date": null,
   "summary": "Classic mosque roundel pair",
-  "poster": null,
+  "poster": "models/req-allah-muhammad/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/req-allah-muhammad/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Each medallion 110 × 110 mm: one per plate on 180 mm beds, or both together on 230 mm+ beds."
  },
  {
   "id": "req-4-quls",
@@ -950,13 +972,15 @@
   "location": null,
   "date": null,
   "summary": "Folding X-shaped Quran rest",
-  "poster": null,
+  "poster": "models/req-quran-stand/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/req-quran-stand/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Each board 110 × 170 mm; one per plate on 180 mm beds."
  },
  {
   "id": "req-tasbih",
@@ -965,13 +989,15 @@
   "location": null,
   "date": null,
   "summary": "Prayer bead holder",
-  "poster": null,
+  "poster": "models/req-tasbih/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/req-tasbih/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "fit": "101 × 101 × 12 mm, fits any mainstream bed."
  },
  {
   "id": "req-mosque-shadow",
@@ -980,13 +1006,15 @@
   "location": null,
   "date": null,
   "summary": "Shadow art showing mosque silhouette",
-  "poster": null,
+  "poster": "models/req-mosque-shadow/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/req-mosque-shadow/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "fit": "103 × 103 × 125 mm, fits 180 mm beds."
  },
  {
   "id": "req-prayer-mat-keychain",
@@ -995,12 +1023,14 @@
   "location": null,
   "date": null,
   "summary": "Small fast prints",
-  "poster": null,
+  "poster": "models/req-prayer-mat-keychain/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/req-prayer-mat-keychain/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "fit": "All four on one plate, 149 × 52 mm."
  }
 ]
