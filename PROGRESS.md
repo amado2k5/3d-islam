@@ -51,6 +51,15 @@
 - **Arabic text:** `_text.py` (HarfBuzz + Amiri, OFL). See `research/calligraphy-holds.md`.
 - `finish_pieces(relief_z=...)` gives two-tone previews for flat kits.
 
+## Batch 10 (2027-01-01): audit, listings, marketplace copy
+- **Live listings:** al-Masjid an-Nabawi and Quba Mosque on Cults3D at $3.99 (added without --check; Cults3D blocks automated checks).
+- **Audit of the 54 previews:** every preview has a generator, a poster, a listing note and a current PASS validation, except Masjid al-Haram, which is the owner-built package. The 12 models whose validation results were missing or out of date were re-validated (PASS).
+- **Bug fixed:** local_repair.py version folders collided when two parts were validated in the same second.
+- **Metadata fixes:** large-file height limits for the elephant, armillary, globe and crescent-star (they need 230–240 mm of build height, so not the Prusa MK4S).
+- **Hagia Sophia preview:** terracotta walls, a higher dome and drum buttresses; revalidated PASS at 170 and 210 mm.
+- **Marketplace descriptions:** `tools/make_descriptions.py` writes `research/listings/marketplace/<id>.md` (53 drafts: checks, dimensions, file list, settings, price) and builds private packages in `private-3d/<id>/package/`. Colour files were checked against the validated meshes (same extents and volume).
+- **Rights holds:** researched permission routes and public-domain alternatives (Koutoubia, Al-Badiyah or Wazir Khan, Wazir Khan, Demak); see RIGHTS-GAPS.md.
+
 ## Blockers (concrete)
 0. **Qur'anic text** (Ayat al-Kursi, the 4 Quls) is on hold: it needs human verification of the text and script, and a decision on size and harakat. See `research/calligraphy-holds.md`.
 1. **Marketplace sign-in, payouts and publishing:** owner only (in progress). Add each live URL with `tools/add_listing.py <id> <store> <url> --check`.

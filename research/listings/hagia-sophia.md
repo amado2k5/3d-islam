@@ -11,10 +11,12 @@ Single watertight body. Fixes made on the way: loose window ribs became floating
 
 ## Description (truthful)
 - The buttressed body and the central square bay.
-- The shallow main dome on a 40-facet drum with a moulded band. The 40 windows are suggested by the facets, not cut.
+- The main dome on a raised drum ringed by 20 buttresses, which suggest the window drum (the 40 windows are not cut). The dome springs at about 40 m to scale, so it stands clear of the hall.
 - Two half-domes on the east-west axis.
 - Four Ottoman pencil minarets with one to three balconies (stylised alike).
 Stylised and simplified, not survey-accurate. The building is a mosque again (since 2020) and a World Heritage site; keep titles neutral.
+
+Preview update (2027-01-01): terracotta wall colour, a higher dome and drum buttresses, so the preview reads clearly. Revalidated PASS at 170 and 210 mm.
 
 ## Print settings
 0.4 mm nozzle, 0.12–0.16 mm layers (minarets are tall and slender, so print slowly and use a brim), 3 walls, 10–15 % gyroid infill, PLA. No supports are expected.

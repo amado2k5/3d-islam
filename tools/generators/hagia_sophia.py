@@ -16,7 +16,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _lib import *
 
 OUT = private_out("~/private-3d/hagia-sophia/gen")
-COLORS = {"base": [170, 166, 158, 255], "stone": [214, 208, 196, 255], "lead": [120, 128, 138, 255]}
+COLORS = {"base": [170, 166, 158, 255], "stone": [206, 148, 118, 255], "lead": [120, 128, 138, 255]}
 g = {k: [] for k in COLORS}
 P = 3.0; Z = P - 0.4
 def add(b_t):
@@ -32,13 +32,16 @@ g["stone"].append(blk(W, L, BH, 0, 0, Z))
 for s in (-1, 1):                 # north/south buttresses
     for yy in (-L/4, L/4):
         g["stone"].append(blk(8, 14, BH + 10, s * (W/2 + 2), yy, Z))
-T = 31 * S; TH = 29 * S
+T = 31 * S; TH = 38 * S            # dome springs at about 40 m (the earlier 29 m made the dome read as sunk into the hall)
 g["stone"].append(blk(T, T, TH, 0, 0, Z))
 R = T / 2
 g["stone"].append(cyl(R, 3.4, 0, 0, Z + TH - 0.2, 40))
 # 40 window bays shown as a 40-facet drum with a moulded band (ribs left sub-0.8 mm slivers against the dome)
 g["stone"].append(cyl(R + 0.8, 1.2, 0, 0, Z + TH - 0.2, 40))
-g["lead"].append(dome(R, 0, 0, Z + TH + 3.0, rise=0.5, sections=40))
+g["lead"].append(dome(R, 0, 0, Z + TH + 3.0, rise=0.6, sections=40))
+for k in range(20):               # drum buttresses between the window bays (reads as the ribbed window drum)
+    a = 2 * math.pi * (k + 0.5) / 20
+    g["stone"].append(at(blk(2.0, 2.2, 4.4, 0, 0, 0), (R + 0.4) * math.cos(a), (R + 0.4) * math.sin(a), Z + TH - 0.2, rz=math.degrees(a)))
 for s in (-1, 1):                 # half-domes east and west
     g["stone"].append(blk(T, R, TH - 0.62 * R + 1.2, 0, s * (R + R / 2), Z))   # half-domes top out at the drum, below the main dome
     g["lead"].append(half_dome(R, 0, s * (T / 2 - 1.0), Z + TH + 1.0 - 0.62 * R, 90 * s, rise=0.62))

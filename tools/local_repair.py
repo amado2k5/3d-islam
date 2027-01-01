@@ -140,6 +140,10 @@ def main():
     g = in_git(a.out)
     if g: sys.exit(f"REFUSING to write inside git repository {g}. Choose a private folder such as ~/3d-private.")
     ver = a.version or time.strftime("v%Y%m%d-%H%M%S")
+    if not a.version:   # two runs in the same second (multi-part kits) must not overwrite each other's report
+        base_ver, n = ver, 1
+        while os.path.exists(os.path.join(os.path.abspath(a.out), a.id, ver)):
+            n += 1; ver = f"{base_ver}-{n}"
     out = os.path.join(os.path.abspath(a.out), a.id, ver); os.makedirs(out, exist_ok=True)
     up = a.up if a.up != "auto" else ("y" if a.input.lower().endswith((".glb", ".gltf")) else "z")
     t0 = time.time()

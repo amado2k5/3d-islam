@@ -597,7 +597,7 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 157.1 × 56.3 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 75.2 × 227.2 mm fits 220 mm+ beds."
+  "fit": "Main file 157.1 × 56.3 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 75.2 × 227.2 mm needs a 220 mm+ bed with at least 230 mm build height (not the Prusa MK4S, which is 220 mm tall)."
  },
  {
   "id": "zeena-eid-sign",
@@ -801,7 +801,7 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 147.6 × 75.9 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 208.3 × 107.2 × 240 mm fits 220 mm+ beds."
+  "fit": "Main file 147.6 × 75.9 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 208.3 × 107.2 × 240 mm needs a 220 mm+ bed with at least 240 mm build height (e.g. Bambu A1/P1S/X1, Creality K1C, Ender-3 V3 SE; not the Prusa MK4S, which is 220 mm tall)."
  },
  {
   "id": "inv-armillary",
@@ -818,7 +818,7 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 141.7 × 141.7 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 200 × 200 × 240 mm fits 220 mm+ beds."
+  "fit": "Main file 141.7 × 141.7 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 200 × 200 × 240 mm needs a 220 mm+ bed with at least 240 mm build height (e.g. Bambu A1/P1S/X1, Creality K1C, Ender-3 V3 SE; not the Prusa MK4S, which is 220 mm tall)."
  },
  {
   "id": "inv-celestial-globe",
@@ -835,7 +835,7 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 150.3 × 135.3 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 189 × 237.5 mm fits 220 mm+ beds."
+  "fit": "Main file 150.3 × 135.3 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 189 × 237.5 mm needs a 220 mm+ bed with at least 240 mm build height (e.g. Bambu A1/P1S/X1, Creality K1C, Ender-3 V3 SE; not the Prusa MK4S, which is 220 mm tall)."
  },
  {
   "id": "inv-qibla-compass",

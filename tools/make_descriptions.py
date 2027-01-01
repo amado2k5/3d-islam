@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""Build private sale packages and public marketplace descriptions from validated outputs.
+
+For every catalogue model that has a generator:
+- collects the latest PASS local_repair result for each generator output (stale results are refused),
+- assembles ~/private-3d/<id>/package/ (outside git): validated STL/3MF per size and, for multi-colour models,
+  per-colour STLs and a colour 3MF scaled with the same factor,
+- writes research/listings/marketplace/<id>.md (public text only: checks, dimensions, file list, settings).
+Usage: python3 tools/make_descriptions.py [--private ~/private-3d] [ids...]
+"""
+import argparse, glob, json, os, re, shutil, sys
+import trimesh
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ap = argparse.ArgumentParser(); ap.add_argument("--private", default=os.path.expanduser("~/private-3d")); ap.add_argument("ids", nargs="*")
+a = ap.parse_args()
+PRIV = os.path.abspath(a.private)
+assert not PRIV.startswith(ROOT), "packages must stay outside the git repo"
+models = json.load(open(os.path.join(ROOT, "site/data/models.json")))
+OUTD = os.path.join(ROOT, "research/listings/marketplace"); os.makedirs(OUTD, exist_ok=True)
+SIZE_LABEL = {"main-170": "main (170 mm class)", "large-210": "large (210 mm class)", "native": "native size", "large-x1.4": "large (x1.4)"}
+
+def section(md, title):
+    m = re.search(r"^## " + re.escape(title) + r".*?\n(.*?)(?=^## |\Z)", md, re.S | re.M)
+    return m.group(1).strip() if m else ""
+
+def mm(e): return " × ".join(f"{v:.1f}".rstrip("0").rstrip(".") for v in e) + " mm"
+
+def latest_results(i):
+    gen = os.path.join(PRIV, i, "gen"); best = {}
+    for rp in glob.glob(os.path.join(PRIV, i, "v*", "report.json")):
+        r = json.load(open(rp)); src = r.get("input", "")
+        if os.path.dirname(os.path.abspath(src)) != os.path.abspath(gen) or not os.path.exists(src):
+            continue
+        if os.path.getmtime(src) > os.path.getmtime(rp) + 1:
+            continue                                   # validated file was regenerated afterwards: stale
+        k = os.path.basename(src)
+        if k not in best or r["version"] > best[k][0]["version"]:
+            best[k] = (r, os.path.dirname(rp))
+    return best
+
+summary = []
+for m in models:
+    i = m["id"]
+    if a.ids and i not in a.ids: continue
+    gpy = os.path.join(ROOT, "tools/generators", i.replace("-", "_") + ".py")
+    note_p = os.path.join(ROOT, "research/listings", i + ".md")
+    if not os.path.exists(gpy) or not m.get("preview"):
+        continue
+    gen = os.path.join(PRIV, i, "gen")
+    if not os.path.exists(os.path.join(gen, "generator-report.json")):
+        summary.append((i, "SKIPPED", "no generator output in the private folder (e.g. an owner-built package)")); continue
+    rep = json.load(open(os.path.join(gen, "generator-report.json")))
+    res = latest_results(i)
+    pieces = rep.get("pieces") if isinstance(rep.get("pieces"), dict) else None
+    inputs = [f"{i}-{p}.stl" for p in pieces] if pieces else [f"{i}.stl"]
+    missing = [f for f in inputs if f not in res]
+    failing = [f for f in inputs if f in res and res[f][0]["verdict"] != "PASS"]
+    if missing or failing:
+        summary.append((i, "BLOCKED", f"missing={missing} failing={failing}")); continue
+    pkg = os.path.join(PRIV, i, "package")
+    shutil.rmtree(pkg, ignore_errors=True); os.makedirs(pkg)
+    files, dims, checks = [], [], []
+    colours = rep.get("colors", {})
+    multicolour = (not pieces) and len(colours) > 1
+    for f in inputs:
+        r, vdir = res[f]
+        piece = f[len(i) + 1:-4] if pieces else ""
+        for size, rr in r["results"].items():
+            stl = os.path.join(vdir, f"{i}-{size}.stl")
+            name = f"{i}-{piece + '-' if piece else ''}{size}.stl"
+            shutil.copy(stl, os.path.join(pkg, name)); files.append(name)
+            e = trimesh.load(stl).extents
+            wt = rr["wall_thickness"]
+            dims.append((piece or "model", SIZE_LABEL.get(size, size), mm(e)))
+            checks.append((piece or "model", SIZE_LABEL.get(size, size), wt.get("pct_below_min", 0), wt.get("p01_mm"), r["repaired_topology"]["watertight"], r["repaired_topology"]["components"]))
+            if multicolour:
+                s = rr["scale"]; sc = trimesh.Scene(); base = trimesh.load(os.path.join(gen, f"{i}.stl"))
+                off = None
+                for cname, rgba in colours.items():
+                    cm = trimesh.load(os.path.join(gen, f"{i}-{cname}.stl")); cm.apply_scale(s)
+                    if off is None:
+                        b = base.copy(); b.apply_scale(s); off = -b.bounds[0] * [1, 1, 1]; off[:2] -= b.extents[:2] / 2 * 0
+                    cm.apply_translation(off)
+                    cn = f"{i}-{size}-colour-{cname}.stl"; cm.export(os.path.join(pkg, cn)); files.append(cn)
+                    cm.visual = trimesh.visual.ColorVisuals(cm, face_colors=rgba); sc.add_geometry(cm, node_name=cname, geom_name=cname)
+                c3 = f"{i}-{size}-colour.3mf"; sc.export(os.path.join(pkg, c3)); files.append(c3)
+    if pieces and rep.get("plate_fits_170"):
+        shutil.copy(os.path.join(gen, f"{i}.stl"), os.path.join(pkg, f"{i}-all-parts-plate.stl")); files.append(f"{i}-all-parts-plate.stl")
+    note = open(note_p).read() if os.path.exists(note_p) else ""
+    desc = section(note, "Description")
+    prn = section(note, "Print settings")
+    if m["category"] != "Mosques":
+        prn = prn.replace(" Use a brim for tall minarets.", "")
+    worst = max(c[2] for c in checks)
+    lines = [f"# {m['name']}: marketplace description (draft, not published)", "",
+             f"**Title:** {m['name']} – 3D printable {'kit' if pieces else 'model'} | islam.museum", "",
+             "## Description", desc, "",
+             f"**Fits:** {m.get('fit', '')}", "",
+             "## What is in the download"]
+    lines += [f"- {f}" for f in sorted(files)]
+    if multicolour:
+        lines.append(f"- Colours: {', '.join(colours)} (per-colour STLs share one origin; load them together as one multi-part object, or open the colour 3MF).")
+    lines += ["", "## Dimensions (validated files)", "| Part | Size | Extents |", "|---|---|---|"]
+    lines += [f"| {p} | {s} | {d} |" for p, s, d in dims]
+    lines += ["", "## Digital checks (automated, tools/local_repair.py)",
+              "Each file is checked for a closed (watertight) manifold mesh with consistent winding, the body count and the bed fit, and by ray-cast wall thickness against a 0.8 mm minimum (fail if over 1 % of the surface or 25 mm² is thinner).",
+              "| Part | Size | Watertight | Bodies | Surface under 0.8 mm | 1st-percentile wall |", "|---|---|---|---|---|---|"]
+    lines += [f"| {p} | {s} | {'yes' if w else 'NO'} | {b} | {t} % | {q} mm |" for p, s, t, q, w, b in checks]
+    lines += ["", "These are digital checks only. **No physical test print has been made yet**; print settings are recommendations.", "",
+              "## Print settings", prn, "",
+              "## Price", "$3.99 on Cults3D, Thangs and MyMiniFactory; $5.00 on Printables (store minimum). MakerWorld and Thingiverse do not sell individual paid models. Creality Cloud: confirm fees at sign-in. See research/pricing.md.", "",
+              "## Licence and credits", "Personal use; selling prints or files is not permitted without permission. Designed by islam.museum (parametric generator). " + ("Arabic lettering uses the Amiri font (SIL Open Font License 1.1)." if "Amiri" in note else ""), ""]
+    open(os.path.join(OUTD, i + ".md"), "w").write("\n".join(lines))
+    summary.append((i, "OK", f"{len(files)} files, worst thin {worst} %"))
+for s in summary: print(*s)
+idx = ["# Marketplace descriptions (drafts)", "", "Generated by tools/make_descriptions.py from validated files. Packages stay private in ~/private-3d/<id>/package/.", "", "| Model | Status | Files |", "|---|---|---|"]
+idx += [f"| [{i}]({i}.md) | {st} | {info} |" if st == "OK" else f"| {i} | {st} | {info} |" for i, st, info in summary]
+if not a.ids:
+    open(os.path.join(OUTD, "README.md"), "w").write("\n".join(idx) + "\n")
