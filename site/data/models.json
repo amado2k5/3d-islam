@@ -1415,21 +1415,28 @@
   "fit": "Two parts: body 95 × 110 × 109 mm and lid 81 × 94 × 76 mm; each fits 180 mm beds (Bambu A1 mini and up). About 185 mm tall assembled.",
   "multicolor": {
    "status": "in-preparation",
-   "geometry": "planned",
+   "geometry": "real",
    "parts": [
     {
-     "name": "Frame",
-     "material": null,
+     "name": "Gold trim",
+     "material": "part0",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "base, window frames, lid, finial and ring"
+     "regions": "body, lid"
     },
     {
-     "name": "Window panels",
-     "material": null,
+     "name": "Blue glass walls",
+     "material": "part1",
      "color": "#2f7fb8",
      "filament": "PLA Translucent Blue",
-     "regions": "inset panels in each arch window (separate 1.2 mm insert bodies)"
+     "regions": "body"
+    },
+    {
+     "name": "Red roof",
+     "material": "part2",
+     "color": "#b8322f",
+     "filament": "PLA Matte Red",
+     "regions": "lid"
     }
    ],
    "listings": {}
@@ -1453,21 +1460,28 @@
   "fit": "Two parts: body 94 × 94 × 112 mm and lid 94 × 94 × 84 mm; each fits 180 mm beds. About 190 mm tall assembled.",
   "multicolor": {
    "status": "in-preparation",
-   "geometry": "planned",
+   "geometry": "real",
    "parts": [
     {
-     "name": "Body",
-     "material": null,
-     "color": "#c8963c",
-     "filament": "PLA Silk Bronze",
-     "regions": "pierced walls and lid"
-    },
-    {
-     "name": "Trim",
-     "material": null,
+     "name": "Black trim",
+     "material": "part0",
      "color": "#1d1d1f",
      "filament": "PLA Matte Black",
-     "regions": "base band, top collar and ring"
+     "regions": "body, lid"
+    },
+    {
+     "name": "Bronze body",
+     "material": "part1",
+     "color": "#b07a3c",
+     "filament": "PLA Silk Bronze",
+     "regions": "body, lid"
+    },
+    {
+     "name": "Gold trim",
+     "material": "part2",
+     "color": "#d6b25c",
+     "filament": "PLA Silk Gold",
+     "regions": "lid"
     }
    ],
    "listings": {}
@@ -1491,21 +1505,21 @@
   "fit": "All four fit on one plate under 170 mm; each ornament is about 20 × 21 × 50 mm.",
   "multicolor": {
    "status": "in-preparation",
-   "geometry": "planned",
+   "geometry": "real",
    "parts": [
     {
-     "name": "Lanterns",
-     "material": null,
+     "name": "Gold trim",
+     "material": "part0",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "bodies and caps"
+     "regions": "hex, octa, onion, cyl"
     },
     {
-     "name": "Panels",
-     "material": null,
+     "name": "Ruby glass",
+     "material": "part1",
      "color": "#b8322f",
-     "filament": "PLA Matte Red",
-     "regions": "raised side panels"
+     "filament": "PLA Translucent Red",
+     "regions": "hex, octa, onion, cyl"
     }
    ],
    "listings": {}
@@ -1719,21 +1733,21 @@
   "fit": "Main file 160 × 160 × 8 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 10.5 mm fits 220 mm+ beds.",
   "multicolor": {
    "status": "in-preparation",
-   "geometry": "planned",
+   "geometry": "real",
    "parts": [
     {
-     "name": "Back plate",
-     "material": null,
-     "color": "#e8dcc0",
-     "filament": "PLA Matte Ivory",
-     "regions": "4 mm plate"
-    },
-    {
-     "name": "Interlace",
-     "material": null,
+     "name": "Teal",
+     "material": "part0",
      "color": "#1f6f8b",
      "filament": "PLA Matte Teal",
-     "regions": "raised star-and-cross bands above 4 mm (layer colour change)"
+     "regions": "model"
+    },
+    {
+     "name": "Sand plate",
+     "material": "part1",
+     "color": "#e8dcc0",
+     "filament": "PLA Matte Sand",
+     "regions": "model"
     }
    ],
    "listings": {}
@@ -1757,21 +1771,21 @@
   "fit": "95 × 95 × 130 mm, fits 180 mm beds.",
   "multicolor": {
    "status": "in-preparation",
-   "geometry": "planned",
+   "geometry": "real",
    "parts": [
     {
-     "name": "Shade",
-     "material": null,
-     "color": "#efe6cf",
-     "filament": "PLA Translucent Natural",
-     "regions": "walls (glows)"
-    },
-    {
-     "name": "Rims",
-     "material": null,
+     "name": "Gold trim",
+     "material": "part0",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "top and bottom rims"
+     "regions": "model"
+    },
+    {
+     "name": "Glowing shade",
+     "material": "part1",
+     "color": "#efe6cf",
+     "filament": "PLA Translucent Natural",
+     "regions": "model"
     }
    ],
    "listings": {}
@@ -1795,21 +1809,21 @@
   "fit": "170 × 170 × 6.4 mm (fits 180 mm beds); large 210 × 210 × 7.9 mm.",
   "multicolor": {
    "status": "in-preparation",
-   "geometry": "planned",
+   "geometry": "real",
    "parts": [
     {
-     "name": "Lattice",
-     "material": null,
-     "color": "#8a5a34",
-     "filament": "PLA Wood-fill Walnut",
-     "regions": "lattice and frame"
-    },
-    {
-     "name": "Medallion",
-     "material": null,
+     "name": "Gold trim",
+     "material": "part0",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "centre star medallion face"
+     "regions": "model"
+    },
+    {
+     "name": "Walnut",
+     "material": "part1",
+     "color": "#8a5a34",
+     "filament": "PLA Wood-fill Walnut",
+     "regions": "model"
     }
    ],
    "listings": {}
@@ -1833,21 +1847,21 @@
   "fit": "Main file 170 × 170 × 34.9 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 43 mm fits 220 mm+ beds.",
   "multicolor": {
    "status": "in-preparation",
-   "geometry": "planned",
+   "geometry": "real",
    "parts": [
     {
-     "name": "Tray",
-     "material": null,
-     "color": "#6f4a2e",
-     "filament": "PLA Wood-fill",
-     "regions": "floor and walls"
-    },
-    {
-     "name": "Star",
-     "material": null,
+     "name": "Gold trim",
+     "material": "part0",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "central star compartment walls"
+     "regions": "model"
+    },
+    {
+     "name": "Walnut",
+     "material": "part1",
+     "color": "#8a5a34",
+     "filament": "PLA Wood-fill Walnut",
+     "regions": "model"
     }
    ],
    "listings": {}
@@ -1871,21 +1885,21 @@
   "fit": "Main file 170 × 170 × 26.4 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 32.6 mm fits 220 mm+ beds.",
   "multicolor": {
    "status": "in-preparation",
-   "geometry": "planned",
+   "geometry": "real",
    "parts": [
     {
-     "name": "Tray",
-     "material": null,
-     "color": "#c4964f",
-     "filament": "PLA Silk Brass",
-     "regions": "tray body"
+     "name": "Teal",
+     "material": "part0",
+     "color": "#1f6f8b",
+     "filament": "PLA Matte Teal",
+     "regions": "model"
     },
     {
-     "name": "Rosette",
-     "material": null,
-     "color": "#1f5f8b",
-     "filament": "PLA Matte Blue",
-     "regions": "raised rosette top layers"
+     "name": "Brass",
+     "material": "part1",
+     "color": "#c4964f",
+     "filament": "PLA Silk Brass",
+     "regions": "model"
     }
    ],
    "listings": {}
@@ -1909,21 +1923,14 @@
   "fit": "Main file 121.5 × 170 × 43 mm fits 180 mm beds (Bambu A1 mini and up). Large file 150 × 210 × 53.1 mm fits 220 mm+ beds.",
   "multicolor": {
    "status": "in-preparation",
-   "geometry": "planned",
+   "geometry": "real",
    "parts": [
     {
-     "name": "Tray",
-     "material": null,
+     "name": "Gold trim",
+     "material": "part0",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "crescent tray"
-    },
-    {
-     "name": "Star",
-     "material": null,
-     "color": "#f2ead8",
-     "filament": "PLA Matte Ivory",
-     "regions": "star accent"
+     "regions": "model"
     }
    ],
    "listings": {}
@@ -1950,18 +1957,32 @@
    "geometry": "real",
    "parts": [
     {
-     "name": "Base",
+     "name": "Brass",
      "material": "part0",
-     "color": "#f0ece1",
-     "filament": "PLA Matte Ivory White",
-     "regions": "plinth / ground plate / back plate"
+     "color": "#c4964f",
+     "filament": "PLA Silk Brass",
+     "regions": "mater, alidade, pin"
     },
     {
-     "name": "Raised details",
+     "name": "Black trim",
      "material": "part1",
-     "color": "#d6aa3c",
+     "color": "#1d1d1f",
+     "filament": "PLA Matte Black",
+     "regions": "plate"
+    },
+    {
+     "name": "Ivory",
+     "material": "part2",
+     "color": "#efe6cf",
+     "filament": "PLA Matte Ivory",
+     "regions": "plate"
+    },
+    {
+     "name": "Gold trim",
+     "material": "part3",
+     "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "raised lettering, numbers and motifs above the colour-change height"
+     "regions": "rete"
     }
    ],
    "listings": {}
@@ -2106,28 +2127,28 @@
   "fit": "Dial 90 × 90 mm and bezel 88 × 96 mm, both fit 180 mm beds.",
   "multicolor": {
    "status": "in-preparation",
-   "geometry": "planned",
+   "geometry": "real",
    "parts": [
     {
-     "name": "Dial",
-     "material": null,
-     "color": "#f2ead8",
-     "filament": "PLA Matte Ivory",
-     "regions": "dial disc"
-    },
-    {
-     "name": "Markings",
-     "material": null,
+     "name": "Black trim",
+     "material": "part0",
      "color": "#1d1d1f",
      "filament": "PLA Matte Black",
-     "regions": "raised ticks and letters (layer change at 9 mm)"
+     "regions": "dial, bezel"
     },
     {
-     "name": "Bezel",
-     "material": null,
+     "name": "Ivory",
+     "material": "part1",
+     "color": "#efe6cf",
+     "filament": "PLA Matte Ivory",
+     "regions": "dial"
+    },
+    {
+     "name": "Gold trim",
+     "material": "part2",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "rotating bezel (separate part)"
+     "regions": "bezel"
     }
    ],
    "listings": {}
@@ -2151,21 +2172,21 @@
   "fit": "All five parts on one plate, 150 × 120 mm.",
   "multicolor": {
    "status": "in-preparation",
-   "geometry": "planned",
+   "geometry": "real",
    "parts": [
     {
-     "name": "Base",
-     "material": null,
+     "name": "Walnut",
+     "material": "part0",
      "color": "#8a5a34",
-     "filament": "PLA Wood-fill",
-     "regions": "base and cylinders"
+     "filament": "PLA Wood-fill Walnut",
+     "regions": "base"
     },
     {
-     "name": "Mechanism",
-     "material": null,
+     "name": "Brass",
+     "material": "part1",
      "color": "#c4964f",
      "filament": "PLA Silk Brass",
-     "regions": "wheel, pin and rods (separate parts)"
+     "regions": "wheel, pin, rod-a, rod-b"
     }
    ],
    "listings": {}
@@ -2189,28 +2210,28 @@
   "fit": "Glider (150 × 65 mm, with the stand tab) and stand print together on one plate, 150 × 115 mm.",
   "multicolor": {
    "status": "in-preparation",
-   "geometry": "planned",
+   "geometry": "real",
    "parts": [
     {
-     "name": "Wing",
-     "material": null,
+     "name": "Walnut",
+     "material": "part0",
+     "color": "#8a5a34",
+     "filament": "PLA Wood-fill Walnut",
+     "regions": "glider"
+    },
+    {
+     "name": "Ivory",
+     "material": "part1",
      "color": "#efe6cf",
      "filament": "PLA Matte Ivory",
-     "regions": "wing frame"
+     "regions": "glider"
     },
     {
-     "name": "Ribs",
-     "material": null,
-     "color": "#8a5a34",
-     "filament": "PLA Wood-fill",
-     "regions": "raised feather ribs (layer change at 3 mm)"
-    },
-    {
-     "name": "Stand",
-     "material": null,
+     "name": "Black trim",
+     "material": "part2",
      "color": "#1d1d1f",
      "filament": "PLA Matte Black",
-     "regions": "stand (separate part)"
+     "regions": "stand"
     }
    ],
    "listings": {}
@@ -2441,21 +2462,21 @@
   "fit": "Each board 110 × 170 mm; one per plate on 180 mm beds.",
   "multicolor": {
    "status": "in-preparation",
-   "geometry": "planned",
+   "geometry": "real",
    "parts": [
     {
-     "name": "Board A",
-     "material": null,
+     "name": "Walnut",
+     "material": "part0",
      "color": "#8a5a34",
      "filament": "PLA Wood-fill Walnut",
-     "regions": "board A"
+     "regions": "board-a"
     },
     {
-     "name": "Board B",
-     "material": null,
+     "name": "Light wood",
+     "material": "part1",
      "color": "#c49a6c",
      "filament": "PLA Wood-fill Light",
-     "regions": "board B (contrasting X)"
+     "regions": "board-b"
     }
    ],
    "listings": {}
@@ -2479,21 +2500,21 @@
   "fit": "101 × 101 × 12 mm, fits any mainstream bed.",
   "multicolor": {
    "status": "in-preparation",
-   "geometry": "planned",
+   "geometry": "real",
    "parts": [
     {
-     "name": "Dish",
-     "material": null,
-     "color": "#3c6e5a",
-     "filament": "PLA Matte Green",
-     "regions": "dish body"
-    },
-    {
-     "name": "Star",
-     "material": null,
+     "name": "Gold trim",
+     "material": "part0",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "raised star above 3 mm"
+     "regions": "model"
+    },
+    {
+     "name": "Green dish",
+     "material": "part1",
+     "color": "#3c6e5a",
+     "filament": "PLA Matte Green",
+     "regions": "model"
     }
    ],
    "listings": {}
@@ -2517,21 +2538,21 @@
   "fit": "103 × 103 × 125 mm, fits 180 mm beds.",
   "multicolor": {
    "status": "in-preparation",
-   "geometry": "planned",
+   "geometry": "real",
    "parts": [
     {
-     "name": "Shade",
-     "material": null,
-     "color": "#efe6cf",
-     "filament": "PLA Translucent Natural",
-     "regions": "walls"
-    },
-    {
-     "name": "Rims",
-     "material": null,
+     "name": "Black trim",
+     "material": "part0",
      "color": "#1d1d1f",
      "filament": "PLA Matte Black",
-     "regions": "base and top rims"
+     "regions": "model"
+    },
+    {
+     "name": "Glowing shade",
+     "material": "part1",
+     "color": "#efe6cf",
+     "filament": "PLA Translucent Natural",
+     "regions": "model"
     }
    ],
    "listings": {}

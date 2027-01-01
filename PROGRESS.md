@@ -101,3 +101,9 @@
 1. **Marketplace sign-in, payouts and publishing:** owner only (in progress). Add each live URL with `tools/add_listing.py <id> <store> <url> --check`.
 2. **Test prints** of the parametric models before listing.
 3. **Photo gaps:** Hassan II and Sheikh Zayed (no usable Commons photos found by the auto harvest). Al-Nuri (Mosul): the harvest returned the Homs mosque, so it needs a targeted search.
+
+## Batch 14 — true multicolour kits (in preparation)
+- New tools/make_multicolor_kits.py splits each validated part into disjoint colour bodies. Each body must be watertight and non-overlapping, the bodies must rebuild the part's exact volume (so kit fits are unchanged), and no colour sliver may be under 0.8 mm. Outputs stay private in private-3d/<id>/mc/.
+- 16/16 pass: both fanoos, mini set, astrolabe, Ibn Firnas glider, qibla compass, Jazari pump, Qur'an stand, Alhambra panel, rosette lamp, mosque shadow, mashrabiya, three trays, tasbih. See research/listings/MULTICOLOR-KITS.md.
+- Previews, posters and models.json multicolor blocks updated (geometry: real, status: in-preparation). Listings and prices unchanged.
+- Not yet checked in a slicer by a human and not test-printed. The 4 held mosques and 2 Qur'anic-text items stay planned.

@@ -106,7 +106,7 @@ with socketserver.TCPServer(("127.0.0.1", 0), functools.partial(Q, directory=SIT
         m.goto(base + "#masjid-an-nabawi"); m.wait_for_selector("dialog[open]"); m.click("#tab-multi")
         check(m.locator("#mc-parts li").count() >= 2 and m.evaluate("document.querySelector('dialog').scrollWidth <= document.querySelector('dialog').clientWidth + 1"), "mobile: Multicolor tab usable without horizontal scroll")
         m.screenshot(path="/tmp/site-mobile-multi.png")
-        planned = next(x for x in data if x.get("preview") and x["multicolor"]["geometry"] == "planned")
+        planned = next(x for x in data if x["multicolor"]["geometry"] == "planned")
         m.goto(base + "#" + planned["id"]); m.wait_for_selector("dialog[open]"); m.click("#tab-multi")
         check(m.locator("#mc-parts input[type=color]").count() == 0 and m.locator("#mc-parts .swatch").count() == len(planned["multicolor"]["parts"]) and "Planned palette" in m.locator("#mc-geometry").inner_text(), f"planned palette shown without pickers ({planned['id']})")
         hold = next(x for x in data if x["multicolor"]["status"] == "on-hold")
