@@ -864,16 +864,18 @@
   "date": "1619",
   "summary": "Unique cream-tinted tile dome",
   "poster": "models/sheikh-lotfollah/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/sheikh-lotfollah-mosque-isfahan-cream-dome-and-tiled-portal"
+  },
   "preview": "models/sheikh-lotfollah/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 170 × 166.7 × 97.8 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 205.9 × 120.8 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -905,7 +907,9 @@
      "regions": "walls, arcades, minaret shafts"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/sheikh-lotfollah-mosque-isfahan-cream-dome-and-tiled-portal"
+   }
   }
  },
  {
@@ -916,16 +920,18 @@
   "date": "1907 (orig. 13th c.)",
   "summary": "Largest mud-brick building in the world",
   "poster": "models/djenne/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/great-mosque-of-djenne-mali-earthen-architecture"
+  },
   "preview": "models/djenne/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 170 × 150 × 58.4 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 185.3 × 72.1 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -943,7 +949,9 @@
      "regions": "mud-plaster walls, towers and toron beams"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/great-mosque-of-djenne-mali-earthen-architecture"
+   }
   }
  },
  {
