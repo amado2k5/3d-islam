@@ -339,16 +339,18 @@
   "date": "715",
   "summary": "One of the oldest and largest early mosques",
   "poster": "models/umayyad-mosque/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/umayyad-mosque-of-damascus-courtyard-and-three-minarets"
+  },
   "preview": "models/umayyad-mosque/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 170 × 109.3 × 81.4 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 135.1 × 100.6 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -373,7 +375,9 @@
      "regions": "walls, arcades, minaret shafts"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/umayyad-mosque-of-damascus-courtyard-and-three-minarets"
+   }
   }
  },
  {
@@ -513,16 +517,18 @@
   "date": "970",
   "summary": "Seat of the oldest continuously operating university",
   "poster": "models/al-azhar/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/al-azhar-mosque-cairo-courtyard-and-five-minarets"
+  },
   "preview": "models/al-azhar/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 129 × 170 × 52.9 mm fits 180 mm beds (Bambu A1 mini and up). Large file 159.4 × 210 × 65.4 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -547,7 +553,9 @@
      "regions": "walls, arcades, minaret shafts"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/al-azhar-mosque-cairo-courtyard-and-five-minarets"
+   }
   }
  },
  {
