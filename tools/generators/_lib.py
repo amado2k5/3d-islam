@@ -187,3 +187,32 @@ def merlons(x0, x1, y, z0, size=1.6, along="x"):
         c = x0 + size + i * 2 * size
         out.append(blk(size, size, size, c, y, z0) if along == "x" else blk(size, size, size, y, c, z0))
     return out
+
+def ottoman_minaret(x, y, z0, height, balconies, shaft_r=2.4, base_w=6.0, sections=12):
+    """Ottoman 'pencil' minaret: square base, polygonal shaft, balconies (slab 1.2 mm over a corbel step),
+    short upper shaft, 1.2 mm collar, tall conical cap, finial. Returns (body, tips)."""
+    body, tips = [], []
+    bh = height * 0.10
+    body.append(blk(base_w, base_w, bh, x, y, z0))
+    body.append(frustum(base_w * 0.5, shaft_r + 0.3, height * 0.04, x, y, z0 + bh - 0.2, sections))   # transition
+    top = height * 0.80
+    body.append(cyl(shaft_r, top - bh, x, y, z0 + bh, sections))
+    for f in balconies:
+        hz = z0 + height * f
+        body.append(cyl(shaft_r + 0.4, 0.8, x, y, hz - 0.8, 16))
+        body.append(cyl(shaft_r + 0.9, 1.2, x, y, hz, 16))
+    ur = max(shaft_r * 0.8, 1.6)
+    body.append(cyl(ur, height * 0.05, x, y, z0 + top - 0.3, sections))
+    cz = z0 + top + height * 0.05 - 0.5
+    body.append(cyl(ur + 0.5, 1.2, x, y, cz, 16))
+    tips.append(at(cone(radius=ur + 0.5, height=height * 0.14, sections=16), x, y, cz + 1.0))
+    tips.append(cyl(0.9, height * 0.03 + height * 0.14 * 0.45, x, y, cz + 1.0 + height * 0.14 * 0.55, 12))   # rod covers the slender cone tip
+    tips.append(at(trimesh.creation.icosphere(subdivisions=2, radius=1.2), x, y, cz + height * 0.17 + 0.6))
+    return body, tips
+
+def half_dome(r, x, y, z0, facing_deg, rise=1.0, sections=48):
+    """Half dome whose open (flat) side faces away from facing_deg; the curved side points to facing_deg."""
+    d = dome(r, 0, 0, 0, rise=rise, sections=sections)
+    n = [math.cos(math.radians(facing_deg)), math.sin(math.radians(facing_deg)), 0]
+    d = d.slice_plane([0, 0, 0], n, cap=True)
+    return at(d, x, y, z0)
