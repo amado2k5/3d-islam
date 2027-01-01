@@ -1,6 +1,6 @@
-# Tasbih Counter / Bead Organizer: marketplace description (draft, not published)
+# Tasbih Bead Dish: marketplace description (draft, not published)
 
-**Title:** Tasbih Counter / Bead Organizer – 3D printable model | islam.museum
+**Title:** Tasbih Bead Dish – 3D printable model | islam.museum
 
 ## Description
 A 100 mm scalloped dish with a circular channel that keeps a 33- or 99-bead tasbih tidy, and a raised 8-point star centre. It does not count beads.
@@ -9,7 +9,18 @@ Original islam.museum design (not a replica), so no third-party image rights are
 **Fits:** 101 × 101 × 12 mm, fits any mainstream bed.
 
 ## What is in the download
+- multicolour/req-tasbih-colour-gold.stl
+- multicolour/req-tasbih-colour-green.stl
+- multicolour/req-tasbih-colour.3mf
 - req-tasbih-native.stl
+
+## Multicolour edition (in preparation)
+Per-part colour files are in the multicolour/ folder: one STL per colour with a shared origin, plus a colour 3MF per part. They rebuild each part exactly, so fits do not change. Load a part's colour STLs together as one multi-part object (or open its 3MF) and assign the filaments below. Where only horizontal colour changes are used, a single-nozzle printer can follow the listed Z heights with a filament-change pause (check the layer in the slicer preview first).
+| Part | Colours |
+|---|---|
+| model | multi-material printer (AMS/MMU) needed: PLA Silk Gold (inlay), PLA Matte Green (rest) |
+
+The multicolour edition has passed digital checks only; it has not yet been opened in a slicer by a person or test-printed.
 
 ## Dimensions (validated files)
 | Part | Size | Extents |

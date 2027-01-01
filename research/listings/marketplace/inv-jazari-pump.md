@@ -15,9 +15,37 @@ Original simplified design after al-Jazari's description; not a reconstruction.
 - inv-jazari-pump-rod-a-native.stl
 - inv-jazari-pump-rod-b-native.stl
 - inv-jazari-pump-wheel-native.stl
+- multicolour/inv-jazari-pump-base-colour-walnut.stl
+- multicolour/inv-jazari-pump-base-colour.3mf
+- multicolour/inv-jazari-pump-pin-colour-brass.stl
+- multicolour/inv-jazari-pump-pin-colour.3mf
+- multicolour/inv-jazari-pump-rod-a-colour-brass.stl
+- multicolour/inv-jazari-pump-rod-a-colour.3mf
+- multicolour/inv-jazari-pump-rod-b-colour-brass.stl
+- multicolour/inv-jazari-pump-rod-b-colour.3mf
+- multicolour/inv-jazari-pump-wheel-colour-brass.stl
+- multicolour/inv-jazari-pump-wheel-colour.3mf
 
 ## Assembly
 Push the printed pin through the wheel (5.3 mm bore, turns freely) into the 5.4 mm hole in the axle post. Hook each rod's eye over the wheel's crank pin and slide the other end into a cylinder. It is a loose display linkage, not a working pump.
+
+## Print plan
+One plate on a 170 mm bed (fits any 180 × 180 mm printer). Print each plate once; the parts are already laid flat in their print orientation.
+| Plate | File | Parts |
+|---|---|---|
+| Plate 1 | inv-jazari-pump-all-parts-plate.stl | base, wheel, pin, rod-a, rod-b |
+
+## Multicolour edition (in preparation)
+Per-part colour files are in the multicolour/ folder: one STL per colour with a shared origin, plus a colour 3MF per part. They rebuild each part exactly, so fits do not change. Load a part's colour STLs together as one multi-part object (or open its 3MF) and assign the filaments below. Where only horizontal colour changes are used, a single-nozzle printer can follow the listed Z heights with a filament-change pause (check the layer in the slicer preview first).
+| Part | Colours |
+|---|---|
+| base | PLA Wood-fill Walnut only |
+| pin | PLA Silk Brass only |
+| rod-a | PLA Silk Brass only |
+| rod-b | PLA Silk Brass only |
+| wheel | PLA Silk Brass only |
+
+The multicolour edition has passed digital checks only; it has not yet been opened in a slicer by a person or test-printed.
 
 ## Dimensions (validated files)
 | Part | Size | Extents |

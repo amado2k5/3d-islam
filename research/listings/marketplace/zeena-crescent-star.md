@@ -6,7 +6,7 @@
 A standing crescent 10 mm thick holding an 8-point star on a bridge, on an oval stepped base. Two colours (base and moon).
 Original islam.museum design (not a replica), so no third-party image rights are involved.
 
-**Fits:** Main file 157.1 × 56.3 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 75.2 × 227.2 mm fits 220 mm+ beds.
+**Fits:** Main file 157.1 × 56.3 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 75.2 × 227.2 mm needs a 220 mm+ bed with at least 230 mm build height (not the Prusa MK4S, which is 220 mm tall).
 
 ## What is in the download
 - zeena-crescent-star-large-210-colour-base.stl

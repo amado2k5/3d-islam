@@ -18,6 +18,12 @@ Original islam.museum design (not a replica), so no third-party image rights are
 ## Assembly
 Fit a split ring (not included) through the 4 mm hole in each keychain.
 
+## Print plan
+One plate on a 170 mm bed (fits any 180 × 180 mm printer). Print each plate once; the parts are already laid flat in their print orientation.
+| Plate | File | Parts |
+|---|---|---|
+| Plate 1 | req-prayer-mat-keychain-all-parts-plate.stl | mat, crescent, star, lantern |
+
 ## Dimensions (validated files)
 | Part | Size | Extents |
 |---|---|---|

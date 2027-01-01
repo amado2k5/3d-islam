@@ -9,8 +9,19 @@ Original islam.museum design (not a replica), so no third-party image rights are
 **Fits:** Main file 170 × 170 × 26.4 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 32.6 mm fits 220 mm+ beds.
 
 ## What is in the download
+- multicolour/tray-moroccan-colour-brass.stl
+- multicolour/tray-moroccan-colour-teal.stl
+- multicolour/tray-moroccan-colour.3mf
 - tray-moroccan-large-210.stl
 - tray-moroccan-main-170.stl
+
+## Multicolour edition (in preparation)
+Per-part colour files are in the multicolour/ folder: one STL per colour with a shared origin, plus a colour 3MF per part. They rebuild each part exactly, so fits do not change. Load a part's colour STLs together as one multi-part object (or open its 3MF) and assign the filaments below. Where only horizontal colour changes are used, a single-nozzle printer can follow the listed Z heights with a filament-change pause (check the layer in the slicer preview first).
+| Part | Colours |
+|---|---|
+| model | start PLA Silk Brass; change to PLA Matte Teal at Z = 4.6 mm (or AMS/MMU) |
+
+The multicolour edition has passed digital checks only; it has not yet been opened in a slicer by a person or test-printed.
 
 ## Dimensions (validated files)
 | Part | Size | Extents |

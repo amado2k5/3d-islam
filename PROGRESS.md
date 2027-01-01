@@ -107,3 +107,16 @@
 - 16/16 pass: both fanoos, mini set, astrolabe, Ibn Firnas glider, qibla compass, Jazari pump, Qur'an stand, Alhambra panel, rosette lamp, mosque shadow, mashrabiya, three trays, tasbih. See research/listings/MULTICOLOR-KITS.md.
 - Previews, posters and models.json multicolor blocks updated (geometry: real, status: in-preparation). Listings and prices unchanged.
 - Not yet checked in a slicer by a human and not test-printed. The 4 held mosques and 2 Qur'anic-text items stay planned.
+
+## Batch 15: multicolour gallery audit and kit print plans
+- New tools/audit_multicolor.py writes research/listings/MULTICOLOR-AUDIT.md. For every real multicolour entry it checks that each gallery part names a material that exists and is used in preview.glb, that colours match, that names and colours are unique, and that material partN matches the N-th printable colour body (shape within 1 mm, same colour). Result: 0 findings.
+- Fixed:
+  - The crescent tray's raised star had been placed outside the tray, so it did not exist in the print file. It is now on the floor, revalidated (PASS) and given an ivory inlay. The kit tool now fails when a colour rule selects nothing.
+  - The zeena-countdown preview had lost its relief when simplified (bounds off by up to 14 mm). make_preview now tries a low-tolerance manifold simplify first and stops with an error if the bounds move by 1 mm or more.
+  - Masjid al-Haram preview material colours now match the listed filaments. Its Cults3D listing is unchanged.
+  - Kit part names and regions are now specific to each item (for example "Black engraved lines" on the astrolabe plate instead of "Black trim").
+- Print instructions:
+  - Every kit description now has a Print plan table (plate, file, parts), including single-part plates.
+  - The 16 multicolour kits also have a per-part colour plan with Z heights for filament-change pauses, where only horizontal splits are used. Inlays are marked as needing AMS/MMU.
+  - The multicolour files are copied into the private package/multicolour/. The colour plans are in research/listings/multicolor-kits.json.
+- Listings, prices and multicolour links are unchanged for all 60 entries.

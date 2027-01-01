@@ -53,12 +53,56 @@ SPEC = {
  "arabesque-mashrabiya": {"model": [("gold", ("poly", sbox(-80.5, -80.5, 80.5, 80.5).difference(sbox(-72, -72, 72, 72)), -1)), ("walnut", "rest")]},
  "tray-dates": {"model": [("gold", ("poly", K(34).buffer(0.3).difference(K(34).buffer(-2.7)), 2.2)), ("walnut", "rest")]},
  "tray-moroccan": {"model": [("teal", ("z>", 4.6)), ("brass", "rest")]},
- "tray-crescent": {"model": [("ivory", ("poly", K(10.3, 60, 0).intersection(Point(0, 0).buffer(1000)), 2.2)), ("gold", "rest")]},
+ "tray-crescent": {"model": [("ivory", ("apoly", K(10.3, -56, 0), 2.2)), ("gold", "rest")]},
  "req-tasbih": {"model": [("gold", ("poly", K(16.3), 3.0)), ("green", "rest")]},
 }
-NAMES = {"gold": "Gold trim", "brass": "Brass", "bronze": "Bronze body", "blue-glass": "Blue glass walls", "red": "Red roof", "black": "Black trim",
-         "ivory": "Ivory", "natural": "Glowing shade", "teal": "Teal", "walnut": "Walnut", "light-wood": "Light wood", "green": "Green dish",
-         "sand": "Sand plate", "ruby-glass": "Ruby glass"}
+
+# Per-item names and regions for the gallery (checked against the split bodies' heights and volumes).
+LBL = {
+ ("fanoos-classic", "gold"): ("Gold frame", "body: base band and top band; lid: finial"),
+ ("fanoos-classic", "blue-glass"): ("Blue glass walls", "body: window walls between the gold bands"),
+ ("fanoos-classic", "red"): ("Red roof", "lid: the roof"),
+ ("fanoos-moroccan", "black"): ("Black base rings", "body: bottom ring; lid: bottom rim"),
+ ("fanoos-moroccan", "bronze"): ("Bronze pierced walls", "body and lid: pierced walls between the black rings"),
+ ("fanoos-moroccan", "gold"): ("Gold finial", "lid: finial"),
+ ("fanoos-mini-set", "gold"): ("Gold rims and caps", "all four lanterns: base rim and top cap"),
+ ("fanoos-mini-set", "ruby-glass"): ("Ruby glass walls", "all four lanterns: walls between the rims"),
+ ("inv-astrolabe", "brass"): ("Brass mater, alidade and pin", "mater, alidade and pin (whole parts)"),
+ ("inv-astrolabe", "black"): ("Black engraved lines", "plate: raised projection lines (top 0.6 mm)"),
+ ("inv-astrolabe", "ivory"): ("Ivory plate", "plate: the disc under the lines"),
+ ("inv-astrolabe", "gold"): ("Gold rete", "rete (whole part)"),
+ ("inv-ibn-firnas", "walnut"): ("Walnut ribs", "glider: raised ribs (top 1 mm)"),
+ ("inv-ibn-firnas", "ivory"): ("Ivory wing", "glider: wing and body under the ribs"),
+ ("inv-ibn-firnas", "black"): ("Black stand", "stand (whole part)"),
+ ("inv-qibla-compass", "black"): ("Black markings", "dial: raised markings (top 0.8 mm); bezel: raised top (top 1 mm)"),
+ ("inv-qibla-compass", "ivory"): ("Ivory dial", "dial: the disc under the markings"),
+ ("inv-qibla-compass", "gold"): ("Gold bezel", "bezel: ring under its raised top"),
+ ("inv-jazari-pump", "walnut"): ("Walnut base", "base (whole part)"),
+ ("inv-jazari-pump", "brass"): ("Brass mechanism", "wheel, pin and both rods (whole parts)"),
+ ("req-quran-stand", "walnut"): ("Walnut board A", "board A (whole part)"),
+ ("req-quran-stand", "light-wood"): ("Light wood board B", "board B (whole part)"),
+ ("arabesque-alhambra-panel", "teal"): ("Teal raised pattern", "raised pattern above 4 mm"),
+ ("arabesque-alhambra-panel", "sand"): ("Sand backing plate", "backing plate up to 4 mm"),
+ ("arabesque-rosette-lamp", "gold"): ("Gold base and top rings", "bottom 5 mm and top 5 mm"),
+ ("arabesque-rosette-lamp", "natural"): ("Glowing shade", "pierced shade between the rings"),
+ ("req-mosque-shadow", "black"): ("Black base and top rings", "bottom 4 mm and top 4 mm"),
+ ("req-mosque-shadow", "natural"): ("Glowing shade", "shade with the mosque silhouette between the rings"),
+ ("arabesque-mashrabiya", "gold"): ("Gold frame", "outer frame (8.5 mm wide, full height)"),
+ ("arabesque-mashrabiya", "walnut"): ("Walnut lattice", "lattice inside the frame"),
+ ("tray-dates", "gold"): ("Gold star outline", "8-point star outline (3 mm band above the floor)"),
+ ("tray-dates", "walnut"): ("Walnut tray", "floor, walls and the rest"),
+ ("tray-moroccan", "teal"): ("Teal upper tray", "everything above 4.6 mm"),
+ ("tray-moroccan", "brass"): ("Brass base", "floor and base up to 4.6 mm"),
+ ("tray-crescent", "ivory"): ("Ivory star", "raised 8-point star on the floor"),
+ ("tray-crescent", "gold"): ("Gold tray", "floor, walls and rim"),
+ ("req-tasbih", "gold"): ("Gold star", "raised star in the centre (above 3 mm)"),
+ ("req-tasbih", "green"): ("Green dish", "dish and rim"),
+}
+def how(rule):
+    if rule == "rest": return {"kind": "rest"}
+    if rule[0] == "z<": return {"kind": "below", "z_mm": rule[1]}
+    if rule[0] == "z>": return {"kind": "above", "z_mm": rule[1]}
+    return {"kind": "inlay"}          # vertical prism: needs a multi-material printer (AMS/MMU/toolchanger)
 
 def man(m):
     m = m.copy(); m.merge_vertices(); return mf.Manifold(mf.Mesh(vert_properties=np.asarray(m.vertices, np.float32), tri_verts=np.asarray(m.faces, np.uint32)))
@@ -68,14 +112,16 @@ def cutter(rule, b):
     lo, hi = b[0] - 5, b[1] + 5; cx, cy = (b[0][0] + b[1][0]) / 2, (b[0][1] + b[1][1]) / 2; z0 = b[0][2]
     if rule[0] == "z>": return mf.Manifold.cube([hi[0] - lo[0], hi[1] - lo[1], hi[2] - z0 - rule[1]]).translate([lo[0], lo[1], z0 + rule[1]])
     if rule[0] == "z<": return mf.Manifold.cube([hi[0] - lo[0], hi[1] - lo[1], rule[1] + 5]).translate([lo[0], lo[1], z0 - 5])
-    if rule[0] == "poly":
+    if rule[0] in ("poly", "apoly"):   # poly: centred on the part's bbox; apoly: generator coordinates
         from _pattern import extrude
         from shapely import affinity
-        g = affinity.translate(rule[1], cx, cy)
+        g = affinity.translate(rule[1], cx, cy) if rule[0] == "poly" else rule[1]
         return man(extrude(g, hi[2] - z0 - rule[2] + 5, z0 + rule[2]))
     raise ValueError(rule)
 
 rows, report = [], {}
+PLAN_P = os.path.join(ROOT, "research/listings/multicolor-kits.json")
+plan = json.load(open(PLAN_P)) if os.path.exists(PLAN_P) else {}
 models = json.load(open(os.path.join(ROOT, "site/data/models.json")))
 for i, spec in SPEC.items():
     if a.ids and i not in a.ids: continue
@@ -89,6 +135,8 @@ for i, spec in SPEC.items():
             left = left - piece if rule != "rest" else mf.Manifold()
             if piece.volume() > 1e-6:
                 bodies[col] = (bodies[col] + piece) if col in bodies else piece
+            else:
+                issues.append(f"{part}/{col} rule {rule if rule == 'rest' else rule[0]} selects nothing")
         sc = trimesh.Scene()
         for col, bm in bodies.items():
             mesh = tm(bm)
@@ -122,12 +170,14 @@ for i, spec in SPEC.items():
         for m in models:
             if m["id"] == i:
                 m["multicolor"].update(geometry="real", status="in-preparation",
-                    parts=[{"name": NAMES[c], "material": f"part{n}", "color": F[c][0], "filament": F[c][1],
-                            "regions": ", ".join(f"{p}" for p, rl in spec.items() if any(cc == c for cc, _ in rl))} for n, c in enumerate(colours_used)])
+                    parts=[{"name": LBL[(i, c)][0], "material": f"part{n}", "color": F[c][0], "filament": F[c][1],
+                            "regions": LBL[(i, c)][1]} for n, c in enumerate(colours_used)])
+        plan[i] = {p: [dict(colour=c, filament=F[c][1], **how(rl)) for c, rl in rules] for p, rules in spec.items()}
     rows.append(f"| {i} | {len(spec)} | {', '.join(F[c][1] for c in colours_used)} | {'PASS' if ok else 'FIX: ' + '; '.join(issues)} |")
     print(rows[-1], flush=True)
 json.dump(models, open(os.path.join(ROOT, "site/data/models.json"), "w"), ensure_ascii=False, indent=1)
 open(os.path.join(ROOT, "site/data/models.json"), "a").write("\n")
+json.dump(plan, open(PLAN_P, "w"), indent=1, sort_keys=True); open(PLAN_P, "a").write("\n")
 if not a.ids:
     open(os.path.join(ROOT, "research/listings/MULTICOLOR-KITS.md"), "w").write("\n".join([
         "# Multicolour editions for the former 'planned palette' models", "",

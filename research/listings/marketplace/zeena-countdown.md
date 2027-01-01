@@ -16,6 +16,12 @@ Original islam.museum design (not a replica), so no third-party image rights are
 ## Assembly
 Each night of Ramadan, move the crescent peg (5.0 mm pin) to the next numbered hole (5.4 mm).
 
+## Print plan
+One plate on a 170 mm bed (fits any 180 × 180 mm printer). Print each plate once; the parts are already laid flat in their print orientation.
+| Plate | File | Parts |
+|---|---|---|
+| Plate 1 | zeena-countdown-all-parts-plate.stl | board, peg |
+
 ## Dimensions (validated files)
 | Part | Size | Extents |
 |---|---|---|

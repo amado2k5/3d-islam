@@ -31,7 +31,15 @@ out = trimesh.Scene()
 for i, g in enumerate(geoms):
     color = g.visual.face_colors[0]
     target = budget.get(i, len(g.faces))
-    for _ in range(6):                       # simplify until the budget is met (one pass can undershoot)
+    ref = g.bounds.copy()
+    if len(g.faces) > target:                # manifold simplify with a small tolerance keeps thin relief and lettering intact
+        import manifold3d as mf
+        M = mf.Manifold(mf.Mesh(vert_properties=np.asarray(g.vertices, np.float32), tri_verts=np.asarray(g.faces, np.uint32)))
+        for e in (0.02, 0.05, 0.1, 0.2, 0.3):
+            o = M.simplify(e).to_mesh()
+            if len(o.tri_verts) and len(o.tri_verts) <= target:
+                g = trimesh.Trimesh(o.vert_properties[:, :3], o.tri_verts, process=True); break
+    for _ in range(6):                       # quadric passes until the budget is met (one pass can undershoot)
         if len(g.faces) <= target:
             break
         v, f = fast_simplification.simplify(np.asarray(g.vertices, np.float32), np.asarray(g.faces, np.int32), min(0.95, 1 - 0.9 * target / len(g.faces)))
@@ -41,6 +49,8 @@ for i, g in enumerate(geoms):
         import manifold3d as mf
         man = mf.Manifold(mf.Mesh(vert_properties=np.asarray(g.vertices, np.float32), tri_verts=np.asarray(g.faces, np.uint32))).simplify(eps)
         o = man.to_mesh(); g = trimesh.Trimesh(o.vert_properties[:, :3], o.tri_verts, process=True); eps *= 1.6
+    dev = float(np.abs(g.bounds - ref).max())
+    assert dev < 1.0, f"part{i}: simplification moved the bounds by {dev:.1f} mm; raise --faces or simplify the source"
     g.visual = trimesh.visual.ColorVisuals(g, face_colors=color)
     out.add_geometry(g, geom_name=f"part{i}")
 out.apply_transform(trimesh.transformations.rotation_matrix(-math.pi / 2, [1, 0, 0]))

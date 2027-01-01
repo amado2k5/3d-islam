@@ -15,6 +15,13 @@ Original layout; the font is Amiri (OFL 1.1, https://github.com/aliftype/amiri).
 ## Assembly
 Hang each medallion on a screw head using the keyhole slot on the back.
 
+## Print plan
+2 plates on a 170 mm bed (fits any 180 × 180 mm printer). Print each plate once; the parts are already laid flat in their print orientation.
+| Plate | File | Parts |
+|---|---|---|
+| Plate 1 | req-allah-muhammad-allah-native.stl | allah |
+| Plate 2 | req-allah-muhammad-muhammad-native.stl | muhammad |
+
 ## Dimensions (validated files)
 | Part | Size | Extents |
 |---|---|---|

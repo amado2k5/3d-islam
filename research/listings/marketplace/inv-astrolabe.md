@@ -15,9 +15,40 @@ Original islam.museum design after the historic astrolabe form. The projection i
 - inv-astrolabe-plate-native.stl
 - inv-astrolabe-printplate-1.stl
 - inv-astrolabe-rete-native.stl
+- multicolour/inv-astrolabe-alidade-colour-brass.stl
+- multicolour/inv-astrolabe-alidade-colour.3mf
+- multicolour/inv-astrolabe-mater-colour-brass.stl
+- multicolour/inv-astrolabe-mater-colour.3mf
+- multicolour/inv-astrolabe-pin-colour-brass.stl
+- multicolour/inv-astrolabe-pin-colour.3mf
+- multicolour/inv-astrolabe-plate-colour-black.stl
+- multicolour/inv-astrolabe-plate-colour-ivory.stl
+- multicolour/inv-astrolabe-plate-colour.3mf
+- multicolour/inv-astrolabe-rete-colour-gold.stl
+- multicolour/inv-astrolabe-rete-colour.3mf
 
 ## Assembly
 Stack from the back: alidade (vanes outward), mater, plate (its key tab drops into the notch under the throne so it cannot turn), rete (turns freely), then push the 4 mm pin through the 4.4 mm holes from the back. For a firmer hold, use an M4 × 12 bolt and nut instead of the printed pin. The virtual assembly check finds no interference (tools/check_kit_fits.py).
+
+## Print plan
+3 plates on a 170 mm bed (fits any 180 × 180 mm printer). Print each plate once; the parts are already laid flat in their print orientation.
+| Plate | File | Parts |
+|---|---|---|
+| Plate 1 | inv-astrolabe-mater-native.stl | mater |
+| Plate 2 | inv-astrolabe-plate-native.stl | plate |
+| Plate 3 | inv-astrolabe-printplate-1.stl | rete, alidade, pin |
+
+## Multicolour edition (in preparation)
+Per-part colour files are in the multicolour/ folder: one STL per colour with a shared origin, plus a colour 3MF per part. They rebuild each part exactly, so fits do not change. Load a part's colour STLs together as one multi-part object (or open its 3MF) and assign the filaments below. Where only horizontal colour changes are used, a single-nozzle printer can follow the listed Z heights with a filament-change pause (check the layer in the slicer preview first).
+| Part | Colours |
+|---|---|
+| alidade | PLA Silk Brass only |
+| mater | PLA Silk Brass only |
+| pin | PLA Silk Brass only |
+| plate | start PLA Matte Ivory; change to PLA Matte Black at Z = 2 mm (or AMS/MMU) |
+| rete | PLA Silk Gold only |
+
+The multicolour edition has passed digital checks only; it has not yet been opened in a slicer by a person or test-printed.
 
 ## Dimensions (validated files)
 | Part | Size | Extents |

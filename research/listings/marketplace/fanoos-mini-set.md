@@ -14,9 +14,38 @@ Original islam.museum design (not a replica).
 - fanoos-mini-set-hex-native.stl
 - fanoos-mini-set-octa-native.stl
 - fanoos-mini-set-onion-native.stl
+- multicolour/fanoos-mini-set-cyl-colour-gold.stl
+- multicolour/fanoos-mini-set-cyl-colour-ruby-glass.stl
+- multicolour/fanoos-mini-set-cyl-colour.3mf
+- multicolour/fanoos-mini-set-hex-colour-gold.stl
+- multicolour/fanoos-mini-set-hex-colour-ruby-glass.stl
+- multicolour/fanoos-mini-set-hex-colour.3mf
+- multicolour/fanoos-mini-set-octa-colour-gold.stl
+- multicolour/fanoos-mini-set-octa-colour-ruby-glass.stl
+- multicolour/fanoos-mini-set-octa-colour.3mf
+- multicolour/fanoos-mini-set-onion-colour-gold.stl
+- multicolour/fanoos-mini-set-onion-colour-ruby-glass.stl
+- multicolour/fanoos-mini-set-onion-colour.3mf
 
 ## Assembly
 Thread a cord or hook through each ornament's ring.
+
+## Print plan
+One plate on a 170 mm bed (fits any 180 × 180 mm printer). Print each plate once; the parts are already laid flat in their print orientation.
+| Plate | File | Parts |
+|---|---|---|
+| Plate 1 | fanoos-mini-set-all-parts-plate.stl | hex, octa, onion, cyl |
+
+## Multicolour edition (in preparation)
+Per-part colour files are in the multicolour/ folder: one STL per colour with a shared origin, plus a colour 3MF per part. They rebuild each part exactly, so fits do not change. Load a part's colour STLs together as one multi-part object (or open its 3MF) and assign the filaments below. Where only horizontal colour changes are used, a single-nozzle printer can follow the listed Z heights with a filament-change pause (check the layer in the slicer preview first).
+| Part | Colours |
+|---|---|
+| cyl | start PLA Silk Gold; change to PLA Translucent Red at Z = 3.8 mm; change to PLA Silk Gold at Z = 31.6 mm (or AMS/MMU) |
+| hex | start PLA Silk Gold; change to PLA Translucent Red at Z = 4.8 mm; change to PLA Silk Gold at Z = 28.8 mm (or AMS/MMU) |
+| octa | start PLA Silk Gold; change to PLA Translucent Red at Z = 3.8 mm; change to PLA Silk Gold at Z = 29.6 mm (or AMS/MMU) |
+| onion | start PLA Silk Gold; change to PLA Translucent Red at Z = 3.8 mm; change to PLA Silk Gold at Z = 25.6 mm (or AMS/MMU) |
+
+The multicolour edition has passed digital checks only; it has not yet been opened in a slicer by a person or test-printed.
 
 ## Dimensions (validated files)
 | Part | Size | Extents |

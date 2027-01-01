@@ -12,7 +12,7 @@ import argparse, glob, json, os, re, shutil, sys
 import trimesh
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ap = argparse.ArgumentParser(); ap.add_argument("--private", default=os.path.expanduser("~/private-3d")); ap.add_argument("ids", nargs="*")
+ap = argparse.ArgumentParser(); ap.add_argument("--private", default="/workspace/private-3d"); ap.add_argument("ids", nargs="*")
 a = ap.parse_args()
 PRIV = os.path.abspath(a.private)
 assert not PRIV.startswith(ROOT), "packages must stay outside the git repo"
@@ -38,6 +38,21 @@ def latest_results(i):
         if k not in best or r["version"] > best[k][0]["version"]:
             best[k] = (r, os.path.dirname(rp))
     return best
+
+KITS_P = os.path.join(ROOT, "research/listings/multicolor-kits.json")
+KITS = json.load(open(KITS_P)) if os.path.exists(KITS_P) else {}
+
+def colour_steps(rules):
+    """Describe one part's colour plan; single-nozzle printers can follow it when every split is horizontal."""
+    below = sorted((r for r in rules if r["kind"] == "below"), key=lambda r: r["z_mm"])
+    above = sorted((r for r in rules if r["kind"] == "above"), key=lambda r: r["z_mm"])
+    rest = [r for r in rules if r["kind"] == "rest"]
+    if any(r["kind"] == "inlay" for r in rules):
+        return "multi-material printer (AMS/MMU) needed: " + ", ".join(f"{r['filament']} ({'inlay' if r['kind'] == 'inlay' else 'rest'})" for r in rules)
+    if len(rules) == 1:
+        return f"{rules[0]['filament']} only"
+    seq = [(0.0, r["filament"]) for r in below[:1]] + [(below[0]["z_mm"] if below else 0.0, rest[0]["filament"])] + [(r["z_mm"], r["filament"]) for r in above]
+    return "start " + seq[0][1] + "".join(f"; change to {fil} at Z = {z:g} mm" for z, fil in seq[1:]) + " (or AMS/MMU)"
 
 summary = []
 for m in models:
@@ -85,21 +100,34 @@ for m in models:
                     cn = f"{i}-{size}-colour-{cname}.stl"; cm.export(os.path.join(pkg, cn)); files.append(cn)
                     cm.visual = trimesh.visual.ColorVisuals(cm, face_colors=rgba); sc.add_geometry(cm, node_name=cname, geom_name=cname)
                 c3 = f"{i}-{size}-colour.3mf"; sc.export(os.path.join(pkg, c3)); files.append(c3)
+    plan_rows = []   # (plate label, file, [piece names])
+    piece_files = [(f[len(i) + 1:].rsplit("-", 1)[0], f) for f in files] if pieces else []
     if pieces and rep.get("plate_fits_170"):
         shutil.copy(os.path.join(gen, f"{i}.stl"), os.path.join(pkg, f"{i}-all-parts-plate.stl")); files.append(f"{i}-all-parts-plate.stl")
+        plan_rows.append(("Plate 1", f"{i}-all-parts-plate.stl", list(pieces)))
     elif pieces:   # shelf-pack the validated parts onto as few 170 mm plates as possible (6 mm gaps)
-        parts = sorted((trimesh.load(os.path.join(pkg, f)) for f in files), key=lambda p: -p.extents[1])
+        parts = sorted(((pn, trimesh.load(os.path.join(pkg, f))) for pn, f in piece_files), key=lambda p: -p[1].extents[1])
         plates, cur, x, y, row = [], [], 0.0, 0.0, 0.0
-        for p in parts:
+        for pn, p in parts:
             w, d = p.extents[0], p.extents[1]
             if x + w > 170: x, y, row = 0.0, y + row + 6, 0.0
             if y + d > 170: plates.append(cur); cur, x, y, row = [], 0.0, 0.0, 0.0
-            q = p.copy(); q.apply_translation([x - q.bounds[0][0], y - q.bounds[0][1], -q.bounds[0][2]]); cur.append(q)
+            q = p.copy(); q.apply_translation([x - q.bounds[0][0], y - q.bounds[0][1], -q.bounds[0][2]]); cur.append((pn, q))
             x += w + 6; row = max(row, d)
         plates.append(cur)
-        multi = [pl for pl in plates if len(pl) > 1]
-        for n, pl in enumerate(multi, 1):
-            name = f"{i}-printplate-{n}.stl"; trimesh.util.concatenate(pl).export(os.path.join(pkg, name)); files.append(name)
+        n_multi = 0
+        for n, pl in enumerate([pl for pl in plates if pl], 1):
+            if len(pl) > 1:
+                n_multi += 1; name = f"{i}-printplate-{n_multi}.stl"
+                trimesh.util.concatenate([q for _, q in pl]).export(os.path.join(pkg, name)); files.append(name)
+            else:
+                name = dict(piece_files)[pl[0][0]]
+            plan_rows.append((f"Plate {n}", name, [pn for pn, _ in pl]))
+    kit = KITS.get(i)
+    if kit and os.path.isdir(os.path.join(PRIV, i, "mc")):
+        os.makedirs(os.path.join(pkg, "multicolour"))
+        for f in sorted(os.listdir(os.path.join(PRIV, i, "mc"))):
+            shutil.copy(os.path.join(PRIV, i, "mc", f), os.path.join(pkg, "multicolour", f)); files.append("multicolour/" + f)
     note = open(note_p).read() if os.path.exists(note_p) else ""
     desc = section(note, "Description")
     prn = section(note, "Print settings")
@@ -118,6 +146,16 @@ for m in models:
         lines.append(f"- Colours: {', '.join(colours)} (per-colour STLs share one origin; load them together as one multi-part object, or open the colour 3MF).")
     asm = section(note, "Assembly")
     if asm: lines += ["", "## Assembly", asm]
+    if plan_rows:
+        lines += ["", "## Print plan", (f"{len(plan_rows)} plates" if len(plan_rows) > 1 else "One plate") + " on a 170 mm bed (fits any 180 × 180 mm printer). Print each plate once; the parts are already laid flat in their print orientation.",
+                  "| Plate | File | Parts |", "|---|---|---|"]
+        lines += [f"| {lbl} | {fn} | {', '.join(ps)} |" for lbl, fn, ps in plan_rows]
+    if kit:
+        lines += ["", "## Multicolour edition (in preparation)",
+                  "Per-part colour files are in the multicolour/ folder: one STL per colour with a shared origin, plus a colour 3MF per part. They rebuild each part exactly, so fits do not change. Load a part's colour STLs together as one multi-part object (or open its 3MF) and assign the filaments below. Where only horizontal colour changes are used, a single-nozzle printer can follow the listed Z heights with a filament-change pause (check the layer in the slicer preview first).",
+                  "| Part | Colours |", "|---|---|"]
+        lines += [f"| {p} | {colour_steps(r)} |" for p, r in kit.items()]
+        lines += ["", "The multicolour edition has passed digital checks only; it has not yet been opened in a slicer by a person or test-printed."]
     lines += ["", "## Dimensions (validated files)", "| Part | Size | Extents |", "|---|---|---|"]
     lines += [f"| {p} | {s} | {d} |" for p, s, d in dims]
     lines += ["", "## Digital checks (automated, tools/local_repair.py)",

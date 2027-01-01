@@ -1442,25 +1442,25 @@
    "geometry": "real",
    "parts": [
     {
-     "name": "Gold trim",
+     "name": "Gold frame",
      "material": "part0",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "body, lid"
+     "regions": "body: base band and top band; lid: finial"
     },
     {
      "name": "Blue glass walls",
      "material": "part1",
      "color": "#2f7fb8",
      "filament": "PLA Translucent Blue",
-     "regions": "body"
+     "regions": "body: window walls between the gold bands"
     },
     {
      "name": "Red roof",
      "material": "part2",
      "color": "#b8322f",
      "filament": "PLA Matte Red",
-     "regions": "lid"
+     "regions": "lid: the roof"
     }
    ],
    "listings": {}
@@ -1487,25 +1487,25 @@
    "geometry": "real",
    "parts": [
     {
-     "name": "Black trim",
+     "name": "Black base rings",
      "material": "part0",
      "color": "#1d1d1f",
      "filament": "PLA Matte Black",
-     "regions": "body, lid"
+     "regions": "body: bottom ring; lid: bottom rim"
     },
     {
-     "name": "Bronze body",
+     "name": "Bronze pierced walls",
      "material": "part1",
      "color": "#b07a3c",
      "filament": "PLA Silk Bronze",
-     "regions": "body, lid"
+     "regions": "body and lid: pierced walls between the black rings"
     },
     {
-     "name": "Gold trim",
+     "name": "Gold finial",
      "material": "part2",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "lid"
+     "regions": "lid: finial"
     }
    ],
    "listings": {}
@@ -1532,18 +1532,18 @@
    "geometry": "real",
    "parts": [
     {
-     "name": "Gold trim",
+     "name": "Gold rims and caps",
      "material": "part0",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "hex, octa, onion, cyl"
+     "regions": "all four lanterns: base rim and top cap"
     },
     {
-     "name": "Ruby glass",
+     "name": "Ruby glass walls",
      "material": "part1",
      "color": "#b8322f",
      "filament": "PLA Translucent Red",
-     "regions": "hex, octa, onion, cyl"
+     "regions": "all four lanterns: walls between the rims"
     }
    ],
    "listings": {}
@@ -1760,18 +1760,18 @@
    "geometry": "real",
    "parts": [
     {
-     "name": "Teal",
+     "name": "Teal raised pattern",
      "material": "part0",
      "color": "#1f6f8b",
      "filament": "PLA Matte Teal",
-     "regions": "model"
+     "regions": "raised pattern above 4 mm"
     },
     {
-     "name": "Sand plate",
+     "name": "Sand backing plate",
      "material": "part1",
      "color": "#e8dcc0",
      "filament": "PLA Matte Sand",
-     "regions": "model"
+     "regions": "backing plate up to 4 mm"
     }
    ],
    "listings": {}
@@ -1798,18 +1798,18 @@
    "geometry": "real",
    "parts": [
     {
-     "name": "Gold trim",
+     "name": "Gold base and top rings",
      "material": "part0",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "model"
+     "regions": "bottom 5 mm and top 5 mm"
     },
     {
      "name": "Glowing shade",
      "material": "part1",
      "color": "#efe6cf",
      "filament": "PLA Translucent Natural",
-     "regions": "model"
+     "regions": "pierced shade between the rings"
     }
    ],
    "listings": {}
@@ -1836,18 +1836,18 @@
    "geometry": "real",
    "parts": [
     {
-     "name": "Gold trim",
+     "name": "Gold frame",
      "material": "part0",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "model"
+     "regions": "outer frame (8.5 mm wide, full height)"
     },
     {
-     "name": "Walnut",
+     "name": "Walnut lattice",
      "material": "part1",
      "color": "#8a5a34",
      "filament": "PLA Wood-fill Walnut",
-     "regions": "model"
+     "regions": "lattice inside the frame"
     }
    ],
    "listings": {}
@@ -1874,18 +1874,18 @@
    "geometry": "real",
    "parts": [
     {
-     "name": "Gold trim",
+     "name": "Gold star outline",
      "material": "part0",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "model"
+     "regions": "8-point star outline (3 mm band above the floor)"
     },
     {
-     "name": "Walnut",
+     "name": "Walnut tray",
      "material": "part1",
      "color": "#8a5a34",
      "filament": "PLA Wood-fill Walnut",
-     "regions": "model"
+     "regions": "floor, walls and the rest"
     }
    ],
    "listings": {}
@@ -1912,18 +1912,18 @@
    "geometry": "real",
    "parts": [
     {
-     "name": "Teal",
+     "name": "Teal upper tray",
      "material": "part0",
      "color": "#1f6f8b",
      "filament": "PLA Matte Teal",
-     "regions": "model"
+     "regions": "everything above 4.6 mm"
     },
     {
-     "name": "Brass",
+     "name": "Brass base",
      "material": "part1",
      "color": "#c4964f",
      "filament": "PLA Silk Brass",
-     "regions": "model"
+     "regions": "floor and base up to 4.6 mm"
     }
    ],
    "listings": {}
@@ -1950,11 +1950,18 @@
    "geometry": "real",
    "parts": [
     {
-     "name": "Gold trim",
+     "name": "Ivory star",
      "material": "part0",
+     "color": "#efe6cf",
+     "filament": "PLA Matte Ivory",
+     "regions": "raised 8-point star on the floor"
+    },
+    {
+     "name": "Gold tray",
+     "material": "part1",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "model"
+     "regions": "floor, walls and rim"
     }
    ],
    "listings": {}
@@ -1981,32 +1988,32 @@
    "geometry": "real",
    "parts": [
     {
-     "name": "Brass",
+     "name": "Brass mater, alidade and pin",
      "material": "part0",
      "color": "#c4964f",
      "filament": "PLA Silk Brass",
-     "regions": "mater, alidade, pin"
+     "regions": "mater, alidade and pin (whole parts)"
     },
     {
-     "name": "Black trim",
+     "name": "Black engraved lines",
      "material": "part1",
      "color": "#1d1d1f",
      "filament": "PLA Matte Black",
-     "regions": "plate"
+     "regions": "plate: raised projection lines (top 0.6 mm)"
     },
     {
-     "name": "Ivory",
+     "name": "Ivory plate",
      "material": "part2",
      "color": "#efe6cf",
      "filament": "PLA Matte Ivory",
-     "regions": "plate"
+     "regions": "plate: the disc under the lines"
     },
     {
-     "name": "Gold trim",
+     "name": "Gold rete",
      "material": "part3",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "rete"
+     "regions": "rete (whole part)"
     }
    ],
    "listings": {}
@@ -2154,25 +2161,25 @@
    "geometry": "real",
    "parts": [
     {
-     "name": "Black trim",
+     "name": "Black markings",
      "material": "part0",
      "color": "#1d1d1f",
      "filament": "PLA Matte Black",
-     "regions": "dial, bezel"
+     "regions": "dial: raised markings (top 0.8 mm); bezel: raised top (top 1 mm)"
     },
     {
-     "name": "Ivory",
+     "name": "Ivory dial",
      "material": "part1",
      "color": "#efe6cf",
      "filament": "PLA Matte Ivory",
-     "regions": "dial"
+     "regions": "dial: the disc under the markings"
     },
     {
-     "name": "Gold trim",
+     "name": "Gold bezel",
      "material": "part2",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "bezel"
+     "regions": "bezel: ring under its raised top"
     }
    ],
    "listings": {}
@@ -2199,18 +2206,18 @@
    "geometry": "real",
    "parts": [
     {
-     "name": "Walnut",
+     "name": "Walnut base",
      "material": "part0",
      "color": "#8a5a34",
      "filament": "PLA Wood-fill Walnut",
-     "regions": "base"
+     "regions": "base (whole part)"
     },
     {
-     "name": "Brass",
+     "name": "Brass mechanism",
      "material": "part1",
      "color": "#c4964f",
      "filament": "PLA Silk Brass",
-     "regions": "wheel, pin, rod-a, rod-b"
+     "regions": "wheel, pin and both rods (whole parts)"
     }
    ],
    "listings": {}
@@ -2237,25 +2244,25 @@
    "geometry": "real",
    "parts": [
     {
-     "name": "Walnut",
+     "name": "Walnut ribs",
      "material": "part0",
      "color": "#8a5a34",
      "filament": "PLA Wood-fill Walnut",
-     "regions": "glider"
+     "regions": "glider: raised ribs (top 1 mm)"
     },
     {
-     "name": "Ivory",
+     "name": "Ivory wing",
      "material": "part1",
      "color": "#efe6cf",
      "filament": "PLA Matte Ivory",
-     "regions": "glider"
+     "regions": "glider: wing and body under the ribs"
     },
     {
-     "name": "Black trim",
+     "name": "Black stand",
      "material": "part2",
      "color": "#1d1d1f",
      "filament": "PLA Matte Black",
-     "regions": "stand"
+     "regions": "stand (whole part)"
     }
    ],
    "listings": {}
@@ -2489,18 +2496,18 @@
    "geometry": "real",
    "parts": [
     {
-     "name": "Walnut",
+     "name": "Walnut board A",
      "material": "part0",
      "color": "#8a5a34",
      "filament": "PLA Wood-fill Walnut",
-     "regions": "board-a"
+     "regions": "board A (whole part)"
     },
     {
-     "name": "Light wood",
+     "name": "Light wood board B",
      "material": "part1",
      "color": "#c49a6c",
      "filament": "PLA Wood-fill Light",
-     "regions": "board-b"
+     "regions": "board B (whole part)"
     }
    ],
    "listings": {}
@@ -2527,18 +2534,18 @@
    "geometry": "real",
    "parts": [
     {
-     "name": "Gold trim",
+     "name": "Gold star",
      "material": "part0",
      "color": "#d6b25c",
      "filament": "PLA Silk Gold",
-     "regions": "model"
+     "regions": "raised star in the centre (above 3 mm)"
     },
     {
      "name": "Green dish",
      "material": "part1",
      "color": "#3c6e5a",
      "filament": "PLA Matte Green",
-     "regions": "model"
+     "regions": "dish and rim"
     }
    ],
    "listings": {}
@@ -2565,18 +2572,18 @@
    "geometry": "real",
    "parts": [
     {
-     "name": "Black trim",
+     "name": "Black base and top rings",
      "material": "part0",
      "color": "#1d1d1f",
      "filament": "PLA Matte Black",
-     "regions": "model"
+     "regions": "bottom 4 mm and top 4 mm"
     },
     {
      "name": "Glowing shade",
      "material": "part1",
      "color": "#efe6cf",
      "filament": "PLA Translucent Natural",
-     "regions": "model"
+     "regions": "shade with the mosque silhouette between the rings"
     }
    ],
    "listings": {}

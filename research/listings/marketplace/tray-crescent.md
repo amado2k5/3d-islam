@@ -9,21 +9,29 @@ Original islam.museum design (not a replica), so no third-party image rights are
 **Fits:** Main file 121.5 × 170 × 43 mm fits 180 mm beds (Bambu A1 mini and up). Large file 150 × 210 × 53.1 mm fits 220 mm+ beds.
 
 ## What is in the download
-- tray-crescent-large-210.stl
-- tray-crescent-main-170.stl
+- multicolour/tray-crescent-colour-gold.stl
+- multicolour/tray-crescent-colour-ivory.stl
+- multicolour/tray-crescent-colour.3mf
+- tray-crescent-native.stl
+
+## Multicolour edition (in preparation)
+Per-part colour files are in the multicolour/ folder: one STL per colour with a shared origin, plus a colour 3MF per part. They rebuild each part exactly, so fits do not change. Load a part's colour STLs together as one multi-part object (or open its 3MF) and assign the filaments below. Where only horizontal colour changes are used, a single-nozzle printer can follow the listed Z heights with a filament-change pause (check the layer in the slicer preview first).
+| Part | Colours |
+|---|---|
+| model | multi-material printer (AMS/MMU) needed: PLA Matte Ivory (inlay), PLA Silk Gold (rest) |
+
+The multicolour edition has passed digital checks only; it has not yet been opened in a slicer by a person or test-printed.
 
 ## Dimensions (validated files)
 | Part | Size | Extents |
 |---|---|---|
-| model | main (170 mm class) | 121.5 × 170 × 43 mm |
-| model | large (210 mm class) | 150.1 × 210 × 53.1 mm |
+| model | native size | 105.2 × 147.2 × 37.2 mm |
 
 ## Digital checks (automated, tools/local_repair.py)
 Each file is checked for a closed (watertight) manifold mesh with consistent winding, the body count and the bed fit, and by ray-cast wall thickness against a 0.8 mm minimum (fail if over 1 % of the surface or 25 mm² is thinner).
 | Part | Size | Watertight | Bodies | Surface under 0.8 mm | 1st-percentile wall |
 |---|---|---|---|---|---|
-| model | main (170 mm class) | yes | 1 | 0.0 % | 2.772 mm |
-| model | large (210 mm class) | yes | 1 | 0.0 % | 3.424 mm |
+| model | native size | yes | 1 | 0.0 % | 2.4 mm |
 
 These are digital checks only. **No physical test print has been made yet**; print settings are recommendations.
 

@@ -18,5 +18,5 @@ tools/make_multicolor_kits.py splits each validated part into disjoint colour bo
 | arabesque-mashrabiya | 1 | PLA Silk Gold, PLA Wood-fill Walnut | PASS |
 | tray-dates | 1 | PLA Silk Gold, PLA Wood-fill Walnut | PASS |
 | tray-moroccan | 1 | PLA Matte Teal, PLA Silk Brass | PASS |
-| tray-crescent | 1 | PLA Silk Gold | PASS |
+| tray-crescent | 1 | PLA Matte Ivory, PLA Silk Gold | PASS |
 | req-tasbih | 1 | PLA Silk Gold, PLA Matte Green | PASS |

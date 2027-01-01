@@ -11,9 +11,31 @@ Original islam.museum design inspired by Egyptian fanoos (not a replica).
 ## What is in the download
 - fanoos-classic-body-native.stl
 - fanoos-classic-lid-native.stl
+- multicolour/fanoos-classic-body-colour-blue-glass.stl
+- multicolour/fanoos-classic-body-colour-gold.stl
+- multicolour/fanoos-classic-body-colour.3mf
+- multicolour/fanoos-classic-lid-colour-gold.stl
+- multicolour/fanoos-classic-lid-colour-red.stl
+- multicolour/fanoos-classic-lid-colour.3mf
 
 ## Assembly
 Drop the lid onto the body: its hexagonal lip sits inside the top collar (0.4 mm per side). Put an LED tea light (not a flame) in the 41 mm recess. Thread a cord through the ring to hang it.
+
+## Print plan
+2 plates on a 170 mm bed (fits any 180 × 180 mm printer). Print each plate once; the parts are already laid flat in their print orientation.
+| Plate | File | Parts |
+|---|---|---|
+| Plate 1 | fanoos-classic-body-native.stl | body |
+| Plate 2 | fanoos-classic-lid-native.stl | lid |
+
+## Multicolour edition (in preparation)
+Per-part colour files are in the multicolour/ folder: one STL per colour with a shared origin, plus a colour 3MF per part. They rebuild each part exactly, so fits do not change. Load a part's colour STLs together as one multi-part object (or open its 3MF) and assign the filaments below. Where only horizontal colour changes are used, a single-nozzle printer can follow the listed Z heights with a filament-change pause (check the layer in the slicer preview first).
+| Part | Colours |
+|---|---|
+| body | start PLA Silk Gold; change to PLA Translucent Blue at Z = 13.6 mm; change to PLA Silk Gold at Z = 105.4 mm (or AMS/MMU) |
+| lid | start PLA Matte Red; change to PLA Silk Gold at Z = 46 mm (or AMS/MMU) |
+
+The multicolour edition has passed digital checks only; it has not yet been opened in a slicer by a person or test-printed.
 
 ## Dimensions (validated files)
 | Part | Size | Extents |

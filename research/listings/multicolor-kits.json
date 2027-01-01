@@ -1,0 +1,422 @@
+{
+ "arabesque-alhambra-panel": {
+  "model": [
+   {
+    "colour": "teal",
+    "filament": "PLA Matte Teal",
+    "kind": "above",
+    "z_mm": 4.0
+   },
+   {
+    "colour": "sand",
+    "filament": "PLA Matte Sand",
+    "kind": "rest"
+   }
+  ]
+ },
+ "arabesque-mashrabiya": {
+  "model": [
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "inlay"
+   },
+   {
+    "colour": "walnut",
+    "filament": "PLA Wood-fill Walnut",
+    "kind": "rest"
+   }
+  ]
+ },
+ "arabesque-rosette-lamp": {
+  "model": [
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "below",
+    "z_mm": 5.0
+   },
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "above",
+    "z_mm": 125.0
+   },
+   {
+    "colour": "natural",
+    "filament": "PLA Translucent Natural",
+    "kind": "rest"
+   }
+  ]
+ },
+ "fanoos-classic": {
+  "body": [
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "below",
+    "z_mm": 13.6
+   },
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "above",
+    "z_mm": 105.4
+   },
+   {
+    "colour": "blue-glass",
+    "filament": "PLA Translucent Blue",
+    "kind": "rest"
+   }
+  ],
+  "lid": [
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "above",
+    "z_mm": 46.0
+   },
+   {
+    "colour": "red",
+    "filament": "PLA Matte Red",
+    "kind": "rest"
+   }
+  ]
+ },
+ "fanoos-mini-set": {
+  "cyl": [
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "below",
+    "z_mm": 3.8
+   },
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "above",
+    "z_mm": 31.6
+   },
+   {
+    "colour": "ruby-glass",
+    "filament": "PLA Translucent Red",
+    "kind": "rest"
+   }
+  ],
+  "hex": [
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "below",
+    "z_mm": 4.8
+   },
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "above",
+    "z_mm": 28.8
+   },
+   {
+    "colour": "ruby-glass",
+    "filament": "PLA Translucent Red",
+    "kind": "rest"
+   }
+  ],
+  "octa": [
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "below",
+    "z_mm": 3.8
+   },
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "above",
+    "z_mm": 29.6
+   },
+   {
+    "colour": "ruby-glass",
+    "filament": "PLA Translucent Red",
+    "kind": "rest"
+   }
+  ],
+  "onion": [
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "below",
+    "z_mm": 3.8
+   },
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "above",
+    "z_mm": 25.6
+   },
+   {
+    "colour": "ruby-glass",
+    "filament": "PLA Translucent Red",
+    "kind": "rest"
+   }
+  ]
+ },
+ "fanoos-moroccan": {
+  "body": [
+   {
+    "colour": "black",
+    "filament": "PLA Matte Black",
+    "kind": "below",
+    "z_mm": 7.8
+   },
+   {
+    "colour": "bronze",
+    "filament": "PLA Silk Bronze",
+    "kind": "rest"
+   }
+  ],
+  "lid": [
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "above",
+    "z_mm": 68.0
+   },
+   {
+    "colour": "black",
+    "filament": "PLA Matte Black",
+    "kind": "below",
+    "z_mm": 5.8
+   },
+   {
+    "colour": "bronze",
+    "filament": "PLA Silk Bronze",
+    "kind": "rest"
+   }
+  ]
+ },
+ "inv-astrolabe": {
+  "alidade": [
+   {
+    "colour": "brass",
+    "filament": "PLA Silk Brass",
+    "kind": "rest"
+   }
+  ],
+  "mater": [
+   {
+    "colour": "brass",
+    "filament": "PLA Silk Brass",
+    "kind": "rest"
+   }
+  ],
+  "pin": [
+   {
+    "colour": "brass",
+    "filament": "PLA Silk Brass",
+    "kind": "rest"
+   }
+  ],
+  "plate": [
+   {
+    "colour": "black",
+    "filament": "PLA Matte Black",
+    "kind": "above",
+    "z_mm": 2.0
+   },
+   {
+    "colour": "ivory",
+    "filament": "PLA Matte Ivory",
+    "kind": "rest"
+   }
+  ],
+  "rete": [
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "rest"
+   }
+  ]
+ },
+ "inv-ibn-firnas": {
+  "glider": [
+   {
+    "colour": "walnut",
+    "filament": "PLA Wood-fill Walnut",
+    "kind": "above",
+    "z_mm": 3.0
+   },
+   {
+    "colour": "ivory",
+    "filament": "PLA Matte Ivory",
+    "kind": "rest"
+   }
+  ],
+  "stand": [
+   {
+    "colour": "black",
+    "filament": "PLA Matte Black",
+    "kind": "rest"
+   }
+  ]
+ },
+ "inv-jazari-pump": {
+  "base": [
+   {
+    "colour": "walnut",
+    "filament": "PLA Wood-fill Walnut",
+    "kind": "rest"
+   }
+  ],
+  "pin": [
+   {
+    "colour": "brass",
+    "filament": "PLA Silk Brass",
+    "kind": "rest"
+   }
+  ],
+  "rod-a": [
+   {
+    "colour": "brass",
+    "filament": "PLA Silk Brass",
+    "kind": "rest"
+   }
+  ],
+  "rod-b": [
+   {
+    "colour": "brass",
+    "filament": "PLA Silk Brass",
+    "kind": "rest"
+   }
+  ],
+  "wheel": [
+   {
+    "colour": "brass",
+    "filament": "PLA Silk Brass",
+    "kind": "rest"
+   }
+  ]
+ },
+ "inv-qibla-compass": {
+  "bezel": [
+   {
+    "colour": "black",
+    "filament": "PLA Matte Black",
+    "kind": "above",
+    "z_mm": 3.6
+   },
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "rest"
+   }
+  ],
+  "dial": [
+   {
+    "colour": "black",
+    "filament": "PLA Matte Black",
+    "kind": "above",
+    "z_mm": 9.0
+   },
+   {
+    "colour": "ivory",
+    "filament": "PLA Matte Ivory",
+    "kind": "rest"
+   }
+  ]
+ },
+ "req-mosque-shadow": {
+  "model": [
+   {
+    "colour": "black",
+    "filament": "PLA Matte Black",
+    "kind": "below",
+    "z_mm": 4.0
+   },
+   {
+    "colour": "black",
+    "filament": "PLA Matte Black",
+    "kind": "above",
+    "z_mm": 121.0
+   },
+   {
+    "colour": "natural",
+    "filament": "PLA Translucent Natural",
+    "kind": "rest"
+   }
+  ]
+ },
+ "req-quran-stand": {
+  "board-a": [
+   {
+    "colour": "walnut",
+    "filament": "PLA Wood-fill Walnut",
+    "kind": "rest"
+   }
+  ],
+  "board-b": [
+   {
+    "colour": "light-wood",
+    "filament": "PLA Wood-fill Light",
+    "kind": "rest"
+   }
+  ]
+ },
+ "req-tasbih": {
+  "model": [
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "inlay"
+   },
+   {
+    "colour": "green",
+    "filament": "PLA Matte Green",
+    "kind": "rest"
+   }
+  ]
+ },
+ "tray-crescent": {
+  "model": [
+   {
+    "colour": "ivory",
+    "filament": "PLA Matte Ivory",
+    "kind": "inlay"
+   },
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "rest"
+   }
+  ]
+ },
+ "tray-dates": {
+  "model": [
+   {
+    "colour": "gold",
+    "filament": "PLA Silk Gold",
+    "kind": "inlay"
+   },
+   {
+    "colour": "walnut",
+    "filament": "PLA Wood-fill Walnut",
+    "kind": "rest"
+   }
+  ]
+ },
+ "tray-moroccan": {
+  "model": [
+   {
+    "colour": "teal",
+    "filament": "PLA Matte Teal",
+    "kind": "above",
+    "z_mm": 4.6
+   },
+   {
+    "colour": "brass",
+    "filament": "PLA Silk Brass",
+    "kind": "rest"
+   }
+  ]
+ }
+}

@@ -11,9 +11,31 @@ Original islam.museum design (not a replica), so no third-party image rights are
 ## What is in the download
 - inv-qibla-compass-bezel-native.stl
 - inv-qibla-compass-dial-native.stl
+- multicolour/inv-qibla-compass-bezel-colour-black.stl
+- multicolour/inv-qibla-compass-bezel-colour-gold.stl
+- multicolour/inv-qibla-compass-bezel-colour.3mf
+- multicolour/inv-qibla-compass-dial-colour-black.stl
+- multicolour/inv-qibla-compass-dial-colour-ivory.stl
+- multicolour/inv-qibla-compass-dial-colour.3mf
 
 ## Assembly
 Glue a standard 20 mm button compass (not included) into the centre recess. Drop the bezel over the 60 mm hub (0.8 mm clearance) so it turns. Set the pointer to your local qibla bearing, turn the dial until the needle points N, and read the pointer.
+
+## Print plan
+2 plates on a 170 mm bed (fits any 180 × 180 mm printer). Print each plate once; the parts are already laid flat in their print orientation.
+| Plate | File | Parts |
+|---|---|---|
+| Plate 1 | inv-qibla-compass-bezel-native.stl | bezel |
+| Plate 2 | inv-qibla-compass-dial-native.stl | dial |
+
+## Multicolour edition (in preparation)
+Per-part colour files are in the multicolour/ folder: one STL per colour with a shared origin, plus a colour 3MF per part. They rebuild each part exactly, so fits do not change. Load a part's colour STLs together as one multi-part object (or open its 3MF) and assign the filaments below. Where only horizontal colour changes are used, a single-nozzle printer can follow the listed Z heights with a filament-change pause (check the layer in the slicer preview first).
+| Part | Colours |
+|---|---|
+| bezel | start PLA Silk Gold; change to PLA Matte Black at Z = 3.6 mm (or AMS/MMU) |
+| dial | start PLA Matte Ivory; change to PLA Matte Black at Z = 9 mm (or AMS/MMU) |
+
+The multicolour edition has passed digital checks only; it has not yet been opened in a slicer by a person or test-printed.
 
 ## Dimensions (validated files)
 | Part | Size | Extents |

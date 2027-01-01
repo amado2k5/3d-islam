@@ -9,11 +9,31 @@ Original islam.museum design (not a replica), so no third-party image rights are
 **Fits:** Each board 110 × 170 mm; one per plate on 180 mm beds.
 
 ## What is in the download
+- multicolour/req-quran-stand-board-a-colour-walnut.stl
+- multicolour/req-quran-stand-board-a-colour.3mf
+- multicolour/req-quran-stand-board-b-colour-light-wood.stl
+- multicolour/req-quran-stand-board-b-colour.3mf
 - req-quran-stand-board-a-native.stl
 - req-quran-stand-board-b-native.stl
 
 ## Assembly
 Slide the two boards together at their slots (5.4 mm slot, 5 mm board) so they cross in an X, about 90° apart, and open them to hold a small mushaf (about A6). The virtual assembly check finds no interference.
+
+## Print plan
+2 plates on a 170 mm bed (fits any 180 × 180 mm printer). Print each plate once; the parts are already laid flat in their print orientation.
+| Plate | File | Parts |
+|---|---|---|
+| Plate 1 | req-quran-stand-board-a-native.stl | board-a |
+| Plate 2 | req-quran-stand-board-b-native.stl | board-b |
+
+## Multicolour edition (in preparation)
+Per-part colour files are in the multicolour/ folder: one STL per colour with a shared origin, plus a colour 3MF per part. They rebuild each part exactly, so fits do not change. Load a part's colour STLs together as one multi-part object (or open its 3MF) and assign the filaments below. Where only horizontal colour changes are used, a single-nozzle printer can follow the listed Z heights with a filament-change pause (check the layer in the slicer preview first).
+| Part | Colours |
+|---|---|
+| board-a | PLA Wood-fill Walnut only |
+| board-b | PLA Wood-fill Light only |
+
+The multicolour edition has passed digital checks only; it has not yet been opened in a slicer by a person or test-printed.
 
 ## Dimensions (validated files)
 | Part | Size | Extents |
