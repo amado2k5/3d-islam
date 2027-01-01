@@ -1060,16 +1060,18 @@
   "date": "1404",
   "summary": "Timurid imperial scale",
   "poster": "models/bibi-khanym/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/bibi-khanym-mosque-samarkand-courtyard-and-turquoise-dome"
+  },
   "preview": "models/bibi-khanym/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 170 × 115.4 × 81.5 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 142.5 × 100.6 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1094,7 +1096,9 @@
      "regions": "brick walls and minaret"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/bibi-khanym-mosque-samarkand-courtyard-and-turquoise-dome"
+   }
   }
  },
  {
@@ -1105,16 +1109,18 @@
   "date": "742; current Ming",
   "summary": "Chinese-style Islamic architecture",
   "poster": "models/xian-great-mosque/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/great-mosque-of-xi-an-four-courtyards-and-minaret-pavilion"
+  },
   "preview": "models/xian-great-mosque/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 170 × 60 × 33.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 74.1 × 41 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1139,7 +1145,9 @@
      "regions": "walls, arcades, minaret shafts"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/great-mosque-of-xi-an-four-courtyards-and-minaret-pavilion"
+   }
   }
  },
  {
@@ -1150,16 +1158,18 @@
   "date": "1848",
   "summary": "Alabaster Mosque crowning the Citadel",
   "poster": "models/muhammad-ali/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/mosque-of-muhammad-ali-cairo-citadel-and-twin-minarets"
+  },
   "preview": "models/muhammad-ali/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 90 × 170 × 128.1 mm fits 180 mm beds (Bambu A1 mini and up). Large file 111.2 × 210 × 158.2 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1184,7 +1194,9 @@
      "regions": "walls, arcades, minaret shafts"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/mosque-of-muhammad-ali-cairo-citadel-and-twin-minarets"
+   }
   }
  },
  {
