@@ -962,16 +962,18 @@
   "date": "1673",
   "summary": "Mughal grandeur",
   "poster": "models/badshahi/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/badshahi-mosque-lahore-courtyard-and-marble-domes"
+  },
   "preview": "models/badshahi/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 170 × 140.4 × 54.5 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 173.4 × 67.3 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -996,7 +998,9 @@
      "regions": "sandstone walls and gateways"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/badshahi-mosque-lahore-courtyard-and-marble-domes"
+   }
   }
  },
  {
@@ -1007,16 +1011,18 @@
   "date": "1656",
   "summary": "Largest Mughal congregational mosque",
   "poster": "models/jama-masjid-delhi/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/jama-masjid-of-delhi-mughal-courtyard-and-three-domes"
+  },
   "preview": "models/jama-masjid-delhi/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 170 × 155.7 × 66.5 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 192.3 × 82.1 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1041,7 +1047,9 @@
      "regions": "sandstone walls and gateways"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/jama-masjid-of-delhi-mughal-courtyard-and-three-domes"
+   }
   }
  },
  {
