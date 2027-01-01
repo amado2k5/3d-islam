@@ -60,6 +60,17 @@
 - **Marketplace descriptions:** `tools/make_descriptions.py` writes `research/listings/marketplace/<id>.md` (53 drafts: checks, dimensions, file list, settings, price) and builds private packages in `private-3d/<id>/package/`. Colour files were checked against the validated meshes (same extents and volume).
 - **Rights holds:** researched permission routes and public-domain alternatives (Koutoubia, Al-Badiyah or Wazir Khan, Wazir Khan, Demak); see RIGHTS-GAPS.md.
 
+## Batch 11 (2027-01-01): multicolour editions, readiness audit
+- **Multicolor tab** in every model dialog, next to Single color, built as an accessible tab pair (arrow keys, Home/End).
+  - 39 items have real colour bodies and can be recoloured live. 15 show a planned palette only. 6 are on hold (4 mosques for rights, 2 Qur'anic texts for review).
+  - Each item shows an in-preparation status, says the colour preview is not a print file, and has its own multicolour link section (empty until verified packs exist).
+  - Single-colour buy links are unchanged.
+- **Preview GLBs** now use one named material per colour body (`tools/preview_materials.py`, also applied by make_preview).
+- **Multicolour prompts:** `research/multicolor-prompts/<id>.md` for all 60 items (`tools/multicolor_plan.py`), covering motifs, colour bodies, filaments, boundaries, alignment and printability.
+- **Readiness audit:** `tools/audit_readiness.py` writes `research/listings/READINESS.md` (51 ready pending test prints, 3 listed).
+- **Next three listings:** `research/listings/next-three-copy.md` (Al-Aqsa, Dome of the Rock, Kairouan).
+- **Metadata fixes:** Eid sign, qibla dial and tasbih dish names and summaries now match the designs.
+
 ## Blockers (concrete)
 0. **Qur'anic text** (Ayat al-Kursi, the 4 Quls) is on hold: it needs human verification of the text and script, and a decision on size and harakat. See `research/calligraphy-holds.md`.
 1. **Marketplace sign-in, payouts and publishing:** owner only (in progress). Add each live URL with `tools/add_listing.py <id> <store> <url> --check`.

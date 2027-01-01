@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://3d.islam.museum/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/json" href="data/models.json" title="Catalogue">
-<link rel="stylesheet" href="style.css?v=20270101b">
+<link rel="stylesheet" href="style.css?v=20270101c">
 <script type="module" src="vendor/model-viewer.min.js"></script>
 </head>
 <body>
@@ -50,10 +50,24 @@
       <h2 id="v-name"></h2>
       <p class="meta" id="v-meta"></p>
       <p id="v-summary"></p>
-      <p class="status" id="v-status"></p>
-      <p class="fit" id="v-fit"></p>
-      <h3>Print it</h3>
-      <div id="v-buy" class="buy"></div>
+      <div class="tabs" role="tablist" aria-label="Print edition">
+        <button type="button" role="tab" id="tab-single" aria-controls="panel-single" aria-selected="true">Single color</button>
+        <button type="button" role="tab" id="tab-multi" aria-controls="panel-multi" aria-selected="false" tabindex="-1">Multicolor</button>
+      </div>
+      <div role="tabpanel" id="panel-single" aria-labelledby="tab-single" tabindex="0">
+        <p class="status" id="v-status"></p>
+        <p class="fit" id="v-fit"></p>
+        <h3>Print it</h3>
+        <div id="v-buy" class="buy"></div>
+      </div>
+      <div role="tabpanel" id="panel-multi" aria-labelledby="tab-multi" tabindex="0" hidden>
+        <p class="status" id="mc-status"></p>
+        <p class="note" id="mc-geometry"></p>
+        <fieldset class="parts"><legend>Colour bodies and filaments</legend><ul id="mc-parts"></ul></fieldset>
+        <button type="button" class="ghost" id="mc-reset">Reset colours</button>
+        <h3>Multicolor print links</h3>
+        <div id="mc-buy" class="buy"></div>
+      </div>
       <p class="note">Purchases, downloads and print-and-ship orders happen on each marketplace. 3d.islam.museum does not take payment.</p>
       <p class="note" id="v-terms">The 3D preview is simplified and for viewing only. It is not a print file. © islam.museum, all rights reserved. <a href="terms.html">Preview terms</a>.</p>
       <details id="v-credits-wrap" hidden><summary>Reference image credits</summary><ul id="v-credits"></ul></details>
@@ -61,6 +75,6 @@
   </div>
 </dialog>
 <footer><p>Part of <a href="https://islam.museum">islam.museum</a> · <a href="submit.html">Community models welcome</a> · <a href="terms.html">Terms &amp; model rights</a> · <a href="data/models.json">Catalogue (JSON)</a></p></footer>
-<script src="app.js?v=20270101b"></script>
+<script src="app.js?v=20270101c"></script>
 </body>
 </html>

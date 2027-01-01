@@ -7,6 +7,7 @@ let models = [], cat = "All", lastFocus = null;
 
 const isHttps = u => typeof u === "string" && /^https:\/\/[^\s]+$/.test(u);
 const listings = m => STORES.filter(([k]) => isHttps(m.listings && m.listings[k]));
+const mcListings = m => STORES.filter(([k]) => isHttps(m.multicolor && m.multicolor.listings && m.multicolor.listings[k]));
 const availability = m => listings(m).length ? "buy" : (m.preview ? "preview" : "research");
 const LABEL = { buy: "Available to print", preview: "3D preview · not yet for sale", research: "In research" };
 
@@ -77,6 +78,8 @@ function open(m) {
     mv.src = m.preview;
     if (reduceMotion) mv.removeAttribute("auto-rotate"); else mv.setAttribute("auto-rotate", "");
   } else { mv.removeAttribute("src"); mv.hidden = true; none.hidden = false; }
+  current = m; mcColors = {}; originals = {};
+  drawMulticolor(m); setTab("single", false);
   const ls = listings(m);
   $("v-buy").replaceChildren(...(ls.length ? ls.map(([k, n]) => el("a", { href: m.listings[k], target: "_blank", rel: "noopener", text: n + (((m.prices && m.prices[k]) || m.price) ? " · $" + ((m.prices && m.prices[k]) || m.price).toFixed(2) : "") })) :
     [el("p", { text: "Not listed on any marketplace yet." })]));
@@ -86,6 +89,59 @@ function open(m) {
   if (!dlg.open) dlg.showModal();
   document.title = m.name + " · 3d.islam.museum";
 }
+
+// ---- editions: Single color / Multicolor tabs ----
+let current = null, tab = "single", mcColors = {}, originals = {};
+const SINGLE = [0.92, 0.89, 0.82, 1];
+const tabs = { single: $("tab-single"), multi: $("tab-multi") }, panels = { single: $("panel-single"), multi: $("panel-multi") };
+const toRgba = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255).concat(1);
+function setTab(t, focus) {
+  tab = t;
+  for (const k of ["single", "multi"]) {
+    const on = k === t;
+    tabs[k].setAttribute("aria-selected", String(on)); tabs[k].tabIndex = on ? 0 : -1; panels[k].hidden = !on;
+  }
+  if (focus) tabs[t].focus();
+  applyColours();
+}
+for (const k of ["single", "multi"]) tabs[k].onclick = () => setTab(k, false);
+$("tab-single").parentElement.addEventListener("keydown", e => {
+  const order = ["single", "multi"], i = order.indexOf(tab);
+  const next = e.key === "ArrowRight" ? order[(i + 1) % 2] : e.key === "ArrowLeft" ? order[(i + 1) % 2] : e.key === "Home" ? "single" : e.key === "End" ? "multi" : null;
+  if (next) { e.preventDefault(); setTab(next, true); }
+});
+function applyColours() {
+  const mv = $("mv"), mc = current && current.multicolor;
+  if (!mv.model || !mc) return;
+  const byMat = {}; for (const p of mc.parts) if (p.material) byMat[p.material] = p;
+  for (const mat of mv.model.materials) {
+    const pbr = mat.pbrMetallicRoughness;
+    if (!(mat.name in originals)) originals[mat.name] = pbr.baseColorFactor.slice();
+    const p = byMat[mat.name];
+    pbr.setBaseColorFactor(tab === "single" ? SINGLE : (p && mc.geometry === "real") ? toRgba(mcColors[p.material] || p.color) : originals[mat.name]);
+  }
+}
+$("mv").addEventListener("load", applyColours);
+function drawMulticolor(m) {
+  const mc = m.multicolor || { status: "in-preparation", geometry: "planned", parts: [] };
+  const live = mcListings(m), real = mc.geometry === "real" && !!m.preview;
+  $("mc-status").textContent = mc.status === "on-hold" ? "On hold: no multicolor edition is being produced yet (rights or text review pending)." :
+    live.length ? "Multicolor edition available on the marketplaces below." :
+    "Multicolor edition in preparation. The colours here are an interactive preview only, not a printable file. Verified multicolor print packs will be linked here when they are ready.";
+  $("mc-geometry").textContent = real ? "These colours come from the model's real colour bodies (" + mc.parts.length + " bodies). Pick a colour to try filament combinations." :
+    "Planned palette. This model's colour bodies are not modelled yet, so the 3D preview does not change colour.";
+  $("mc-parts").replaceChildren(...mc.parts.map((p, n) => {
+    const id = "mc-c-" + n;
+    const pick = real && p.material ? el("input", { type: "color", id, value: p.color, "aria-label": "Preview colour for " + p.name }) : el("span", { class: "swatch", "aria-hidden": "true" });
+    if (pick.tagName === "SPAN") pick.style.backgroundColor = p.color;
+    if (pick.tagName === "INPUT") pick.addEventListener("input", () => { mcColors[p.material] = pick.value; if (tab === "multi") applyColours(); });
+    return el("li", {}, pick, el("span", {}, el("strong", { text: p.name }), " · " + p.filament + (p.regions ? " · " + p.regions : "")));
+  }));
+  $("mc-reset").hidden = !real;
+  $("mc-buy").replaceChildren(...(live.length ? live.map(([k, n]) => el("a", { href: m.multicolor.listings[k], target: "_blank", rel: "noopener", text: n + " · multicolor" })) :
+    [el("p", { text: "No multicolor listing yet. Single-color links are on the Single color tab." })]));
+}
+$("mc-reset").onclick = () => { mcColors = {}; if (current) drawMulticolor(current); applyColours(); };
 
 function closeViewer() {
   if (dlg.open) dlg.close();

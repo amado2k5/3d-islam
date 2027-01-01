@@ -40,6 +40,41 @@
   "price": 3.99,
   "prices": {
    "printables": 5.0
+  },
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Ka'ba",
+     "material": "kaaba",
+     "color": "#18181a",
+     "filament": "PLA Matte Black",
+     "regions": "the Ka'ba"
+    },
+    {
+     "name": "Gold",
+     "material": "gold",
+     "color": "#d6b25c",
+     "filament": "PLA Silk Gold",
+     "regions": "hizam band, minaret tops and crescents"
+    },
+    {
+     "name": "Plaza",
+     "material": "base",
+     "color": "#a8a8ac",
+     "filament": "PLA Matte Light Grey",
+     "regions": "mataf and plaza"
+    },
+    {
+     "name": "Buildings",
+     "material": "building",
+     "color": "#efe9dc",
+     "filament": "PLA Matte Ivory White",
+     "regions": "arcades, expansions and minarets"
+    }
+   ],
+   "listings": {}
   }
  },
  {
@@ -59,7 +94,42 @@
    "printables": 5.0
   },
   "preview_note": "Low-detail preview of the printable model (10 minarets, 27 sliding domes, the Green Dome). Available on Cults3D for $3.99. The download has main (170 mm) and large (210 mm) files that passed digital print checks.",
-  "fit": "Main file 114 × 170 × 47.5 mm fits 180 mm beds (Bambu A1 mini and up). Large file 140.8 × 210 × 58.7 mm fits 220 mm+ beds."
+  "fit": "Main file 114 × 170 × 47.5 mm fits 180 mm beds (Bambu A1 mini and up). Large file 140.8 × 210 × 58.7 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Metal finials",
+     "material": "part0",
+     "color": "#d8b25c",
+     "filament": "PLA Silk Gold",
+     "regions": "finials, crescents and dome caps"
+    },
+    {
+     "name": "Green dome",
+     "material": "part1",
+     "color": "#1e7846",
+     "filament": "PLA Matte Emerald Green",
+     "regions": "the green dome and drum"
+    },
+    {
+     "name": "Base",
+     "material": "part2",
+     "color": "#787a80",
+     "filament": "PLA Matte Slate Grey",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Building",
+     "material": "part3",
+     "color": "#e8e0ce",
+     "filament": "PLA Matte Ivory White",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "al-aqsa-qibli",
@@ -76,7 +146,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 123.5 × 170 × 61.5 mm fits 180 mm beds (Bambu A1 mini and up). Large file 152.6 × 210 × 76.0 mm fits 220 mm+ beds."
+  "fit": "Main file 123.5 × 170 × 61.5 mm fits 180 mm beds (Bambu A1 mini and up). Large file 152.6 × 210 × 76.0 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Roofs",
+     "material": "part0",
+     "color": "#8c9096",
+     "filament": "PLA Matte Slate Grey",
+     "regions": "roofs and domes"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#beb8aa",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Stone walls",
+     "material": "part2",
+     "color": "#e2d6bc",
+     "filament": "PLA Matte Sand Beige",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "dome-of-the-rock",
@@ -95,7 +193,42 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 170 × 170 × 117.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 144.8 mm fits 220 mm+ beds."
+  "fit": "Main file 170 × 170 × 117.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 144.8 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Gold",
+     "material": "part0",
+     "color": "#d6aa3c",
+     "filament": "PLA Silk Gold",
+     "regions": "finials, crescents, bands and door"
+    },
+    {
+     "name": "Roofs",
+     "material": "part1",
+     "color": "#969696",
+     "filament": "PLA Matte Light Grey",
+     "regions": "roofs and domes"
+    },
+    {
+     "name": "Base",
+     "material": "part2",
+     "color": "#beb8aa",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Walls",
+     "material": "part3",
+     "color": "#285ca0",
+     "filament": "PLA Matte Royal Blue",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "quba-mosque",
@@ -114,7 +247,35 @@
    "printables": 5.0
   },
   "preview_note": "Low-detail preview of the printable model (4 minarets, 56 domes). Available on Cults3D for $3.99. The download has main (170 mm) and large (210 mm) files that passed digital print checks.",
-  "fit": "Main file 110 × 170 × 63.4 mm fits 180 mm beds (Bambu A1 mini and up). Large file 135.9 × 210 × 78.3 mm fits 220 mm+ beds."
+  "fit": "Main file 110 × 170 × 63.4 mm fits 180 mm beds (Bambu A1 mini and up). Large file 135.9 × 210 × 78.3 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Metal finials",
+     "material": "part0",
+     "color": "#c4c8ce",
+     "filament": "PLA Silk Gold",
+     "regions": "finials, crescents and dome caps"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#787a80",
+     "filament": "PLA Matte Slate Grey",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Building",
+     "material": "part2",
+     "color": "#f4f2ec",
+     "filament": "PLA Matte Ivory White",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "great-mosque-kairouan",
@@ -131,7 +292,28 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 107.5 × 170 × 43.1 mm fits 180 mm beds (Bambu A1 mini and up). Large file 132.8 × 210 × 53.2 mm fits 220 mm+ beds."
+  "fit": "Main file 107.5 × 170 × 43.1 mm fits 180 mm beds (Bambu A1 mini and up). Large file 132.8 × 210 × 53.2 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Base",
+     "material": "part0",
+     "color": "#b0a082",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Stone walls",
+     "material": "part1",
+     "color": "#dec496",
+     "filament": "PLA Matte Sand Beige",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "umayyad-mosque",
@@ -148,7 +330,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 170 × 109.3 × 81.4 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 135.1 × 100.6 mm fits 220 mm+ beds."
+  "fit": "Main file 170 × 109.3 × 81.4 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 135.1 × 100.6 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Roofs",
+     "material": "part0",
+     "color": "#787e84",
+     "filament": "PLA Matte Slate Grey",
+     "regions": "roofs and domes"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#aaa496",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Stone walls",
+     "material": "part2",
+     "color": "#e2d6be",
+     "filament": "PLA Matte Sand Beige",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "ibn-tulun",
@@ -165,7 +375,28 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 170 × 170 × 42.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 52.1 mm fits 220 mm+ beds."
+  "fit": "Main file 170 × 170 × 42.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 52.1 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Base",
+     "material": "part0",
+     "color": "#b2a692",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Stone walls",
+     "material": "part1",
+     "color": "#d6be98",
+     "filament": "PLA Matte Sand Beige",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "great-mosque-samarra",
@@ -182,7 +413,28 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 95.4 × 170 × 44.8 mm fits 180 mm beds (Bambu A1 mini and up). Large file 117.8 × 210 × 55.4 mm fits 220 mm+ beds."
+  "fit": "Main file 95.4 × 170 × 44.8 mm fits 180 mm beds (Bambu A1 mini and up). Large file 117.8 × 210 × 55.4 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Base",
+     "material": "part0",
+     "color": "#c4b28c",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Brick",
+     "material": "part1",
+     "color": "#b68c60",
+     "filament": "PLA Matte Terracotta",
+     "regions": "brick walls and minaret"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "cordoba",
@@ -199,7 +451,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 130.8 × 170 × 53.1 mm fits 180 mm beds (Bambu A1 mini and up). Large file 161.5 × 210 × 65.6 mm fits 220 mm+ beds."
+  "fit": "Main file 130.8 × 170 × 53.1 mm fits 180 mm beds (Bambu A1 mini and up). Large file 161.5 × 210 × 65.6 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Roofs",
+     "material": "part0",
+     "color": "#b05c3c",
+     "filament": "PLA Matte Brick Red",
+     "regions": "roofs and domes"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#b0a692",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Stone walls",
+     "material": "part2",
+     "color": "#dec28c",
+     "filament": "PLA Matte Sand Beige",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "al-azhar",
@@ -216,7 +496,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 129 × 170 × 52.9 mm fits 180 mm beds (Bambu A1 mini and up). Large file 159.4 × 210 × 65.4 mm fits 220 mm+ beds."
+  "fit": "Main file 129 × 170 × 52.9 mm fits 180 mm beds (Bambu A1 mini and up). Large file 159.4 × 210 × 65.4 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Minaret tips",
+     "material": "part0",
+     "color": "#c8c8cc",
+     "filament": "PLA Matte Light Grey",
+     "regions": "minaret tops and finials"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#b0a692",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Stone walls",
+     "material": "part2",
+     "color": "#dec8a0",
+     "filament": "PLA Matte Sand Beige",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "al-qarawiyyin",
@@ -233,7 +541,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 170 × 139.9 × 54.3 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 172.8 × 67.1 mm fits 220 mm+ beds."
+  "fit": "Main file 170 × 139.9 × 54.3 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 172.8 × 67.1 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Roofs",
+     "material": "part0",
+     "color": "#28825a",
+     "filament": "PLA Matte Emerald Green",
+     "regions": "roofs and domes"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#b0a692",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Walls",
+     "material": "part2",
+     "color": "#f0ece2",
+     "filament": "PLA Matte Ivory White",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "hagia-sophia",
@@ -250,7 +586,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 156 × 170 × 100.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 192.8 × 210 × 123.8 mm fits 220 mm+ beds."
+  "fit": "Main file 156 × 170 × 100.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 192.8 × 210 × 123.8 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Lead domes",
+     "material": "part0",
+     "color": "#78808a",
+     "filament": "PLA Matte Slate Grey",
+     "regions": "domes, half-domes and minaret caps"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#aaa69e",
+     "filament": "PLA Matte Light Grey",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Stone walls",
+     "material": "part2",
+     "color": "#ce9476",
+     "filament": "PLA Matte Terracotta",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "suleymaniye",
@@ -267,7 +631,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 108.7 × 170 × 109.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 134.3 × 210 × 135 mm fits 220 mm+ beds."
+  "fit": "Main file 108.7 × 170 × 109.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 134.3 × 210 × 135 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Lead domes",
+     "material": "part0",
+     "color": "#78808a",
+     "filament": "PLA Matte Slate Grey",
+     "regions": "domes, half-domes and minaret caps"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#aaa69e",
+     "filament": "PLA Matte Light Grey",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Stone walls",
+     "material": "part2",
+     "color": "#d6d0c4",
+     "filament": "PLA Matte Light Grey",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "blue-mosque",
@@ -284,7 +676,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 102.2 × 170 × 86.3 mm fits 180 mm beds (Bambu A1 mini and up). Large file 126.2 × 210 × 106.6 mm fits 220 mm+ beds."
+  "fit": "Main file 102.2 × 170 × 86.3 mm fits 180 mm beds (Bambu A1 mini and up). Large file 126.2 × 210 × 106.6 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Lead domes",
+     "material": "part0",
+     "color": "#78808a",
+     "filament": "PLA Matte Slate Grey",
+     "regions": "domes, half-domes and minaret caps"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#aaa69e",
+     "filament": "PLA Matte Light Grey",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Stone walls",
+     "material": "part2",
+     "color": "#d6d0c4",
+     "filament": "PLA Matte Light Grey",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "selimiye",
@@ -301,7 +721,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 109.9 × 170 × 104.8 mm fits 180 mm beds (Bambu A1 mini and up). Large file 135.8 × 210 × 129.5 mm fits 220 mm+ beds."
+  "fit": "Main file 109.9 × 170 × 104.8 mm fits 180 mm beds (Bambu A1 mini and up). Large file 135.8 × 210 × 129.5 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Lead domes",
+     "material": "part0",
+     "color": "#78808a",
+     "filament": "PLA Matte Slate Grey",
+     "regions": "domes, half-domes and minaret caps"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#aaa69e",
+     "filament": "PLA Matte Light Grey",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Stone walls",
+     "material": "part2",
+     "color": "#d6d0c4",
+     "filament": "PLA Matte Light Grey",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "imam-mosque-isfahan",
@@ -318,7 +766,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 144 × 170 × 70.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 177.9 × 210 × 86.7 mm fits 220 mm+ beds."
+  "fit": "Main file 144 × 170 × 70.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 177.9 × 210 × 86.7 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Glazed tile",
+     "material": "part0",
+     "color": "#2896aa",
+     "filament": "PLA Matte Turquoise",
+     "regions": "tiled domes, portals and bands"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#b0a692",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Walls",
+     "material": "part2",
+     "color": "#d6c4a0",
+     "filament": "PLA Matte Sand Beige",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "sheikh-lotfollah",
@@ -335,7 +811,42 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 170 × 166.7 × 97.8 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 205.9 × 120.8 mm fits 220 mm+ beds."
+  "fit": "Main file 170 × 166.7 × 97.8 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 205.9 × 120.8 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Glazed tile",
+     "material": "part0",
+     "color": "#2896aa",
+     "filament": "PLA Matte Turquoise",
+     "regions": "tiled domes, portals and bands"
+    },
+    {
+     "name": "Dome",
+     "material": "part1",
+     "color": "#dec8a0",
+     "filament": "PLA Matte Sand Beige",
+     "regions": "main dome"
+    },
+    {
+     "name": "Base",
+     "material": "part2",
+     "color": "#b0a692",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Walls",
+     "material": "part3",
+     "color": "#d4c09c",
+     "filament": "PLA Matte Sand Beige",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "djenne",
@@ -352,7 +863,28 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 170 × 150 × 58.4 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 185.3 × 72.1 mm fits 220 mm+ beds."
+  "fit": "Main file 170 × 150 × 58.4 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 185.3 × 72.1 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Base",
+     "material": "part0",
+     "color": "#aa8c64",
+     "filament": "PLA Matte Terracotta",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Mud plaster",
+     "material": "part1",
+     "color": "#b08054",
+     "filament": "PLA Matte Terracotta",
+     "regions": "mud-plaster walls, towers and toron beams"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "badshahi",
@@ -369,7 +901,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 170 × 140.4 × 54.5 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 173.4 × 67.3 mm fits 220 mm+ beds."
+  "fit": "Main file 170 × 140.4 × 54.5 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 173.4 × 67.3 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "White marble",
+     "material": "part0",
+     "color": "#f0eee8",
+     "filament": "PLA Matte Ivory White",
+     "regions": "domes, minarets and marble inlay"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#b0a692",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Red sandstone",
+     "material": "part2",
+     "color": "#aa4a38",
+     "filament": "PLA Matte Brick Red",
+     "regions": "sandstone walls and gateways"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "jama-masjid-delhi",
@@ -386,7 +946,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 170 × 155.7 × 66.5 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 192.3 × 82.1 mm fits 220 mm+ beds."
+  "fit": "Main file 170 × 155.7 × 66.5 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 192.3 × 82.1 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "White marble",
+     "material": "part0",
+     "color": "#f0eee8",
+     "filament": "PLA Matte Ivory White",
+     "regions": "domes, minarets and marble inlay"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#b0a692",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Red sandstone",
+     "material": "part2",
+     "color": "#aa4a38",
+     "filament": "PLA Matte Brick Red",
+     "regions": "sandstone walls and gateways"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "bibi-khanym",
@@ -403,7 +991,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 170 × 115.4 × 81.5 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 142.5 × 100.6 mm fits 220 mm+ beds."
+  "fit": "Main file 170 × 115.4 × 81.5 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 142.5 × 100.6 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Glazed tile",
+     "material": "part0",
+     "color": "#2896aa",
+     "filament": "PLA Matte Turquoise",
+     "regions": "tiled domes, portals and bands"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#b0a692",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Brick",
+     "material": "part2",
+     "color": "#c4a076",
+     "filament": "PLA Matte Terracotta",
+     "regions": "brick walls and minaret"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "xian-great-mosque",
@@ -420,7 +1036,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 170 × 60 × 33.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 74.1 × 41 mm fits 220 mm+ beds."
+  "fit": "Main file 170 × 60 × 33.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 74.1 × 41 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Roofs",
+     "material": "part0",
+     "color": "#3c6e6e",
+     "filament": "PLA Matte Stone",
+     "regions": "roofs and domes"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#b0a692",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Walls",
+     "material": "part2",
+     "color": "#bebab2",
+     "filament": "PLA Matte Light Grey",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "muhammad-ali",
@@ -437,7 +1081,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 90 × 170 × 128.1 mm fits 180 mm beds (Bambu A1 mini and up). Large file 111.2 × 210 × 158.2 mm fits 220 mm+ beds."
+  "fit": "Main file 90 × 170 × 128.1 mm fits 180 mm beds (Bambu A1 mini and up). Large file 111.2 × 210 × 158.2 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Lead domes",
+     "material": "part0",
+     "color": "#78808a",
+     "filament": "PLA Matte Slate Grey",
+     "regions": "domes, half-domes and minaret caps"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#b0a692",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Stone walls",
+     "material": "part2",
+     "color": "#e2dccc",
+     "filament": "PLA Matte Ivory White",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "sultan-hassan",
@@ -454,7 +1126,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 131.9 × 170 × 90.1 mm fits 180 mm beds (Bambu A1 mini and up). Large file 162.9 × 210 × 111.3 mm fits 220 mm+ beds."
+  "fit": "Main file 131.9 × 170 × 90.1 mm fits 180 mm beds (Bambu A1 mini and up). Large file 162.9 × 210 × 111.3 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Dome",
+     "material": "part0",
+     "color": "#968c7e",
+     "filament": "PLA Matte Stone",
+     "regions": "main dome"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#b0a692",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Stone walls",
+     "material": "part2",
+     "color": "#ceb892",
+     "filament": "PLA Matte Sand Beige",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "hassan-ii",
@@ -469,6 +1169,27 @@
   "price": 3.99,
   "prices": {
    "printables": 5.0
+  },
+  "multicolor": {
+   "status": "on-hold",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Stone",
+     "material": null,
+     "color": "#efe6cf",
+     "filament": "PLA Matte Ivory",
+     "regions": "walls"
+    },
+    {
+     "name": "Zellige",
+     "material": null,
+     "color": "#1f7a5a",
+     "filament": "PLA Matte Green",
+     "regions": "minaret panels and roofs"
+    }
+   ],
+   "listings": {}
   }
  },
  {
@@ -484,6 +1205,27 @@
   "price": 3.99,
   "prices": {
    "printables": 5.0
+  },
+  "multicolor": {
+   "status": "on-hold",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Marble",
+     "material": null,
+     "color": "#f5f5f2",
+     "filament": "PLA Matte White",
+     "regions": "walls, domes, minarets"
+    },
+    {
+     "name": "Gold",
+     "material": null,
+     "color": "#d6b25c",
+     "filament": "PLA Silk Gold",
+     "regions": "finials"
+    }
+   ],
+   "listings": {}
   }
  },
  {
@@ -499,6 +1241,27 @@
   "price": 3.99,
   "prices": {
    "printables": 5.0
+  },
+  "multicolor": {
+   "status": "on-hold",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Concrete",
+     "material": null,
+     "color": "#e6e3dc",
+     "filament": "PLA Matte White",
+     "regions": "hall and minarets"
+    },
+    {
+     "name": "Accents",
+     "material": null,
+     "color": "#8c8f94",
+     "filament": "PLA Matte Grey",
+     "regions": "base and tips"
+    }
+   ],
+   "listings": {}
   }
  },
  {
@@ -514,6 +1277,27 @@
   "price": 3.99,
   "prices": {
    "printables": 5.0
+  },
+  "multicolor": {
+   "status": "on-hold",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Walls",
+     "material": null,
+     "color": "#f2f0ea",
+     "filament": "PLA Matte White",
+     "regions": "hall and dome"
+    },
+    {
+     "name": "Steel",
+     "material": null,
+     "color": "#b8bcc2",
+     "filament": "PLA Silk Silver",
+     "regions": "minaret spire"
+    }
+   ],
+   "listings": {}
   }
  },
  {
@@ -531,7 +1315,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 170 × 147.3 × 106.7 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 182 × 131.8 mm fits 220 mm+ beds."
+  "fit": "Main file 170 × 147.3 × 106.7 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 182 × 131.8 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Dome",
+     "material": "part0",
+     "color": "#78968c",
+     "filament": "PLA Matte Stone",
+     "regions": "main dome"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#b0a692",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Brick",
+     "material": "part2",
+     "color": "#c4a076",
+     "filament": "PLA Matte Terracotta",
+     "regions": "brick walls and minaret"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "fanoos-classic",
@@ -548,7 +1360,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Two parts: body 95 × 110 × 109 mm and lid 81 × 94 × 76 mm; each fits 180 mm beds (Bambu A1 mini and up). About 185 mm tall assembled."
+  "fit": "Two parts: body 95 × 110 × 109 mm and lid 81 × 94 × 76 mm; each fits 180 mm beds (Bambu A1 mini and up). About 185 mm tall assembled.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Frame",
+     "material": null,
+     "color": "#d6b25c",
+     "filament": "PLA Silk Gold",
+     "regions": "base, window frames, lid, finial and ring"
+    },
+    {
+     "name": "Window panels",
+     "material": null,
+     "color": "#2f7fb8",
+     "filament": "PLA Translucent Blue",
+     "regions": "inset panels in each arch window (separate 1.2 mm insert bodies)"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "fanoos-moroccan",
@@ -565,7 +1398,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Two parts: body 94 × 94 × 112 mm and lid 94 × 94 × 84 mm; each fits 180 mm beds. About 190 mm tall assembled."
+  "fit": "Two parts: body 94 × 94 × 112 mm and lid 94 × 94 × 84 mm; each fits 180 mm beds. About 190 mm tall assembled.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Body",
+     "material": null,
+     "color": "#c8963c",
+     "filament": "PLA Silk Bronze",
+     "regions": "pierced walls and lid"
+    },
+    {
+     "name": "Trim",
+     "material": null,
+     "color": "#1d1d1f",
+     "filament": "PLA Matte Black",
+     "regions": "base band, top collar and ring"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "fanoos-mini-set",
@@ -582,7 +1436,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "All four fit on one plate under 170 mm; each ornament is about 20 × 21 × 50 mm."
+  "fit": "All four fit on one plate under 170 mm; each ornament is about 20 × 21 × 50 mm.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Lanterns",
+     "material": null,
+     "color": "#d6b25c",
+     "filament": "PLA Silk Gold",
+     "regions": "bodies and caps"
+    },
+    {
+     "name": "Panels",
+     "material": null,
+     "color": "#b8322f",
+     "filament": "PLA Matte Red",
+     "regions": "raised side panels"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "zeena-crescent-star",
@@ -599,7 +1474,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 157.1 × 56.3 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 75.2 × 227.2 mm needs a 220 mm+ bed with at least 230 mm build height (not the Prusa MK4S, which is 220 mm tall)."
+  "fit": "Main file 157.1 × 56.3 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 75.2 × 227.2 mm needs a 220 mm+ bed with at least 230 mm build height (not the Prusa MK4S, which is 220 mm tall).",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Crescent",
+     "material": "part0",
+     "color": "#d8b25c",
+     "filament": "PLA Silk Gold",
+     "regions": "crescent and star"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#3c3c46",
+     "filament": "PLA Matte Slate Grey",
+     "regions": "plinth / ground plate / back plate"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "zeena-eid-sign",
@@ -607,7 +1503,7 @@
   "category": "Ramadan & Eid",
   "location": null,
   "date": null,
-  "summary": "Free-standing bilingual sign",
+  "summary": "Wall plaque with Eid Mubarak in Arabic calligraphy",
   "poster": "models/zeena-eid-sign/poster.webp",
   "listings": {},
   "preview": "models/zeena-eid-sign/preview.glb",
@@ -616,7 +1512,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "160 × 90 × 5 mm, fits 180 mm beds."
+  "fit": "160 × 90 × 5 mm, fits 180 mm beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Lettering",
+     "material": "part0",
+     "color": "#d6aa3c",
+     "filament": "PLA Silk Gold",
+     "regions": "raised calligraphy, frame and crescent"
+    },
+    {
+     "name": "Plate",
+     "material": "part1",
+     "color": "#f0ece1",
+     "filament": "PLA Matte Ivory White",
+     "regions": "background plate"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "zeena-bunting",
@@ -633,7 +1550,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Two plates of two pennants, 146 × 90 mm each; each pennant 70 × 90 × 2.5 mm."
+  "fit": "Two plates of two pennants, 146 × 90 mm each; each pennant 70 × 90 × 2.5 mm.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Pennants",
+     "material": "part0",
+     "color": "#1e5a78",
+     "filament": "PLA Matte Royal Blue",
+     "regions": "pennant plates"
+    },
+    {
+     "name": "Motifs",
+     "material": "part1",
+     "color": "#f0d278",
+     "filament": "PLA Matte Sand Beige",
+     "regions": "raised motifs"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "zeena-countdown",
@@ -650,7 +1588,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Board and peg print together on one plate, 168 × 146 mm (fits 180 mm beds)."
+  "fit": "Board and peg print together on one plate, 168 × 146 mm (fits 180 mm beds).",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Base",
+     "material": "part0",
+     "color": "#f0ece1",
+     "filament": "PLA Matte Ivory White",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Raised details",
+     "material": "part1",
+     "color": "#d6aa3c",
+     "filament": "PLA Silk Gold",
+     "regions": "raised lettering, numbers and motifs above the colour-change height"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "arabesque-girih-tile",
@@ -667,7 +1626,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Set of 5 tiles on one 155.7 × 147.3 mm plate (30 mm edges)."
+  "fit": "Set of 5 tiles on one 155.7 × 147.3 mm plate (30 mm edges).",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Glazed tile",
+     "material": "part0",
+     "color": "#e6dec8",
+     "filament": "PLA Matte Ivory White",
+     "regions": "tiled domes, portals and bands"
+    },
+    {
+     "name": "Strapwork",
+     "material": "part1",
+     "color": "#287896",
+     "filament": "PLA Matte Royal Blue",
+     "regions": "interlaced strap bands"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "arabesque-alhambra-panel",
@@ -684,7 +1664,28 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 160 × 160 × 8 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 10.5 mm fits 220 mm+ beds."
+  "fit": "Main file 160 × 160 × 8 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 10.5 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Back plate",
+     "material": null,
+     "color": "#e8dcc0",
+     "filament": "PLA Matte Ivory",
+     "regions": "4 mm plate"
+    },
+    {
+     "name": "Interlace",
+     "material": null,
+     "color": "#1f6f8b",
+     "filament": "PLA Matte Teal",
+     "regions": "raised star-and-cross bands above 4 mm (layer colour change)"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "arabesque-rosette-lamp",
@@ -701,7 +1702,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "95 × 95 × 130 mm, fits 180 mm beds."
+  "fit": "95 × 95 × 130 mm, fits 180 mm beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Shade",
+     "material": null,
+     "color": "#efe6cf",
+     "filament": "PLA Translucent Natural",
+     "regions": "walls (glows)"
+    },
+    {
+     "name": "Rims",
+     "material": null,
+     "color": "#d6b25c",
+     "filament": "PLA Silk Gold",
+     "regions": "top and bottom rims"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "arabesque-mashrabiya",
@@ -718,7 +1740,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "170 × 170 × 6.4 mm (fits 180 mm beds); large 210 × 210 × 7.9 mm."
+  "fit": "170 × 170 × 6.4 mm (fits 180 mm beds); large 210 × 210 × 7.9 mm.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Lattice",
+     "material": null,
+     "color": "#8a5a34",
+     "filament": "PLA Wood-fill Walnut",
+     "regions": "lattice and frame"
+    },
+    {
+     "name": "Medallion",
+     "material": null,
+     "color": "#d6b25c",
+     "filament": "PLA Silk Gold",
+     "regions": "centre star medallion face"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "tray-dates",
@@ -735,7 +1778,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 170 × 170 × 34.9 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 43 mm fits 220 mm+ beds."
+  "fit": "Main file 170 × 170 × 34.9 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 43 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Tray",
+     "material": null,
+     "color": "#6f4a2e",
+     "filament": "PLA Wood-fill",
+     "regions": "floor and walls"
+    },
+    {
+     "name": "Star",
+     "material": null,
+     "color": "#d6b25c",
+     "filament": "PLA Silk Gold",
+     "regions": "central star compartment walls"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "tray-moroccan",
@@ -752,7 +1816,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 170 × 170 × 26.4 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 32.6 mm fits 220 mm+ beds."
+  "fit": "Main file 170 × 170 × 26.4 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 32.6 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Tray",
+     "material": null,
+     "color": "#c4964f",
+     "filament": "PLA Silk Brass",
+     "regions": "tray body"
+    },
+    {
+     "name": "Rosette",
+     "material": null,
+     "color": "#1f5f8b",
+     "filament": "PLA Matte Blue",
+     "regions": "raised rosette top layers"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "tray-crescent",
@@ -769,7 +1854,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 121.5 × 170 × 43 mm fits 180 mm beds (Bambu A1 mini and up). Large file 150 × 210 × 53.1 mm fits 220 mm+ beds."
+  "fit": "Main file 121.5 × 170 × 43 mm fits 180 mm beds (Bambu A1 mini and up). Large file 150 × 210 × 53.1 mm fits 220 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Tray",
+     "material": null,
+     "color": "#d6b25c",
+     "filament": "PLA Silk Gold",
+     "regions": "crescent tray"
+    },
+    {
+     "name": "Star",
+     "material": null,
+     "color": "#f2ead8",
+     "filament": "PLA Matte Ivory",
+     "regions": "star accent"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "inv-astrolabe",
@@ -786,7 +1892,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Five flat parts, the largest 110 × 126 mm; print them on two plates on a 180 mm bed."
+  "fit": "Five flat parts, the largest 110 × 126 mm; print them on two plates on a 180 mm bed.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Base",
+     "material": "part0",
+     "color": "#f0ece1",
+     "filament": "PLA Matte Ivory White",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Raised details",
+     "material": "part1",
+     "color": "#d6aa3c",
+     "filament": "PLA Silk Gold",
+     "regions": "raised lettering, numbers and motifs above the colour-change height"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "inv-jazari-elephant",
@@ -803,7 +1930,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 147.6 × 75.9 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 208.3 × 107.2 × 240 mm needs a 220 mm+ bed with at least 240 mm build height (e.g. Bambu A1/P1S/X1, Creality K1C, Ender-3 V3 SE; not the Prusa MK4S, which is 220 mm tall)."
+  "fit": "Main file 147.6 × 75.9 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 208.3 × 107.2 × 240 mm needs a 220 mm+ bed with at least 240 mm build height (e.g. Bambu A1/P1S/X1, Creality K1C, Ender-3 V3 SE; not the Prusa MK4S, which is 220 mm tall).",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Gold",
+     "material": "part0",
+     "color": "#d6aa3c",
+     "filament": "PLA Silk Gold",
+     "regions": "finials, crescents, bands and door"
+    },
+    {
+     "name": "Red sandstone",
+     "material": "part1",
+     "color": "#a02828",
+     "filament": "PLA Matte Brick Red",
+     "regions": "sandstone walls and gateways"
+    },
+    {
+     "name": "Elephant",
+     "material": "part2",
+     "color": "#96969b",
+     "filament": "PLA Matte Light Grey",
+     "regions": "elephant and plinth"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "inv-armillary",
@@ -820,7 +1975,28 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 141.7 × 141.7 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 200 × 200 × 240 mm needs a 220 mm+ bed with at least 240 mm build height (e.g. Bambu A1/P1S/X1, Creality K1C, Ender-3 V3 SE; not the Prusa MK4S, which is 220 mm tall)."
+  "fit": "Main file 141.7 × 141.7 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 200 × 200 × 240 mm needs a 220 mm+ bed with at least 240 mm build height (e.g. Bambu A1/P1S/X1, Creality K1C, Ender-3 V3 SE; not the Prusa MK4S, which is 220 mm tall).",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Rings",
+     "material": "part0",
+     "color": "#d6aa3c",
+     "filament": "PLA Silk Gold",
+     "regions": "rings, axis and earth"
+    },
+    {
+     "name": "Stand",
+     "material": "part1",
+     "color": "#5a3c28",
+     "filament": "PLA Matte Stone",
+     "regions": "stand and pedestal"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "inv-celestial-globe",
@@ -837,15 +2013,36 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 150.3 × 135.3 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 189 × 237.5 mm needs a 220 mm+ bed with at least 240 mm build height (e.g. Bambu A1/P1S/X1, Creality K1C, Ender-3 V3 SE; not the Prusa MK4S, which is 220 mm tall)."
+  "fit": "Main file 150.3 × 135.3 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 189 × 237.5 mm needs a 220 mm+ bed with at least 240 mm build height (e.g. Bambu A1/P1S/X1, Creality K1C, Ender-3 V3 SE; not the Prusa MK4S, which is 220 mm tall).",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Stand",
+     "material": "part0",
+     "color": "#d6aa3c",
+     "filament": "PLA Silk Gold",
+     "regions": "stand and pedestal"
+    },
+    {
+     "name": "Globe",
+     "material": "part1",
+     "color": "#283c78",
+     "filament": "PLA Matte Royal Blue",
+     "regions": "sphere, bands and stars"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "inv-qibla-compass",
-  "name": "Qibla Indicator / Sundial",
+  "name": "Qibla Indicator Dial",
   "category": "Inventions",
   "location": null,
   "date": null,
-  "summary": "Qibla finder with horizontal sundial",
+  "summary": "Qibla dial for a button compass, with a rotating pointer bezel",
   "poster": "models/inv-qibla-compass/poster.webp",
   "listings": {},
   "preview": "models/inv-qibla-compass/preview.glb",
@@ -854,7 +2051,35 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Dial 90 × 90 mm and bezel 88 × 96 mm, both fit 180 mm beds."
+  "fit": "Dial 90 × 90 mm and bezel 88 × 96 mm, both fit 180 mm beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Dial",
+     "material": null,
+     "color": "#f2ead8",
+     "filament": "PLA Matte Ivory",
+     "regions": "dial disc"
+    },
+    {
+     "name": "Markings",
+     "material": null,
+     "color": "#1d1d1f",
+     "filament": "PLA Matte Black",
+     "regions": "raised ticks and letters (layer change at 9 mm)"
+    },
+    {
+     "name": "Bezel",
+     "material": null,
+     "color": "#d6b25c",
+     "filament": "PLA Silk Gold",
+     "regions": "rotating bezel (separate part)"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "inv-jazari-pump",
@@ -871,7 +2096,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "All five parts on one plate, 150 × 120 mm."
+  "fit": "All five parts on one plate, 150 × 120 mm.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Base",
+     "material": null,
+     "color": "#8a5a34",
+     "filament": "PLA Wood-fill",
+     "regions": "base and cylinders"
+    },
+    {
+     "name": "Mechanism",
+     "material": null,
+     "color": "#c4964f",
+     "filament": "PLA Silk Brass",
+     "regions": "wheel, pin and rods (separate parts)"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "inv-ibn-firnas",
@@ -888,7 +2134,35 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Glider and stand on one plate, 150 × 102 mm."
+  "fit": "Glider and stand on one plate, 150 × 102 mm.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Wing",
+     "material": null,
+     "color": "#efe6cf",
+     "filament": "PLA Matte Ivory",
+     "regions": "wing frame"
+    },
+    {
+     "name": "Ribs",
+     "material": null,
+     "color": "#8a5a34",
+     "filament": "PLA Wood-fill",
+     "regions": "raised feather ribs (layer change at 3 mm)"
+    },
+    {
+     "name": "Stand",
+     "material": null,
+     "color": "#1d1d1f",
+     "filament": "PLA Matte Black",
+     "regions": "stand (separate part)"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "req-kaaba",
@@ -905,7 +2179,35 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at both sizes. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 109 × 126 × 120 mm fits 180 mm beds (Bambu A1 mini and up). Large file 153 × 176 × 168 mm fits 180 mm+ beds."
+  "fit": "Main file 109 × 126 × 120 mm fits 180 mm beds (Bambu A1 mini and up). Large file 153 × 176 × 168 mm fits 180 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Gold",
+     "material": "part0",
+     "color": "#d6aa3c",
+     "filament": "PLA Silk Gold",
+     "regions": "finials, crescents, bands and door"
+    },
+    {
+     "name": "Base",
+     "material": "part1",
+     "color": "#a0a0a4",
+     "filament": "PLA Matte Light Grey",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Kiswah",
+     "material": "part2",
+     "color": "#141416",
+     "filament": "PLA Matte Black",
+     "regions": "black kiswah cloth"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "req-green-dome",
@@ -922,7 +2224,42 @@
    "printables": 5.0
   },
   "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at both sizes. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Main file 96 × 96 × 113 mm fits 180 mm beds. Large file 134 × 134 × 159 mm fits 180 mm+ beds."
+  "fit": "Main file 96 × 96 × 113 mm fits 180 mm beds. Large file 134 × 134 × 159 mm fits 180 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Gold",
+     "material": "part0",
+     "color": "#d6aa3c",
+     "filament": "PLA Silk Gold",
+     "regions": "finials, crescents, bands and door"
+    },
+    {
+     "name": "Green dome",
+     "material": "part1",
+     "color": "#1e7846",
+     "filament": "PLA Matte Emerald Green",
+     "regions": "the green dome and drum"
+    },
+    {
+     "name": "Base",
+     "material": "part2",
+     "color": "#a09682",
+     "filament": "PLA Matte Stone",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Stone walls",
+     "material": "part3",
+     "color": "#e8dec8",
+     "filament": "PLA Matte Ivory White",
+     "regions": "walls, arcades, minaret shafts"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "req-ayat-kursi",
@@ -937,6 +2274,27 @@
   "price": 3.99,
   "prices": {
    "printables": 5.0
+  },
+  "multicolor": {
+   "status": "on-hold",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Panel",
+     "material": null,
+     "color": "#1d1d1f",
+     "filament": "PLA Matte Black",
+     "regions": "panel"
+    },
+    {
+     "name": "Text",
+     "material": null,
+     "color": "#d6b25c",
+     "filament": "PLA Silk Gold",
+     "regions": "verified calligraphy (pending review)"
+    }
+   ],
+   "listings": {}
   }
  },
  {
@@ -954,7 +2312,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Each medallion 110 × 110 mm: one per plate on 180 mm beds, or both together on 230 mm+ beds."
+  "fit": "Each medallion 110 × 110 mm: one per plate on 180 mm beds, or both together on 230 mm+ beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Base",
+     "material": "part0",
+     "color": "#f0ece1",
+     "filament": "PLA Matte Ivory White",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Raised details",
+     "material": "part1",
+     "color": "#d6aa3c",
+     "filament": "PLA Silk Gold",
+     "regions": "raised lettering, numbers and motifs above the colour-change height"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "req-4-quls",
@@ -969,6 +2348,27 @@
   "price": 3.99,
   "prices": {
    "printables": 5.0
+  },
+  "multicolor": {
+   "status": "on-hold",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Panels",
+     "material": null,
+     "color": "#f2ead8",
+     "filament": "PLA Matte Ivory",
+     "regions": "four panels"
+    },
+    {
+     "name": "Text",
+     "material": null,
+     "color": "#1f5f8b",
+     "filament": "PLA Matte Blue",
+     "regions": "verified calligraphy (pending review)"
+    }
+   ],
+   "listings": {}
   }
  },
  {
@@ -986,15 +2386,36 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Each board 110 × 170 mm; one per plate on 180 mm beds."
+  "fit": "Each board 110 × 170 mm; one per plate on 180 mm beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Board A",
+     "material": null,
+     "color": "#8a5a34",
+     "filament": "PLA Wood-fill Walnut",
+     "regions": "board A"
+    },
+    {
+     "name": "Board B",
+     "material": null,
+     "color": "#c49a6c",
+     "filament": "PLA Wood-fill Light",
+     "regions": "board B (contrasting X)"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "req-tasbih",
-  "name": "Tasbih Counter / Bead Organizer",
+  "name": "Tasbih Bead Dish",
   "category": "Most requested",
   "location": null,
   "date": null,
-  "summary": "Prayer bead holder",
+  "summary": "Dish with a bead channel to keep a tasbih tidy",
   "poster": "models/req-tasbih/poster.webp",
   "listings": {},
   "preview": "models/req-tasbih/preview.glb",
@@ -1003,7 +2424,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "101 × 101 × 12 mm, fits any mainstream bed."
+  "fit": "101 × 101 × 12 mm, fits any mainstream bed.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Dish",
+     "material": null,
+     "color": "#3c6e5a",
+     "filament": "PLA Matte Green",
+     "regions": "dish body"
+    },
+    {
+     "name": "Star",
+     "material": null,
+     "color": "#d6b25c",
+     "filament": "PLA Silk Gold",
+     "regions": "raised star above 3 mm"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "req-mosque-shadow",
@@ -1020,7 +2462,28 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "103 × 103 × 125 mm, fits 180 mm beds."
+  "fit": "103 × 103 × 125 mm, fits 180 mm beds.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "planned",
+   "parts": [
+    {
+     "name": "Shade",
+     "material": null,
+     "color": "#efe6cf",
+     "filament": "PLA Translucent Natural",
+     "regions": "walls"
+    },
+    {
+     "name": "Rims",
+     "material": null,
+     "color": "#1d1d1f",
+     "filament": "PLA Matte Black",
+     "regions": "base and top rims"
+    }
+   ],
+   "listings": {}
+  }
  },
  {
   "id": "req-prayer-mat-keychain",
@@ -1037,6 +2500,27 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "All four on one plate, 149 × 52 mm."
+  "fit": "All four on one plate, 149 × 52 mm.",
+  "multicolor": {
+   "status": "in-preparation",
+   "geometry": "real",
+   "parts": [
+    {
+     "name": "Base",
+     "material": "part0",
+     "color": "#f0ece1",
+     "filament": "PLA Matte Ivory White",
+     "regions": "plinth / ground plate / back plate"
+    },
+    {
+     "name": "Raised details",
+     "material": "part1",
+     "color": "#d6aa3c",
+     "filament": "PLA Silk Gold",
+     "regions": "raised lettering, numbers and motifs above the colour-change height"
+    }
+   ],
+   "listings": {}
+  }
  }
 ]

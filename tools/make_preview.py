@@ -47,6 +47,10 @@ out.apply_transform(trimesh.transformations.rotation_matrix(-math.pi / 2, [1, 0,
 dst = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site", "models", a.id)
 os.makedirs(dst, exist_ok=True)
 out.export(os.path.join(dst, "preview.glb"))
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from preview_materials import convert
+convert(os.path.join(dst, "preview.glb"))          # one named material per colour body (Multicolor tab)
 n = sum(len(g.faces) for g in out.geometry.values())
 assert n <= 20000, f"preview has {n} faces; the rights guard allows at most 20000"
 print(a.id, "preview faces:", n)
