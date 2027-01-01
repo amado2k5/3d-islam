@@ -47,7 +47,11 @@ with socketserver.TCPServer(("127.0.0.1", 0), functools.partial(Q, directory=SIT
         pg.wait_for_function("document.getElementById('mv').loaded === true", timeout=60000)
         check(True, "GLB preview loads in model-viewer")
         check(not pg.locator("#no-model").is_visible(), "placeholder hidden when preview exists")
-        check(pg.locator("#v-buy a").count() == 0 and "Not listed" in pg.locator("#v-buy").inner_text(), "no fake buy links")
+        real = {v for v in (data[0].get("listings") or {}).values() if str(v).startswith("https://")}
+        shown = {pg.locator("#v-buy a").nth(i).get_attribute("href") for i in range(pg.locator("#v-buy a").count())}
+        check(shown == real and (real or "Not listed" in pg.locator("#v-buy").inner_text()), f"buy links exactly match catalogue listings ({len(real)})")
+        if real:
+            check(all(pg.locator("#v-buy a").nth(i).get_attribute("rel") == "noopener" for i in range(len(real))), "buy links open safely (rel=noopener)")
         check(pg.locator("#v-credits li").count() >= 1, "image credits shown")
         pg.screenshot(path="/tmp/site-dialog.png")
         pg.keyboard.press("Escape"); pg.wait_for_timeout(300)
