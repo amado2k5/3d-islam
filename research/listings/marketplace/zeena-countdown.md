@@ -13,6 +13,9 @@ Original islam.museum design (not a replica), so no third-party image rights are
 - zeena-countdown-board-native.stl
 - zeena-countdown-peg-native.stl
 
+## Assembly
+Each night of Ramadan, move the crescent peg (5.0 mm pin) to the next numbered hole (5.4 mm).
+
 ## Dimensions (validated files)
 | Part | Size | Extents |
 |---|---|---|

@@ -15,6 +15,9 @@ Five watertight parts. Thickened the rod eyes (they were 0.6 mm rings).
 A simplified demonstrator of al-Jazari's twin-cylinder pump (1206): the crank wheel turns on a printed pin and two rods slide in opposed cylinders. It is a loose linkage for display, not a working water pump.
 Original simplified design after al-Jazari's description; not a reconstruction. 
 
+## Assembly
+Push the printed pin through the wheel (5.3 mm bore, turns freely) into the 5.4 mm hole in the axle post. Hook each rod's eye over the wheel's crank pin and slide the other end into a cylinder. It is a loose display linkage, not a working pump.
+
 ## Print settings
 0.4 mm nozzle, 0.2 mm layers. Print the base upright; the cylinders' bores may need light cleanup.
 

@@ -12,6 +12,9 @@ Original layout; the font is Amiri (OFL 1.1, https://github.com/aliftype/amiri).
 - req-allah-muhammad-allah-native.stl
 - req-allah-muhammad-muhammad-native.stl
 
+## Assembly
+Hang each medallion on a screw head using the keyhole slot on the back.
+
 ## Dimensions (validated files)
 | Part | Size | Extents |
 |---|---|---|

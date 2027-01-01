@@ -15,6 +15,9 @@ Original islam.museum design (not a replica).
 - fanoos-mini-set-octa-native.stl
 - fanoos-mini-set-onion-native.stl
 
+## Assembly
+Thread a cord or hook through each ornament's ring.
+
 ## Dimensions (validated files)
 | Part | Size | Extents |
 |---|---|---|

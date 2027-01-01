@@ -12,6 +12,9 @@ Two watertight medallions.
 Two 110 mm medallions with the words الله and محمد raised 2 mm (colour change at 3 mm), a raised border and a keyhole hanger. Text shaped with HarfBuzz in Amiri Bold (SIL Open Font License); the rendering was checked visually (the Allah ligature includes its shadda and superscript alef).
 Original layout; the font is Amiri (OFL 1.1, https://github.com/aliftype/amiri). 
 
+## Assembly
+Hang each medallion on a screw head using the keyhole slot on the back.
+
 ## Print settings
 0.4 mm nozzle, 0.12–0.16 mm layers, flat, colour change at 3 mm.
 

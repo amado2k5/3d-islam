@@ -16,6 +16,9 @@ Original simplified design after al-Jazari's description; not a reconstruction.
 - inv-jazari-pump-rod-b-native.stl
 - inv-jazari-pump-wheel-native.stl
 
+## Assembly
+Push the printed pin through the wheel (5.3 mm bore, turns freely) into the 5.4 mm hole in the axle post. Hook each rod's eye over the wheel's crank pin and slide the other end into a cylinder. It is a loose display linkage, not a working pump.
+
 ## Dimensions (validated files)
 | Part | Size | Extents |
 |---|---|---|
@@ -38,7 +41,7 @@ Each file is checked for a closed (watertight) manifold mesh with consistent win
 These are digital checks only. **No physical test print has been made yet**; print settings are recommendations.
 
 ## Print settings
-0.4 mm nozzle, 0.2 mm layers. Print the base upright; the cylinders' bores may need light cleanup.
+0.4 mm nozzle, 0.2 mm layers. Print the base upright; the cylinders' bores may need light cleanup. Print the small pin upright with a 5 mm brim (small bed contact).
 
 ## Price
 $3.99 on Cults3D, Thangs and MyMiniFactory; $5.00 on Printables (store minimum). MakerWorld and Thingiverse do not sell individual paid models. Creality Cloud: confirm fees at sign-in. See research/pricing.md.

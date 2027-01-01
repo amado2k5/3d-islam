@@ -28,7 +28,8 @@ throne = unary_union([Polygon([(-12, 50), (12, 50), (6, 64), (-6, 64)]), Point(0
 mater_base = extrude(unary_union([limb, throne]).difference(Point(0, 64).buffer(3.0)).difference(HOLE), 3.0)
 ticks = unary_union([affinity.rotate(sbox(-0.6, 49.5, 0.6, 54.0), 10 * k, origin=(0, 0)) for k in range(36)])
 rim = extrude(Point(0, 0).buffer(55).difference(Point(0, 0).buffer(R_PLATE + 0.5)), 2.6, 3.0)
-mater = subtract(union([mater_base, rim]), [extrude(ticks.intersection(Point(0, 0).buffer(55).difference(Point(0,0).buffer(R_PLATE + 0.5))), 1.0, 4.8)])
+mater = subtract(union([mater_base, rim]), [extrude(ticks.intersection(Point(0, 0).buffer(55).difference(Point(0,0).buffer(R_PLATE + 0.5))), 1.0, 4.8),
+                                            blk(3.6, 2.6, 3.0, 0, R_PLATE + 1.2, 3.0)])   # key notch under the throne: stops the plate turning
 # plate: grooves 0.8 wide, 0.6 deep
 disc = Point(0, 0).buffer(R_PLATE, resolution=96)
 lines = [ringg(0, 0, R_EQ, 0.8), ringg(0, 0, 44.0, 0.8), ringg(0, 0, R_EQ * t(math.pi / 2 - EPS), 0.8),
@@ -38,7 +39,8 @@ for alt in range(0, 90, 10):
     cy = R_EQ * math.cos(LAT) / (math.sin(LAT) + math.sin(h)); r = R_EQ * math.cos(h) / (math.sin(LAT) + math.sin(h))
     lines.append(ringg(0, cy, r, 0.8))
 grooves = unary_union(lines).intersection(Point(0, 0).buffer(R_PLATE - 1.2)).difference(Point(0, 0).buffer(4.0))
-plate = union([extrude(disc.difference(HOLE), 2.0), extrude(grooves.buffer(0.1), 0.6, 2.0)])
+plate = union([extrude(disc.difference(HOLE), 2.0), extrude(grooves.buffer(0.1), 0.6, 2.0),
+               blk(3.0, 2.4, 2.0, 0, R_PLATE + 0.6, 0)])      # key tab (0.3 mm side clearance in the mater notch)
 # rete
 ecl_c = R_EQ * (t(math.pi / 2 + EPS) - t(math.pi / 2 - EPS)) / 2; ecl_r = R_EQ * (t(math.pi / 2 + EPS) + t(math.pi / 2 - EPS)) / 2
 fret = [ringg(0, 0, 45.0, 3.0), ringg(0, -ecl_c, ecl_r, 3.0), Point(0, 0).buffer(5.0),

@@ -82,6 +82,20 @@
 - **Checker:** `tools/check_color_bodies.py` tests each colour body on its own (watertight, shells, pairwise overlap, volume equals the single body, colour regions narrower than 0.8 mm per layer where the whole is wide). All 65 package/size combinations pass; see `research/listings/COLOR-BODIES.md`.
 - **Kit fits** (`research/listings/KIT-FITS.md`): the pump wheel bore was too tight (0.1 mm) and is now 0.6 mm clearance; the others are 0.4–0.9 mm.
 
+## Batch 13 (2027-01-01): kit fits, latest-15 listing gaps, mosque research check
+- **Virtual assembly** (`tools/check_kit_fits.py`): astrolabe, Ibn Firnas, qibla dial, both fanoos lids and the rehal are assembled from the validated native parts, with zero overlap between every pair.
+- **Ibn Firnas:** added an 8 × 14 mm tab that seats in the stand's 3.4 mm slot (the pointed tail did not seat).
+- **Astrolabe:** the plate now has a key tab, and the mater has a notch under the throne, so the plate cannot turn (as on real astrolabes). M4 bolt alternative documented. Both kits revalidated PASS, previews refreshed.
+- **Latest-15 listing gaps fixed:**
+  - Assembly and hardware sections in every kit description.
+  - Print-plate files for kits whose parts don't fit one 170 mm plate (`<id>-printplate-N.stl`).
+  - Brim advice for the small pins.
+  - Updated fit text (Ibn Firnas, astrolabe).
+- **30-mosque research check** (`tools/verify_mosque_research.py --online`, report in research/MOSQUE-RESEARCH-CHECK.md):
+  - All 30 have a Meshy prompt, a view list, catalogue-consistent facts, listing sources, a multicolour prompt and at least 3 attributed commercial-use references, and every top reference page answers HTTP 200.
+  - The verifier excludes incidental, remote and wrong-building images (e.g. the Homs al-Nuri photos).
+  - Four al-Nuri reference authors were added from Commons.
+
 ## Blockers (concrete)
 0. **Qur'anic text** (Ayat al-Kursi, the 4 Quls) is on hold: it needs human verification of the text and script, and a decision on size and harakat. See `research/calligraphy-holds.md`.
 1. **Marketplace sign-in, payouts and publishing:** owner only (in progress). Add each live URL with `tools/add_listing.py <id> <store> <url> --check`.

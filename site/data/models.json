@@ -1924,7 +1924,7 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Five flat parts, the largest 110 × 126 mm; print them on two plates on a 180 mm bed.",
+  "fit": "Five flat parts, the largest 110 × 126 mm. The download includes a print plate for the rete, alidade and pin; print the mater and the plate separately on a 180 mm bed.",
   "multicolor": {
    "status": "in-preparation",
    "geometry": "real",
@@ -2166,7 +2166,7 @@
    "printables": 5.0
   },
   "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
-  "fit": "Glider and stand on one plate, 150 × 102 mm.",
+  "fit": "Glider (150 × 65 mm, with the stand tab) and stand print together on one plate, 150 × 115 mm.",
   "multicolor": {
    "status": "in-preparation",
    "geometry": "planned",

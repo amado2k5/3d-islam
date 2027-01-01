@@ -13,6 +13,9 @@ Two watertight parts (body and lid). Star holes respaced to 10 mm to keep the we
 Octagonal lantern with 168 eight-point-star piercings, an LED tea-light recess and a drop-on onion-dome lid with a hanging ring. Use an LED tea light only.
 Original islam.museum design inspired by Moroccan pierced lanterns (not a replica). 
 
+## Assembly
+Drop the onion-dome lid onto the body (octagonal lip, 0.4 mm per side) and put an LED tea light in the 41 mm recess. LED only.
+
 ## Print settings
 0.4 mm nozzle, 0.2 mm layers, PLA. Star holes are small enough to bridge; no supports expected.
 

@@ -15,6 +15,9 @@ Original islam.museum design (not a replica), so no third-party image rights are
 - req-prayer-mat-keychain-mat-native.stl
 - req-prayer-mat-keychain-star-native.stl
 
+## Assembly
+Fit a split ring (not included) through the 4 mm hole in each keychain.
+
 ## Dimensions (validated files)
 | Part | Size | Extents |
 |---|---|---|

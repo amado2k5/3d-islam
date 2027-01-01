@@ -12,6 +12,9 @@ Original islam.museum design inspired by Moroccan pierced lanterns (not a replic
 - fanoos-moroccan-body-native.stl
 - fanoos-moroccan-lid-native.stl
 
+## Assembly
+Drop the onion-dome lid onto the body (octagonal lip, 0.4 mm per side) and put an LED tea light in the 41 mm recess. LED only.
+
 ## Dimensions (validated files)
 | Part | Size | Extents |
 |---|---|---|

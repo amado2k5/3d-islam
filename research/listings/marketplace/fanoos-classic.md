@@ -12,6 +12,9 @@ Original islam.museum design inspired by Egyptian fanoos (not a replica).
 - fanoos-classic-body-native.stl
 - fanoos-classic-lid-native.stl
 
+## Assembly
+Drop the lid onto the body: its hexagonal lip sits inside the top collar (0.4 mm per side). Put an LED tea light (not a flame) in the 41 mm recess. Thread a cord through the ring to hang it.
+
 ## Dimensions (validated files)
 | Part | Size | Extents |
 |---|---|---|

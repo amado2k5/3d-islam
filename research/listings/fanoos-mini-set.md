@@ -12,6 +12,9 @@ Four separate watertight ornaments on one plate. Thickened the panels, roof plat
 Four solid mini lanterns about 50 mm tall (hexagonal, octagonal, onion-dome and cylindrical), each with a hanging ring, for Ramadan trees, garlands or gift tags.
 Original islam.museum design (not a replica). 
 
+## Assembly
+Thread a cord or hook through each ornament's ring.
+
 ## Print settings
 0.4 mm nozzle, 0.12–0.16 mm layers, PLA, brim recommended.
 

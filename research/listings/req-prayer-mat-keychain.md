@@ -12,6 +12,9 @@ Four watertight keychains. Rounded the crescent horns.
 Four 45–50 mm keychains, 3 mm thick with 1 mm raised details for a colour change at 3 mm, each with a 4 mm ring hole: a mini prayer mat with a mihrab arch, a crescent and star, an 8-point star and a lantern.
 Original islam.museum design (not a replica), so no third-party image rights are involved. 
 
+## Assembly
+Fit a split ring (not included) through the 4 mm hole in each keychain.
+
 ## Print settings
 0.4 mm nozzle, 0.16 mm layers, flat, colour change at 3 mm.
 

@@ -87,9 +87,24 @@ for m in models:
                 c3 = f"{i}-{size}-colour.3mf"; sc.export(os.path.join(pkg, c3)); files.append(c3)
     if pieces and rep.get("plate_fits_170"):
         shutil.copy(os.path.join(gen, f"{i}.stl"), os.path.join(pkg, f"{i}-all-parts-plate.stl")); files.append(f"{i}-all-parts-plate.stl")
+    elif pieces:   # shelf-pack the validated parts onto as few 170 mm plates as possible (6 mm gaps)
+        parts = sorted((trimesh.load(os.path.join(pkg, f)) for f in files), key=lambda p: -p.extents[1])
+        plates, cur, x, y, row = [], [], 0.0, 0.0, 0.0
+        for p in parts:
+            w, d = p.extents[0], p.extents[1]
+            if x + w > 170: x, y, row = 0.0, y + row + 6, 0.0
+            if y + d > 170: plates.append(cur); cur, x, y, row = [], 0.0, 0.0, 0.0
+            q = p.copy(); q.apply_translation([x - q.bounds[0][0], y - q.bounds[0][1], -q.bounds[0][2]]); cur.append(q)
+            x += w + 6; row = max(row, d)
+        plates.append(cur)
+        multi = [pl for pl in plates if len(pl) > 1]
+        for n, pl in enumerate(multi, 1):
+            name = f"{i}-printplate-{n}.stl"; trimesh.util.concatenate(pl).export(os.path.join(pkg, name)); files.append(name)
     note = open(note_p).read() if os.path.exists(note_p) else ""
     desc = section(note, "Description")
     prn = section(note, "Print settings")
+    if pieces and any(p in pieces for p in ("pin",)):
+        prn += " Print the small pin upright with a 5 mm brim (small bed contact)."
     if m["category"] != "Mosques":
         prn = prn.replace(" Use a brim for tall minarets.", "")
     worst = max(c[2] for c in checks)
@@ -101,6 +116,8 @@ for m in models:
     lines += [f"- {f}" for f in sorted(files)]
     if multicolour:
         lines.append(f"- Colours: {', '.join(colours)} (per-colour STLs share one origin; load them together as one multi-part object, or open the colour 3MF).")
+    asm = section(note, "Assembly")
+    if asm: lines += ["", "## Assembly", asm]
     lines += ["", "## Dimensions (validated files)", "| Part | Size | Extents |", "|---|---|---|"]
     lines += [f"| {p} | {s} | {d} |" for p, s, d in dims]
     lines += ["", "## Digital checks (automated, tools/local_repair.py)",

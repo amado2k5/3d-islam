@@ -12,6 +12,9 @@ Original islam.museum design (not a replica), so no third-party image rights are
 - req-quran-stand-board-a-native.stl
 - req-quran-stand-board-b-native.stl
 
+## Assembly
+Slide the two boards together at their slots (5.4 mm slot, 5 mm board) so they cross in an X, about 90° apart, and open them to hold a small mushaf (about A6). The virtual assembly check finds no interference.
+
 ## Dimensions (validated files)
 | Part | Size | Extents |
 |---|---|---|

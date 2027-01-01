@@ -1,6 +1,6 @@
-# Qibla Indicator / Sundial: marketplace description (draft, not published)
+# Qibla Indicator Dial: marketplace description (draft, not published)
 
-**Title:** Qibla Indicator / Sundial – 3D printable kit | islam.museum
+**Title:** Qibla Indicator Dial – 3D printable kit | islam.museum
 
 ## Description
 A 90 mm dial with a 20.5 mm recess for a standard 20 mm button compass (not included), raised 10° ticks and N/E/S/W letters, and a rotating bezel with a qibla pointer (0.4 mm clearance). Set the pointer to your local qibla bearing, then turn the dial until the needle points N. A sundial gnomon is not included yet.
@@ -11,6 +11,9 @@ Original islam.museum design (not a replica), so no third-party image rights are
 ## What is in the download
 - inv-qibla-compass-bezel-native.stl
 - inv-qibla-compass-dial-native.stl
+
+## Assembly
+Glue a standard 20 mm button compass (not included) into the centre recess. Drop the bezel over the 60 mm hub (0.8 mm clearance) so it turns. Set the pointer to your local qibla bearing, turn the dial until the needle points N, and read the pointer.
 
 ## Dimensions (validated files)
 | Part | Size | Extents |
