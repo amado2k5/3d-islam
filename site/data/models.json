@@ -380,16 +380,18 @@
   "date": "879",
   "summary": "Oldest intact mosque in Cairo",
   "poster": "models/ibn-tulun/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/mosque-of-ibn-tulun-cairo-spiral-minaret-and-courtyard"
+  },
   "preview": "models/ibn-tulun/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 170 × 170 × 42.2 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 52.1 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -407,7 +409,9 @@
      "regions": "walls, arcades, minaret shafts"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/mosque-of-ibn-tulun-cairo-spiral-minaret-and-courtyard"
+   }
   }
  },
  {
