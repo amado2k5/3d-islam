@@ -263,3 +263,33 @@ def hip_roof(sx, sy, h, x=0.0, y=0.0, z0=0.0, eave=0.8, slab=1.2):
                if ridge < 1 else at(union([at(cone(radius=r * math.sqrt(2), height=h, sections=4), -ridge / 2 if sx >= sy else 0, 0 if sx >= sy else -ridge / 2, 0, rz=45),
                                              at(cone(radius=r * math.sqrt(2), height=h, sections=4), ridge / 2 if sx >= sy else 0, 0 if sx >= sy else ridge / 2, 0, rz=45)]), x, y, z0 + slab - 0.2))
     return out
+
+def finish_pieces(name, pieces, out, facts, color=(214, 178, 92, 255), gap=6.0, plate_max=170.0):
+    """Multi-part kits: union each piece's meshes into one watertight solid, lay the pieces out in a row
+    (wrapping to stay within plate_max), export the plate STL (validate with local_repair.py --native), one STL
+    per piece and a report. pieces: {piece_name: [meshes]}."""
+    solids = {k: union(v) for k, v in pieces.items()}
+    x = y = row_h = 0.0; placed = []
+    for k, m in solids.items():
+        m = m.copy(); b = m.bounds
+        m.apply_translation([-b[0][0], -b[0][1], -b[0][2]])
+        w, d = m.extents[0], m.extents[1]
+        if x > 0 and x + w > plate_max:
+            x, y, row_h = 0.0, y + row_h + gap, 0.0
+        m.apply_translation([x, y, 0]); x += w + gap; row_h = max(row_h, d)
+        placed.append((k, m))
+    for k, m in placed:
+        m.export(os.path.join(out, f"{name}-{k}.stl"))
+    plate = trimesh.util.concatenate([m for _, m in placed])
+    plate.apply_translation(-plate.bounds.mean(axis=0) * [1, 1, 0])
+    plate.export(os.path.join(out, f"{name}.stl"))    # check each piece with local_repair.py --native when the plate exceeds the bed
+    facts = dict(facts, plate_fits_170=bool(max(plate.extents[:2]) <= plate_max))
+    plate.visual = trimesh.visual.ColorVisuals(plate, face_colors=list(color))
+    plate.export(os.path.join(out, f"{name}-part.stl"))
+    rep = dict(facts, pieces={k: [round(float(v), 1) for v in m.extents] for k, m in placed},
+               all_watertight=all(m.is_watertight for _, m in placed), extents_mm=[round(float(v), 1) for v in plate.extents],
+               colors={"part": list(color)})
+    json.dump(rep, open(os.path.join(out, "generator-report.json"), "w"), indent=1)
+    print(json.dumps(rep))
+    assert rep["all_watertight"], "every piece must be watertight"
+    return rep

@@ -35,7 +35,16 @@
 - **Listing links:** `tools/add_listing.py` covers the 7 supported stores, with domain and page-pattern checks and an optional live check, tested in `tests/test_add_listing.py`. No links have been added yet.
 - **Tests:** test_site 0 failures, test_repo 0 failures, test_add_listing 0 failures.
 
+## Batches 5–8 (2027-01-01): more mosques, lanterns, trays, requested models
+- **Live listing:** Masjid al-Haram on Cults3D at $3.99 (added without --check because Cults3D returns 403 to automated requests).
+- **Mosque generators:** Córdoba, al-Azhar, al-Qarawiyyin; Hagia Sophia, Süleymaniye, Blue Mosque, Selimiye; Imam (Isfahan), Sheikh Lotfollah, Djenné, Badshahi, Jama Masjid Delhi, Bibi-Khanym; Xi'an, Muhammad Ali, Sultan Hassan, al-Nuri. All pass local_repair at 170 and 210 mm.
+- **Rights holds** (`research/references/RIGHTS-GAPS.md`): Hassan II, Sheikh Zayed, Faisal, Istiqlal.
+- **Batch 2 designs (original):** mashrabiya, girih tiles, three trays, crescent and star, bunting, Alhambra-inspired panel, classic and Moroccan fanoos (two parts, LED tea light), mini fanoos set; requested Ka'ba and Green Dome miniatures (checked at native size and ×1.4).
+- **Tooling:** `finish_pieces()` for multi-part kits; `local_repair.py --native / --large-scale`; cache-busting for app.js and style.css.
+- **Tests:** all three suites pass (0 failures).
+
 ## Blockers (concrete)
+0. **Calligraphy items** (Ayat al-Kursi, Allah/Muhammad, 4 Quls, Eid sign) need an OFL Arabic font with shaping, and the Qur'an text needs verifying, before they can be generated.
 1. **Marketplace sign-in, payouts and publishing:** owner only (in progress). Add each live URL with `tools/add_listing.py <id> <store> <url> --check`.
 2. **Test prints** of the parametric models before listing.
 3. **Photo gaps:** Hassan II and Sheikh Zayed (no usable Commons photos found by the auto harvest). Al-Nuri (Mosul): the harvest returned the Homs mosque, so it needs a targeted search.

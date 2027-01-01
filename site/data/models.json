@@ -534,13 +534,15 @@
   "location": null,
   "date": null,
   "summary": "Traditional Cairene Ramadan lantern",
-  "poster": null,
+  "poster": "models/fanoos-classic/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/fanoos-classic/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Two parts: body 95 × 110 × 109 mm and lid 81 × 94 × 76 mm; each fits 180 mm beds (Bambu A1 mini and up). About 185 mm tall assembled."
  },
  {
   "id": "fanoos-moroccan",
@@ -549,13 +551,15 @@
   "location": null,
   "date": null,
   "summary": "Moroccan brass lantern with star-pattern piercing",
-  "poster": null,
+  "poster": "models/fanoos-moroccan/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/fanoos-moroccan/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Two parts: body 94 × 94 × 112 mm and lid 94 × 94 × 84 mm; each fits 180 mm beds. About 190 mm tall assembled."
  },
  {
   "id": "fanoos-mini-set",
@@ -564,13 +568,15 @@
   "location": null,
   "date": null,
   "summary": "Four small hanging lanterns for strings and trees",
-  "poster": null,
+  "poster": "models/fanoos-mini-set/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/fanoos-mini-set/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "fit": "All four fit on one plate under 170 mm; each ornament is about 20 × 21 × 50 mm."
  },
  {
   "id": "zeena-crescent-star",
@@ -660,13 +666,15 @@
   "location": null,
   "date": null,
   "summary": "Relief panel after Alhambra stucco",
-  "poster": null,
+  "poster": "models/arabesque-alhambra-panel/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/arabesque-alhambra-panel/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Main file 160 × 160 × 8 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 210 × 10.5 mm fits 220 mm+ beds."
  },
  {
   "id": "arabesque-rosette-lamp",
@@ -863,13 +871,15 @@
   "location": null,
   "date": null,
   "summary": "Most-searched Islamic model on every marketplace",
-  "poster": null,
+  "poster": "models/req-kaaba/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/req-kaaba/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at both sizes. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Main file 109 × 126 × 120 mm fits 180 mm beds (Bambu A1 mini and up). Large file 153 × 176 × 168 mm fits 180 mm+ beds."
  },
  {
   "id": "req-green-dome",
@@ -878,13 +888,15 @@
   "location": null,
   "date": null,
   "summary": "Popular decor piece",
-  "poster": null,
+  "poster": "models/req-green-dome/poster.webp",
   "listings": {},
-  "preview": null,
+  "preview": "models/req-green-dome/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
-  }
+  },
+  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at both sizes. Not for sale yet: it still needs a test print and listing.",
+  "fit": "Main file 96 × 96 × 113 mm fits 180 mm beds. Large file 134 × 134 × 159 mm fits 180 mm+ beds."
  },
  {
   "id": "req-ayat-kursi",
