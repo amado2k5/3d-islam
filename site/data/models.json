@@ -86,7 +86,9 @@
   "date": "691",
   "summary": "Oldest surviving major Islamic monument",
   "poster": "models/dome-of-the-rock/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/dome-of-the-rock-jerusalem-architectural-miniature"
+  },
   "preview": "models/dome-of-the-rock/preview.glb",
   "price": 3.99,
   "prices": {
