@@ -134,6 +134,8 @@ def main():
     ap.add_argument("--up", choices=["auto", "z", "y"], default="auto"); ap.add_argument("--base-cut", type=float, default=0.0)
     ap.add_argument("--min-wall", type=float, default=0.8); ap.add_argument("--warn-wall", type=float, default=1.2)
     ap.add_argument("--keep-islands", type=float, default=0.01); ap.add_argument("--samples", type=int, default=8000)
+    ap.add_argument("--native", action="store_true", help="validate at the input's own size instead of 170/210 mm (flat or functional items)")
+    ap.add_argument("--large-scale", type=float, default=0.0, help="with --native: also write an enlarged copy, e.g. 1.4")
     a = ap.parse_args()
     g = in_git(a.out)
     if g: sys.exit(f"REFUSING to write inside git repository {g}. Choose a private folder such as ~/3d-private.")
@@ -158,7 +160,12 @@ def main():
     log("  repaired:", json.dumps(rep["repaired_topology"]))
     fi, d = thickness(m, a.samples)
     rep["results"] = {}; ok = True
-    for name, lim in SIZES.items():
+    sizes = SIZES
+    if a.native:   # functional/flat items (trays, tiles, pennants): validate at their design size, optional enlarged copy
+        sizes = {"native": tuple(float(e) for e in m.extents)}
+        if a.large_scale:
+            sizes[f"large-x{a.large_scale:g}"] = tuple(float(e) * a.large_scale for e in m.extents)
+    for name, lim in sizes.items():
         s = min(l / e for l, e in zip(lim, m.extents))
         mm = m.copy(); mm.apply_scale(s)
         th = thin_stats(d, s, a.min_wall, a.warn_wall)

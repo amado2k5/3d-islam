@@ -31,13 +31,22 @@ out = trimesh.Scene()
 for i, g in enumerate(geoms):
     color = g.visual.face_colors[0]
     target = budget.get(i, len(g.faces))
-    if len(g.faces) > target:
-        v, f = fast_simplification.simplify(np.asarray(g.vertices, np.float32), np.asarray(g.faces, np.int32), 1 - target / len(g.faces))
+    for _ in range(6):                       # simplify until the budget is met (one pass can undershoot)
+        if len(g.faces) <= target:
+            break
+        v, f = fast_simplification.simplify(np.asarray(g.vertices, np.float32), np.asarray(g.faces, np.int32), min(0.95, 1 - 0.9 * target / len(g.faces)))
         g = trimesh.Trimesh(v, f, process=True)
+    eps = 0.05
+    while len(g.faces) > target and eps < 2:  # fallback for meshes quadric decimation will not reduce (dense engraving)
+        import manifold3d as mf
+        man = mf.Manifold(mf.Mesh(vert_properties=np.asarray(g.vertices, np.float32), tri_verts=np.asarray(g.faces, np.uint32))).simplify(eps)
+        o = man.to_mesh(); g = trimesh.Trimesh(o.vert_properties[:, :3], o.tri_verts, process=True); eps *= 1.6
     g.visual = trimesh.visual.ColorVisuals(g, face_colors=color)
     out.add_geometry(g, geom_name=f"part{i}")
 out.apply_transform(trimesh.transformations.rotation_matrix(-math.pi / 2, [1, 0, 0]))
 dst = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site", "models", a.id)
 os.makedirs(dst, exist_ok=True)
 out.export(os.path.join(dst, "preview.glb"))
-print(a.id, "preview faces:", sum(len(g.faces) for g in out.geometry.values()))
+n = sum(len(g.faces) for g in out.geometry.values())
+assert n <= 20000, f"preview has {n} faces; the rights guard allows at most 20000"
+print(a.id, "preview faces:", n)
