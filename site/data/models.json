@@ -1207,16 +1207,18 @@
   "date": "1363",
   "summary": "Mamluk monumental",
   "poster": "models/sultan-hassan/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/mosque-madrasa-of-sultan-hassan-cairo-four-iwan-courtyard"
+  },
   "preview": "models/sultan-hassan/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 131.9 × 170 × 90.1 mm fits 180 mm beds (Bambu A1 mini and up). Large file 162.9 × 210 × 111.3 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1241,7 +1243,9 @@
      "regions": "walls, arcades, minaret shafts"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/mosque-madrasa-of-sultan-hassan-cairo-four-iwan-courtyard"
+   }
   }
  },
  {
@@ -1396,16 +1400,18 @@
   "date": "1172; destroyed 2017; rebuilt 2025",
   "summary": "Leaning al-Hadba minaret",
   "poster": "models/al-nuri-mosul/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/architecture/great-mosque-of-al-nuri-mosul-and-al-hadba-minaret"
+  },
   "preview": "models/al-nuri-mosul/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "The bundle includes single-color and multipart files in two sizes. Digital checks completed. Physical test print pending.",
   "fit": "Main file 170 × 147.3 × 106.7 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 182 × 131.8 mm fits 220 mm+ beds.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -1430,7 +1436,9 @@
      "regions": "brick walls and minaret"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/architecture/great-mosque-of-al-nuri-mosul-and-al-hadba-minaret"
+   }
   }
  },
  {
