@@ -2198,16 +2198,18 @@
   "date": null,
   "summary": "Working astrolabe after 10th-13th c. Islamic examples",
   "poster": "models/inv-astrolabe/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/gadget/planispheric-astrolabe-five-part-makkah-latitude-kit"
+  },
   "preview": "models/inv-astrolabe/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Original printable design, shown as a low-detail preview. Print checks passed. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "Five flat parts, the largest 110 × 126 mm. The download includes a print plate for the rete, alidade and pin; print the mater and the plate separately on a 180 mm bed.",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -2239,7 +2241,9 @@
      "regions": "rete (whole part)"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/gadget/planispheric-astrolabe-five-part-makkah-latitude-kit"
+   }
   },
   "print_guide": [
    "Print 3 plates: plate 1: mater; plate 2: plate; plate 3: rete, alidade, pin.",
@@ -2254,16 +2258,18 @@
   "date": null,
   "summary": "Al-Jazari's 1206 water clock",
   "poster": "models/inv-jazari-elephant/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/art/al-jazari-elephant-clock-historic-display-miniature"
+  },
   "preview": "models/inv-jazari-elephant/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "Main file 147.6 × 75.9 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 208.3 × 107.2 × 240 mm needs a 220 mm+ bed with at least 240 mm build height (e.g. Bambu A1/P1S/X1, Creality K1C, Ender-3 V3 SE; not the Prusa MK4S, which is 220 mm tall).",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -2288,7 +2294,9 @@
      "regions": "elephant and plinth"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/art/al-jazari-elephant-clock-historic-display-miniature"
+   }
   },
   "print_guide": [
    "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
@@ -2302,16 +2310,18 @@
   "date": null,
   "summary": "Islamic observatory armillary sphere",
   "poster": "models/inv-armillary/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/art/armillary-sphere-astronomical-rings-and-polar-axis"
+  },
   "preview": "models/inv-armillary/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "Main file 141.7 × 141.7 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 200 × 200 × 240 mm needs a 220 mm+ bed with at least 240 mm build height (e.g. Bambu A1/P1S/X1, Creality K1C, Ender-3 V3 SE; not the Prusa MK4S, which is 220 mm tall).",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -2329,7 +2339,9 @@
      "regions": "stand and pedestal"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/art/armillary-sphere-astronomical-rings-and-polar-axis"
+   }
   },
   "print_guide": [
    "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
@@ -2343,16 +2355,18 @@
   "date": null,
   "summary": "Islamic brass celestial globe",
   "poster": "models/inv-celestial-globe/poster.webp",
-  "listings": {},
+  "listings": {
+   "cults3d": "https://cults3d.com/en/3d-model/art/celestial-globe-twenty-stars-and-ecliptic-bands"
+  },
   "preview": "models/inv-celestial-globe/preview.glb",
   "price": 3.99,
   "prices": {
    "printables": 5.0
   },
-  "preview_note": "Stylised parametric printable model, shown as a low-detail preview. Print checks passed at 170 and 210 mm. Not for sale yet: it still needs a test print and listing.",
+  "preview_note": "Includes single-color and multicolor printing options. Digital checks completed. Physical test print pending.",
   "fit": "Main file 150.3 × 135.3 × 170 mm fits 180 mm beds (Bambu A1 mini and up). Large file 210 × 189 × 237.5 mm needs a 220 mm+ bed with at least 240 mm build height (e.g. Bambu A1/P1S/X1, Creality K1C, Ender-3 V3 SE; not the Prusa MK4S, which is 220 mm tall).",
   "multicolor": {
-   "status": "in-preparation",
+   "status": "available",
    "geometry": "real",
    "parts": [
     {
@@ -2370,7 +2384,9 @@
      "regions": "sphere, bands and stars"
     }
    ],
-   "listings": {}
+   "listings": {
+    "cults3d": "https://cults3d.com/en/3d-model/art/celestial-globe-twenty-stars-and-ecliptic-bands"
+   }
   },
   "print_guide": [
    "Slicer-tested in PrusaSlicer 2.8.1: every file slices on its bed (180 × 180 × 180 mm (A1 mini class); 220 × 220 × 250 mm (Ender-3 V3 SE class)). Not yet test-printed."
